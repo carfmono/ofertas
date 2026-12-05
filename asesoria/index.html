@@ -17,363 +17,200 @@
 <div id="oyn-as">
 <style>
 #oyn-as{
---or:#E87D41;--or-hover:#C85F22;--or-ink:#AD4814;--ol:#ACA147;--ol-ink:#6F6620;--pk:#CE8EBF;--pk-ink:#94527F;--tx:#2F2E2E;--tx2:#5F5F5F;--cr:#FDF5EE;--du:#F5E4D6;
---cta-bg:#DB6A2B;--cta-fg:#fff;--cta-lift:4px;--r-sm:8px;--r-md:16px;--r-lg:18px;--r-xl:24px;--r-pill:99px;
---sh-card:0 4px 16px rgba(47,46,46,.08);--sh-img:0 12px 30px rgba(47,46,46,.18);--sh-offer:0 14px 40px rgba(232,125,65,.25);
---sec-y:56px;--sec-y-lg:76px;--fs-h1:34px;--fs-h2:30px;--fs-body:17px;--lh-body:1.55;
-font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--tx);font-size:var(--fs-body);line-height:var(--lh-body);font-weight:400;-webkit-text-size-adjust:100%;overflow-x:clip;text-align:left;background:var(--cr)}
-@media (min-width:760px){#oyn-as{--fs-h1:50px;--fs-h2:38px;--fs-body:18px}}
+--bg:#FAF1E8;--bg2:#F5E5D4;--tx:#3A2E28;
+--tc:#E87D41;--tc-h:#EE9460;--tc-ink:#9B3F0B;
+--ol:#AAA155;--ol-t:#ECE3CE;--ol-ink:#655F2F;
+--go:#E1A24B;--go-t:#F6E3CC;--go-ink:#885610;
+--pk:#CE8EBF;--pk-t:#F4E1E6;--pk-ink:#973B81;
+--lv:#B4B9D9;--lv-t:#EEEFF7;--lv-t2:#E2E5F3;--lv-ink:#424C8C;
+/* TEMA de esta página: lavanda protagonista, rosa lila de segundo */
+--a:var(--lv);--a-t:var(--lv-t);--a-t2:var(--lv-t2);--a-ink:var(--lv-ink);--b:var(--pk);--b-t:var(--pk-t);--b-ink:var(--pk-ink);
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Noto Serif",serif;
+--sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+--r:20px;--sh:0 10px 30px rgba(58,46,40,.10);--sh-img:0 16px 36px rgba(58,46,40,.18);
+font-family:var(--sans);color:var(--tx);background:var(--bg);font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%;overflow-x:clip}
 #oyn-as *,#oyn-as *::before,#oyn-as *::after{box-sizing:border-box}
-#oyn-as img{max-width:100%!important;height:auto;display:block}
-#oyn-as h1,#oyn-as h2,#oyn-as h3,#oyn-as p{margin:0}
+#oyn-as img{max-width:100%;height:auto;display:block}
+#oyn-as h1,#oyn-as h2,#oyn-as h3,#oyn-as p,#oyn-as ul,#oyn-as ol,#oyn-as figure,#oyn-as blockquote{margin:0}
 #oyn-as p+p{margin-top:12px}
 #oyn-as p{text-wrap:pretty}
 #oyn-as b,#oyn-as strong{font-weight:700}
-#oyn-as .w{max-width:960px;margin:0 auto;padding:0 20px}
-#oyn-as .n{max-width:720px}
-#oyn-as .w.n{margin:0 auto}
-#oyn-as .s{padding:var(--sec-y) 0;position:relative}
-#oyn-as .cr{background:var(--cr)}#oyn-as .du{background:var(--du)}#oyn-as .wh{background:#fff}
+#oyn-as .w{max-width:1040px;margin:0 auto;padding:0 22px}
+#oyn-as .n{max-width:720px;margin:0 auto}
+#oyn-as .s{padding:64px 0}
+#oyn-as .bg{background:var(--bg)}#oyn-as .bg2{background:var(--bg2)}
 #oyn-as .c{text-align:center}
-#oyn-as h2{font-size:var(--fs-h2);line-height:1.2;font-weight:700;color:var(--or-ink);margin-bottom:18px;text-wrap:balance}
-#oyn-as h2.pinkh{color:var(--pk-ink)}
-#oyn-as h3{font-size:20px;line-height:1.3;font-weight:700}
-#oyn-as .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-/* P0-2 ondas: cada sección entra con una onda de su propio color (claro <-> durazno en cada corte) */
-#oyn-as .s::before{content:"";position:absolute;left:0;right:0;top:-15px;height:16px;background:left top/140px 16px repeat-x;pointer-events:none}
-#oyn-as .s.du::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 16' preserveAspectRatio='none'%3E%3Cpath d='M0 10C23 2 47 2 70 8s47 8 70 2v6H0z' fill='%23F5E4D6'/%3E%3C/svg%3E")}
-#oyn-as .s.cr::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 16' preserveAspectRatio='none'%3E%3Cpath d='M0 10C23 2 47 2 70 8s47 8 70 2v6H0z' fill='%23FDF5EE'/%3E%3C/svg%3E")}
-#oyn-as .s.wh::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 16' preserveAspectRatio='none'%3E%3Cpath d='M0 10C23 2 47 2 70 8s47 8 70 2v6H0z' fill='%23FFFFFF'/%3E%3C/svg%3E")}
-/* CTA */
-#oyn-as .oyn-cta{width:100%;max-width:420px;margin:22px auto 0;background:var(--cta-bg);color:var(--cta-fg)!important;border:1px solid var(--tx);border-radius:var(--r-sm);box-shadow:0 var(--cta-lift) 0 var(--tx);min-height:56px;padding:14px 12px;font-weight:700;text-transform:uppercase;letter-spacing:.2px;font-size:19px;line-height:1.25;text-decoration:none!important;text-align:center;text-wrap:balance;display:flex;align-items:center;justify-content:center;transition:transform .12s,box-shadow .12s,background-color .12s}
-#oyn-as .oyn-cta:hover{background:var(--or-hover);transform:translateY(2px);box-shadow:0 calc(var(--cta-lift) - 2px) 0 var(--tx)}
-#oyn-as .oyn-cta:focus-visible,#oyn-as summary:focus-visible{outline:3px solid var(--tx);outline-offset:3px;box-shadow:0 0 0 6px #fff}
-#oyn-as .fine{font-size:14px;line-height:1.45;color:var(--tx2);margin:12px auto 0;max-width:420px;text-align:center}
-/* logo + adornos */
-#oyn-as .top{background:var(--cr);padding:26px 20px 6px;text-align:center;position:relative}
-#oyn-as .top img{width:133px;height:90px;margin:0 auto}
-/* hero (el orden del DOM es el del copy; no se reordena con CSS) */
-#oyn-as .hero{background:linear-gradient(180deg,var(--cr) 0,var(--du) 100%);padding:14px 0 44px;text-align:center}
-#oyn-as .hero .w{display:flex;flex-direction:column;align-items:center}
-/* etiqueta superior: trazo de marcador (no recuadro: no debe parecer botón) */
-#oyn-as .badge{display:inline-block;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 30' preserveAspectRatio='none'%3E%3Cpath d='M4 8c40-5 120-6 192-2l-2 9 3 9c-64 4-130 4-193 1l2-9z' fill='%23F9CFAE'/%3E%3C/svg%3E") center/100% 100% no-repeat;color:var(--tx);font-weight:700;font-size:13px;letter-spacing:.4px;line-height:1.3;padding:6px 14px;margin-bottom:14px;max-width:100%;transform:rotate(-1.5deg)}
-#oyn-as h1{font-size:var(--fs-h1);line-height:1.12;font-weight:700;margin-bottom:10px;text-wrap:balance}
-#oyn-as h1 em{font-style:normal;color:var(--or-ink);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M3 7c18-5 34-5 52-2s36 3 62-3' fill='none' stroke='%23DB6A2B' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") left bottom/100% .22em no-repeat;padding-bottom:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-#oyn-as .lead{font-size:16px;line-height:1.45;max-width:560px;margin:8px auto 0}
-#oyn-as .pricebox{background:#fff;border:1.5px solid #EFDCCB;border-radius:var(--r-lg);box-shadow:var(--sh-card);width:100%;max-width:300px;margin:18px auto 0;padding:14px 20px 12px}
-#oyn-as .was{font-size:20px;font-weight:700;color:var(--tx2);text-decoration:line-through;text-decoration-thickness:1.5px}
-#oyn-as .now{display:flex;justify-content:center;align-items:baseline;gap:8px;color:var(--or-ink);font-weight:700;line-height:1;margin-top:2px}
-#oyn-as .now b{font-size:64px;letter-spacing:-2px}
-#oyn-as .now span{font-size:22px}
-#oyn-as .hero .pricebox{display:flex;flex-direction:column;align-items:center;gap:2px;position:relative;max-width:248px;border:2px solid var(--ol)}
-#oyn-as .hero .pricebox::before{content:"";position:absolute;inset:-2px;background:var(--ol);border-radius:inherit;transform:rotate(-4deg);z-index:-1}
-#oyn-as .hero .w{position:relative;z-index:0}
-#oyn-as .hero .per{color:var(--ol-ink)}
-#oyn-as .hero .pricebox .now{margin:0}
-#oyn-as .per{font-weight:700;font-size:16px;line-height:1.3;flex-basis:100%}
-#oyn-as .keep{background:rgba(172,161,71,.30);color:var(--tx);font-weight:700;border-radius:12px;padding:11px 14px;margin:14px auto 0;font-size:16px;line-height:1.35;max-width:440px}
-#oyn-as .hero .keep{margin-top:12px;padding:6px 12px;font-size:15px}
-#oyn-as .dl{font-weight:700;font-size:15px;line-height:1.35;margin:8px auto 0;max-width:520px}
-#oyn-as .cupos{display:block;color:var(--or-ink);font-weight:700;margin:16px 0 0;font-size:17px;letter-spacing:.2px}
-#oyn-as .hero .oyn-cta{margin-top:18px}
-#oyn-as .hero .mock{margin-top:36px}
-/* cuenta regresiva */
-#oyn-as .cd{margin:8px 0 0}
-#oyn-as .cdt{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--or-ink);margin-bottom:4px}
-#oyn-as .cdn{display:flex;justify-content:center;gap:8px}
-#oyn-as .cdn div{background:#fff;border:1.5px solid var(--tx);border-radius:10px;min-width:64px;padding:5px 6px 4px;text-align:center}
-#oyn-as .cdn b{display:block;font-size:28px;line-height:1.05;font-variant-numeric:tabular-nums;color:var(--tx)}
-#oyn-as .cdn small{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--tx2);font-weight:700}
-#oyn-as .cd.k{margin:14px 0}
-#oyn-as .cd.k .cdn{gap:5px}#oyn-as .cd.k .cdn div{min-width:50px;padding:5px 4px 4px;border-radius:8px}#oyn-as .cd.k .cdn b{font-size:20px}#oyn-as .cd.k .cdn small{font-size:10px}
-#oyn-as .cde{display:none;font-size:22px;font-weight:700;background:#fff;border:1.5px dashed var(--tx);border-radius:10px;padding:14px;max-width:360px;margin:0 auto}
-/* qué es / puedes empezar / bio */
-#oyn-as .two{display:grid;gap:28px;align-items:center}
-#oyn-as .mock{border-radius:14px;box-shadow:var(--sh-img);width:min(100%,520px);display:block;margin-left:auto;margin-right:auto}
-#oyn-as .ml{list-style:none;margin:14px 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;font-weight:700}
-#oyn-as .ml li{background:#fff;border:1.5px solid var(--tx);border-radius:99px;padding:6px 14px}
-#oyn-as .pol{max-width:340px;margin:0 auto;position:relative}
-#oyn-as .pol img{width:100%;height:auto;filter:drop-shadow(0 10px 18px rgba(47,46,46,.18))}
-#oyn-as .cred{list-style:none;padding:12px 14px;margin:12px 0 14px;background:#fff;border-left:4px solid var(--pk);border-radius:8px;font-size:15px;line-height:1.45}
-#oyn-as .cred li+li{margin-top:8px}#oyn-as .cred small{color:var(--tx2)}
-/* tarjetas */
-#oyn-as .grid4{display:grid;gap:16px}
-#oyn-as .card{background:#fff;border:1.5px solid #EFDCCB;border-radius:var(--r-md);box-shadow:var(--sh-card);padding:20px 18px;display:grid;grid-template-columns:44px 1fr;column-gap:16px;align-items:start}
-#oyn-as .card .em{grid-row:1 / span 2;width:44px;font-size:36px;line-height:1}
-#oyn-as .card h3{margin-top:2px}
-#oyn-as .card p{margin-top:6px;font-size:16px}
-/* P0-3 testimonios: alto reservado (width:100% + atributos), tarjetas parejas; 3 columnas en escritorio */
-#oyn-as .tg{display:grid;gap:18px;margin:22px 0}
-#oyn-as .tc{background:#fff;border-radius:var(--r-md);padding:12px;box-shadow:var(--sh-card)}
-#oyn-as .tc img{width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:10px;margin:0 auto}
-#oyn-as .tcx p+p{margin-top:8px}
-/* oferta */
-#oyn-as .nt{margin:0 auto 52px}
-#oyn-as .plan{max-width:520px;margin:0 auto;background:#fff;border:2px solid var(--or);border-radius:var(--r-xl);padding:26px 22px 28px;position:relative;text-align:center;box-shadow:var(--sh-offer)}
-#oyn-as .plan .rib{color:var(--or-ink);font-weight:700;font-size:14px;line-height:1.35;letter-spacing:1.2px;text-align:center;padding:0 0 14px;margin:0 0 16px;border-bottom:1.5px dashed #EFDCCB}
-#oyn-as .plan .now b{font-size:76px}
-#oyn-as .plan p{margin-top:10px}
-#oyn-as .plan .keep{margin-top:10px}
-#oyn-as .plan .was{margin-top:4px}
-/* P1 callout $1.200: nota secundaria, sin recuadro punteado */
-#oyn-as .imp{background:var(--cr);border-left:4px solid var(--or);border-radius:8px;padding:10px 12px;margin:0 0 6px!important;font-size:15px;line-height:1.45;text-align:left!important}
-#oyn-as .why{border-top:1.5px dashed #D9BFA8;padding:16px 2px 0;margin-top:16px;text-align:left;font-size:16px}
-#oyn-as .why h3{font-size:18px;margin-bottom:6px}
-#oyn-as .why p{text-align:left!important}
-#oyn-as .strong6{font-size:22px;font-weight:700;margin:16px 0 6px}
-/* pasos */
-#oyn-as .steps{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:12px}
-#oyn-as .steps li{display:flex;gap:12px;align-items:center;background:#fff;border:1.5px solid #EFDCCB;border-radius:14px;padding:14px 16px;font-size:18px}
-#oyn-as .steps li span{font-size:24px;line-height:1.2}
-#oyn-as .steps+p{margin-top:0}
-#oyn-as .intro{margin-bottom:14px}
-/* garantía */
-#oyn-as .seal{width:150px;height:150px;border-radius:50%;background:var(--ol-ink);color:#fff;border:3px dashed #fff;outline:3px solid var(--ol-ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-weight:700;line-height:1.1;margin:0 auto;transform:rotate(-8deg);box-shadow:0 8px 20px rgba(0,0,0,.18)}
-#oyn-as .seal b{font-size:56px;line-height:1}
-#oyn-as .seal small{font-size:13px;text-transform:uppercase;letter-spacing:.6px}
-#oyn-as .gar h2{color:var(--ol-ink)}
-#oyn-as .gx{font-size:15px;color:var(--tx2)}
-#oyn-as .pe img{width:100%;max-width:520px;margin:0 auto;filter:drop-shadow(0 8px 14px rgba(47,46,46,.16))}
-@media (max-width:759px){#oyn-as .two.rev .pe{order:-1;margin:0 -8px}}
-#oyn-as .xc{margin-top:30px}
-/* P1 bloques de apoyo del /club: secundarios (letra 15 px, h2 21 px, panel suave) */
-#oyn-as .s.apoyos{padding:44px 0}
-#oyn-as .apoyo{background:#fff;border:1.5px solid #EFDCCB;border-radius:16px;padding:18px 16px 16px;font-size:15px;line-height:1.45;max-width:720px;margin:0 auto}
-#oyn-as .apoyo+.apoyo{margin-top:18px}
-#oyn-as .apoyo h2{font-size:21px;line-height:1.25;margin:0 0 10px;text-align:left;color:var(--tx)}
-#oyn-as .apoyo p+p{margin-top:8px}
-#oyn-as .chk{list-style:none;padding:0;margin:0;display:grid}
-#oyn-as .chk li{position:relative;padding:7px 0 7px 30px;border-top:1px dashed #E6CDB8}
-#oyn-as .chk li:first-child{border-top:0}
-#oyn-as .chk li::before{content:'✓';position:absolute;left:0;top:9px;width:20px;height:20px;border-radius:50%;background:var(--ol);color:#fff;font-weight:700;font-size:12px;line-height:20px;text-align:center}
-#oyn-as .apoyo .grid4{gap:0;margin-top:6px}
-#oyn-as .apoyo .card{border:0;border-top:1px dashed #E6CDB8;border-radius:0;box-shadow:none;background:none;padding:10px 0;grid-template-columns:30px 1fr;column-gap:10px}
-#oyn-as .apoyo .card:first-child{border-top:0}
-#oyn-as .apoyo .card .em{font-size:22px;width:30px}
-#oyn-as .apoyo .card h3,#oyn-as .apoyo .steps b{font-size:16px;margin:0;display:block}
-#oyn-as .apoyo .card p{font-size:15px;margin-top:2px}
-#oyn-as .apoyo .steps{gap:0;margin:0}
-#oyn-as .apoyo .steps li{background:none;border:0;border-top:1px dashed #E6CDB8;border-radius:0;padding:10px 0;font-size:15px;align-items:flex-start}
-#oyn-as .apoyo .steps li:first-child{border-top:0}
-#oyn-as .apoyo .steps li span{font-size:20px}
-/* FAQ */
-#oyn-as details{background:#fff;border:1px solid #ECD9C8;border-radius:12px;margin-bottom:10px}
-#oyn-as summary{cursor:pointer;font-weight:700;font-size:17px;min-height:56px;display:flex;align-items:center;padding:12px 46px 12px 18px;list-style:none;position:relative;border-radius:12px}
-#oyn-as summary::-webkit-details-marker{display:none}
-#oyn-as summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:26px;color:var(--or-ink);line-height:1}
-#oyn-as details[open] summary::after{content:"\2212"}
-#oyn-as details div{padding:0 18px 16px;font-size:16px}
-#oyn-as details a{color:var(--or-ink)}
-/* cierre y pie */
-#oyn-as .final{text-align:center}
-#oyn-as .final h2{color:var(--tx)}
-#oyn-as .foot{background:var(--cr);text-align:center;font-size:14px;color:var(--tx2);padding:22px 16px 28px}
-#oyn-as .foot p{margin:4px 0}#oyn-as .foot a{color:var(--or-ink);display:inline-block;padding:12px 4px}
-/* barra fija */
-#oyn-as .bar{display:none}
-/* estado expirado (solo lo activa el script de bf2) */
-#oyn-as.oyn-end .cdn,#oyn-as.oyn-end .cdt{display:none}
-#oyn-as.oyn-end .cde{display:block}
-#oyn-as.oyn-end .px,#oyn-as.oyn-end .bar{display:none!important}
-@media (prefers-reduced-motion:reduce){#oyn-as *{transition:none!important}}
-/* ---------- móvil ---------- */
-@media (max-width:759px){
-#oyn-as .s:not(.final) h2.c,#oyn-as .s:not(.final) p.c{text-align:left}
-#oyn-as .plan h2,#oyn-as .plan p{text-align:center}
-#oyn-as .top{padding-top:22px}#oyn-as .top img{width:104px;height:70px}
-#oyn-as .hero{padding-top:10px}
-#oyn-as .badge{margin-bottom:12px}
-#oyn-as .lead{font-size:15px;margin-top:10px}
-#oyn-as .hero .pricebox{margin-top:22px;padding:12px 16px 10px}
-#oyn-as .hero .now b{font-size:48px}#oyn-as .hero .now span{font-size:17px}#oyn-as .hero .was{font-size:15px}#oyn-as .hero .per{font-size:14px}
-#oyn-as .hero .keep{margin-top:14px;padding:8px 12px;font-size:14px}
-#oyn-as .dl{font-size:14px;margin-top:12px}
-#oyn-as .hero .cd{margin-top:10px}
-#oyn-as .hero .cdt{display:none}
-#oyn-as .hero .cdn div{min-width:58px;padding:3px 6px 2px}
-#oyn-as .hero .cdn b{font-size:24px}
-#oyn-as .hero .oyn-cta{margin-top:18px}
-#oyn-as .oyn-cta{letter-spacing:-.4px;padding:14px 4px}
-#oyn-as .plan{padding-left:12px;padding-right:12px}
-#oyn-as .two{gap:20px}
-#oyn-as .two.rev .pol{order:-1;width:86%;max-width:320px;margin:0 auto}
-#oyn-as .tg{display:flex;align-items:stretch;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:24px -20px;padding:4px 20px 16px;scroll-padding:0 20px;overscroll-behavior-x:contain}
-#oyn-as .tc{flex:0 0 82%;max-width:300px;scroll-snap-align:start;display:flex;align-items:flex-start;justify-content:center}
-#oyn-as .gar{grid-template-columns:96px 1fr;gap:0 16px;align-items:center}
-#oyn-as .gar>div+div{display:contents}
-#oyn-as .gar h2{grid-column:2;margin:0}
-#oyn-as .gar p{grid-column:1 / -1;margin-top:12px}
-#oyn-as .seal{width:96px;height:96px}#oyn-as .seal b{font-size:38px}#oyn-as .seal small{font-size:10px}
-#oyn-as .hero.cmp .pricebox{margin-top:16px;padding:8px 16px 6px;max-width:268px}#oyn-as .hero.cmp .keep{margin-top:10px;padding:6px 12px}#oyn-as .hero.cmp .lead{margin-top:8px}#oyn-as .hero.cmp .dl{margin-top:8px}#oyn-as .hero.cmp .oyn-cta{margin-top:14px}
-#oyn-as .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#fff;border-top:2px solid var(--tx);padding:6px 12px calc(8px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
-#oyn-as .bar.on{transform:none;visibility:visible}
-#oyn-as .bcd{font-size:13px;font-weight:700;text-align:center;line-height:1.3;color:var(--tx);font-variant-numeric:tabular-nums}
-#oyn-as .bcd b{color:var(--or-ink)}
-#oyn-as .bar .oyn-cta{margin:4px auto 0;min-height:48px;padding:8px 10px;max-width:none;box-shadow:0 3px 0 var(--tx)}
-}
-@media (max-width:380px){
-#oyn-as h1{font-size:30px}
-#oyn-as .badge{font-size:11.5px;letter-spacing:.2px;padding:5px 10px}
-#oyn-as .hero .now b{font-size:44px}#oyn-as .top img{width:90px;height:61px}#oyn-as .lead{font-size:14px}#oyn-as .hero .cdn b{font-size:21px}#oyn-as .hero .keep{padding:4px 8px;margin-top:8px}#oyn-as .dl,#oyn-as .hero .cd{margin-top:4px}#oyn-as .hero .oyn-cta{margin-top:8px}
-#oyn-as .cupos{margin-top:12px;font-size:16px}
-}
-/* ---------- escritorio ---------- */
-@media (min-width:760px){
-#oyn-as .s{padding:var(--sec-y-lg) 0}
-#oyn-as .top{padding-top:30px}#oyn-as .top img{width:130px;height:88px}#oyn-as .hero .lead{max-width:720px;font-size:17px}#oyn-as .hero .w.n{max-width:920px}#oyn-as .hero .now b{font-size:64px}#oyn-as .hero .keep{max-width:600px}#oyn-as .hero .dl{max-width:720px}#oyn-as .hero .keep{margin-top:12px}
-#oyn-as .hero{padding:8px 0 60px}
-#oyn-as .badge{font-size:14px;letter-spacing:.6px;margin-bottom:12px}
-#oyn-as .lead{font-size:18px}#oyn-as .dl{font-size:17px}
-#oyn-as .pricebox{margin-top:22px;padding:16px 24px 14px}#oyn-as .now b{font-size:72px}
-#oyn-as .cd{margin:10px 0 2px}#oyn-as .cdn div{min-width:76px;padding:5px 6px 4px}#oyn-as .cdn b{font-size:30px}
-#oyn-as .hero .oyn-cta{margin-top:18px}
-#oyn-as .two{grid-template-columns:1fr 1fr;gap:48px}
-#oyn-as .two.rev .pol{order:-1}
-#oyn-as .gar{grid-template-columns:auto 1fr;max-width:720px;margin:0 auto}
-#oyn-as .grid4{grid-template-columns:1fr 1fr}
-#oyn-as .tg{display:block;columns:3;column-gap:18px}
-#oyn-as .tc{display:block;break-inside:avoid;margin:0 0 18px}
-#oyn-as .tc img{max-height:none}
-#oyn-as .plan{padding:32px 40px 34px}
-#oyn-as .apoyo{padding:24px 28px}
-#oyn-as .apoyo .chk,#oyn-as .apoyo .grid4{grid-template-columns:1fr 1fr;column-gap:28px}
-#oyn-as .apoyo .chk li:nth-child(2),#oyn-as .apoyo .card:nth-child(2){border-top:0}
-}
-
-/* ---------- propio de /asesoria ---------- */
-#oyn-as .top img.lg{width:96px;height:auto}
-@media (min-width:760px){#oyn-as .top img.lg{width:120px}}
-#oyn-as .eb{display:block;font-size:13px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--ol-ink);margin-bottom:8px}
-#oyn-as .hero{text-align:left;padding-bottom:48px}
-#oyn-as .hero .w{display:block}
-#oyn-as .hw{display:grid;gap:26px;align-items:center}
+#oyn-as h1,#oyn-as h2{font-family:var(--serif);font-weight:700;letter-spacing:-.3px;text-wrap:balance;color:var(--tx)}
+#oyn-as h1{font-size:38px;line-height:1.1;margin-bottom:18px}
+#oyn-as h2{font-size:31px;line-height:1.15;margin-bottom:18px}
+#oyn-as h1 em,#oyn-as h2 em{font-style:italic;font-weight:600;color:var(--a-ink)}
+#oyn-as h2 em.b{color:var(--b-ink)}#oyn-as h2 em.o{color:var(--ol-ink)}#oyn-as h2 em.t{color:var(--tc-ink)}
+#oyn-as h3{font-size:18px;line-height:1.3}
+#oyn-as .eb{display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:var(--b-ink);margin-bottom:12px}
+#oyn-as .eb::before{content:"";width:26px;height:2px;background:var(--b);border-radius:2px}
+#oyn-as .eb.c{justify-content:center}
+#oyn-as .eb.o{color:var(--ol-ink)}#oyn-as .eb.o::before{background:var(--ol)}
+#oyn-as .eb.a{color:var(--a-ink)}#oyn-as .eb.a::before{background:var(--a)}
+/* botón píldora: terracota + letra café */
+#oyn-as .cta{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;max-width:420px;min-height:56px;margin:22px auto 0;padding:14px 22px;
+border-radius:999px;background:var(--tc);color:var(--tx)!important;font-weight:800;font-size:17px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;
+text-decoration:none!important;text-align:center;text-wrap:balance;box-shadow:0 8px 20px rgba(232,125,65,.35);transition:background-color .15s,transform .15s,box-shadow .15s}
+#oyn-as .cta:hover{background:var(--tc-h);transform:translateY(-1px);box-shadow:0 10px 24px rgba(232,125,65,.42)}
+#oyn-as .cta:focus-visible,#oyn-as summary:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
+#oyn-as .fine{font-size:14px;line-height:1.45;margin:12px auto 0;max-width:420px;text-align:center}
+#oyn-as .price{font-family:var(--serif);color:var(--tc-ink);font-weight:700;line-height:1;display:flex;align-items:baseline;justify-content:center;gap:8px}
+#oyn-as .price b{font-size:64px;letter-spacing:-1px}#oyn-as .price span{font-size:20px;font-family:var(--sans);font-weight:800}
+/* logo */
+#oyn-as .top{padding:22px 22px 0;text-align:center;background:var(--a-t)}
+#oyn-as .top img{width:92px;margin:0 auto}
+/* hero */
+#oyn-as .hero{background:linear-gradient(170deg,var(--a-t) 0%,var(--a-t) 45%,var(--bg) 100%);padding:18px 0 64px}
+#oyn-as .hw{display:grid;gap:34px;align-items:center}
 #oyn-as .hw>div{min-width:0}
-#oyn-as .hero h1{margin-bottom:14px}
-#oyn-as .hero .lead{margin:0;max-width:none;font-size:18px;line-height:1.5}
-#oyn-as .hero p+p{margin-top:10px}
-#oyn-as .hero .lead2{font-size:16px}
-#oyn-as .offer{background:#fff;border:2px solid var(--ol);border-radius:var(--r-lg);box-shadow:var(--sh-card);padding:18px 16px 16px;margin-top:22px;text-align:center}
-#oyn-as .offer .inc{font-weight:700;font-size:16px;line-height:1.35;margin:0 auto;max-width:360px;color:var(--ol-ink)}
-#oyn-as .offer .now{margin-top:8px}
-#oyn-as .offer .now b{font-size:60px}
-#oyn-as .offer .oyn-cta{margin-top:14px}
-#oyn-as .offer .fine{margin-top:12px}
-#oyn-as .photo{border-radius:var(--r-xl);box-shadow:var(--sh-img);width:100%;height:auto}
-#oyn-as .hp{max-width:520px;margin:0 auto;width:100%}
-#oyn-as .panel{background:#fff;border:1.5px solid #EFDCCB;border-radius:var(--r-md);padding:8px 18px;box-shadow:var(--sh-card)}
-#oyn-as .panel .chk li{padding-top:11px;padding-bottom:11px}
-#oyn-as .panel .chk li::before{top:13px}
-#oyn-as .close{margin-top:22px;font-size:18px}
-#oyn-as .quote{margin:24px 0 0;padding:16px 18px;border-left:4px solid var(--pk);background:#fff;border-radius:0 12px 12px 0;font-size:19px;line-height:1.45;color:var(--pk-ink);font-weight:700}
-#oyn-as .quote p+p{margin-top:8px;font-weight:400;color:var(--tx);font-size:17px}
-#oyn-as .mats{margin:4px auto 24px;border-radius:14px;box-shadow:var(--sh-img);width:min(100%,720px)}
-#oyn-as .inc6{list-style:none;padding:0;margin:0;display:grid;gap:12px;counter-reset:n}
-#oyn-as .inc6 li{background:#fff;border:1.5px solid #EFDCCB;border-radius:14px;padding:16px 16px 14px 60px;position:relative;font-size:16px}
-#oyn-as .inc6 li::before{counter-increment:n;content:counter(n);position:absolute;left:16px;top:15px;width:30px;height:30px;border-radius:50%;background:var(--or-ink);color:#fff;font-weight:700;font-size:16px;line-height:30px;text-align:center}
-#oyn-as .inc6 h3{font-size:18px;margin-bottom:4px}
-#oyn-as .inc6 p+p{margin-top:4px}
-#oyn-as .inc6 li.star{border:2px solid var(--ol)}
-#oyn-as .due{background:rgba(172,161,71,.22);border-radius:12px;padding:14px 16px;margin-top:16px;font-weight:700;text-align:center;font-size:17px}
-#oyn-as .tc figure{margin:0}
-#oyn-as .tq{font-weight:700;color:var(--pk-ink);font-size:16px;line-height:1.4;margin:2px 4px 12px!important;text-align:left}
-#oyn-as .tc{display:flex;flex-direction:column}
-#oyn-as .bio .photo{max-width:380px;margin:0 auto}
-#oyn-as .bio .two>div:last-child{order:-1}
-#oyn-as .bio .cred li b{display:block}
-#oyn-as .plan .chk{text-align:left;max-width:360px;margin:6px auto 0}
-#oyn-as .plan .lbl{font-weight:700;margin-top:14px}
-#oyn-as .multi{background:var(--cr);border-radius:14px;padding:16px;margin-top:20px;text-align:left;font-size:16px}
-#oyn-as .multi h3{font-size:18px;margin-bottom:6px}
-#oyn-as .multi p,#oyn-as .plan .multi p{text-align:left;margin-top:6px}
-#oyn-as .multi ul{list-style:none;padding:0;margin:6px 0 0;font-weight:700}
-#oyn-as .book{max-width:520px;margin:40px auto 0}
-#oyn-as .book h2{text-align:center}
-#oyn-as .book .steps li{align-items:flex-start;font-size:16px}
-#oyn-as .book .steps li b{display:block;font-size:18px;margin-bottom:2px}
-#oyn-as .book .steps li p+p{margin-top:6px}
-#oyn-as .warm{background:#fff;border:1.5px solid #EFDCCB;border-left:6px solid var(--ol);border-radius:16px;padding:22px 20px;max-width:720px;margin:0 auto}
-#oyn-as .warm h2{color:var(--ol-ink);font-size:24px}
-#oyn-as .warm .last{font-weight:700;margin-top:14px}
-#oyn-as details div p+p{margin-top:8px}
-#oyn-as .final .ul3{list-style:none;padding:0;margin:14px 0;font-weight:700;font-size:18px;line-height:1.6}
-#oyn-as .final .now{margin-top:18px}
-#oyn-as .final .now b{font-size:64px}
-#oyn-as .final .inc{font-weight:700;color:var(--ol-ink);margin-top:6px}
-#oyn-as .bline{font-size:13px;font-weight:700;text-align:center;line-height:1.3}
-#oyn-as .bline b{color:var(--or-ink)}
+#oyn-as .lead{font-size:18.5px;line-height:1.5}
+#oyn-as .hero p.sub{font-size:16.5px}
+#oyn-as .hero .nr{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--b-ink);font-weight:600;margin-top:16px}
+#oyn-as .offer{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:20px 18px 18px;margin-top:24px;text-align:center;border-top:5px solid var(--go)}
+#oyn-as .offer .inc{font-size:13.5px;font-weight:800;letter-spacing:.6px;text-transform:uppercase;color:var(--ol-ink);line-height:1.4;max-width:340px;margin:0 auto 10px}
+/* fotos en arco con bloque de color detrás */
+#oyn-as .arch{position:relative;max-width:400px;margin:0 auto;width:100%}
+#oyn-as .arch::before{content:"";position:absolute;inset:22px -14px -14px 22px;border-radius:999px 999px 28px 28px;background:var(--b);opacity:.55}
+#oyn-as .arch.lv::before{background:var(--a);opacity:.7}
+#oyn-as .arch img{position:relative;width:100%;border-radius:999px 999px 28px 28px;box-shadow:var(--sh-img)}
+/* para ti */
+#oyn-as .chk{list-style:none;padding:0;display:grid;gap:12px}
+#oyn-as .chk li{position:relative;padding-left:38px;line-height:1.5}
+#oyn-as .chk li::before{content:"✓";position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--ol);color:var(--tx);font-weight:800;font-size:14px;line-height:26px;text-align:center}
+#oyn-as .note{margin-top:28px;background:var(--b-t);border-radius:var(--r);padding:20px 22px}
+#oyn-as .note p:last-child{font-family:var(--serif);font-style:italic;font-size:20px;line-height:1.35;color:var(--b-ink);font-weight:600}
+/* qué haremos juntas */
+#oyn-as .two{display:grid;gap:34px;align-items:center}
+#oyn-as .photo{border-radius:var(--r);box-shadow:var(--sh-img);width:100%}
+#oyn-as .pull{position:relative;margin-top:28px;padding:6px 0 0 44px}
+#oyn-as .pull::before{content:"“";position:absolute;left:0;top:-14px;font-family:var(--serif);font-size:82px;line-height:1;color:var(--b)}
+#oyn-as .pull p:first-child{font-family:var(--serif);font-style:italic;font-weight:700;font-size:24px;line-height:1.3;color:var(--b-ink)}
+#oyn-as .pull p+p{font-size:17px}
+/* qué incluye */
+#oyn-as .incl{background:var(--a-t)}
+#oyn-as .mats{border-radius:var(--r);box-shadow:var(--sh-img);width:min(100%,760px);margin:8px auto 30px}
+#oyn-as .nums{list-style:none;padding:0;display:grid;gap:0 40px;counter-reset:n}
+#oyn-as .nums li{counter-increment:n;display:grid;grid-template-columns:52px 1fr;gap:4px 14px;padding:18px 0;border-top:1px solid var(--a-t2)}
+#oyn-as .nums li::before{content:"0" counter(n);grid-row:1 / span 3;font-family:var(--serif);font-style:italic;font-weight:700;font-size:38px;line-height:1;color:var(--a-ink)}
+#oyn-as .nums li p{font-size:16px;margin:0}
+#oyn-as .nums li.star{background:#fff;border-radius:16px;border-top-color:transparent;padding:18px 16px;box-shadow:var(--sh)}
+#oyn-as .nums li.star::before{color:var(--tc-ink)}
+#oyn-as .due{display:table;margin:26px auto 0;background:var(--go-t);color:var(--go-ink);border-radius:999px;padding:12px 22px;font-weight:800;text-align:center;font-size:16px;line-height:1.4}
+/* testimonios */
+#oyn-as .tes{background:var(--b-t)}
+#oyn-as .tg{display:grid;gap:16px;margin:28px 0}
+#oyn-as .tc{background:#fff;border-radius:var(--r);padding:16px;box-shadow:var(--sh)}
+#oyn-as .tq{font-family:var(--serif);font-style:italic;font-weight:700;font-size:18px;line-height:1.35;color:var(--b-ink);margin-bottom:14px}
+#oyn-as .tc img{width:100%;border-radius:12px;max-height:470px;object-fit:contain}
+/* bio */
+#oyn-as .cred{list-style:none;padding:0;display:grid;gap:10px;margin:18px 0}
+#oyn-as .cred li{background:var(--a-t);border-radius:14px;padding:12px 16px;font-size:15.5px;line-height:1.4}
+#oyn-as .cred b{display:block;color:var(--a-ink)}
+#oyn-as .bio .q{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.4;color:var(--a-ink);font-weight:600}
+/* valor */
+#oyn-as .plan{max-width:540px;margin:0 auto;background:#fff;border-radius:26px;box-shadow:var(--sh);overflow:hidden}
+#oyn-as .plan .ph{background:var(--a-t2);padding:22px 20px 20px;text-align:center}
+#oyn-as .plan .ph h2{font-size:24px;margin:0 0 10px;color:var(--a-ink)}
+#oyn-as .plan .pb{padding:22px 22px 24px}
+#oyn-as .plan .lbl{font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:13px;color:var(--ol-ink);margin-bottom:12px}
+#oyn-as .multi{background:var(--b-t);border-radius:16px;padding:18px;margin-top:22px;font-size:16px}
+#oyn-as .multi h3{font-family:var(--serif);font-size:21px;color:var(--b-ink);margin-bottom:6px}
+#oyn-as .multi ul{list-style:none;padding:0;margin-top:6px;font-weight:800}
+#oyn-as .book{max-width:560px;margin:52px auto 0}
+#oyn-as .tl{list-style:none;padding:0;position:relative}
+#oyn-as .tl::before{content:"";position:absolute;left:21px;top:20px;bottom:20px;width:2px;background:var(--go)}
+#oyn-as .tl li{position:relative;padding:0 0 26px 62px}
+#oyn-as .tl li:last-child{padding-bottom:0}
+#oyn-as .tl .ic{position:absolute;left:0;top:0;width:44px;height:44px;border-radius:50%;background:var(--go-t);border:2px solid var(--go);display:flex;align-items:center;justify-content:center;font-size:20px}
+#oyn-as .tl b{display:block;font-size:18px;margin-bottom:4px;color:var(--go-ink)}
+#oyn-as .tl p{font-size:16px}#oyn-as .tl p+p{margin-top:6px}
+/* antes de reservar */
+#oyn-as .warm{background:var(--ol-t);border-radius:26px;padding:28px 22px;max-width:760px;margin:0 auto}
+#oyn-as .warm .last{margin-top:16px;font-family:var(--serif);font-style:italic;font-weight:700;font-size:20px;line-height:1.35;color:var(--ol-ink)}
+/* FAQ */
+#oyn-as details{border-bottom:1px solid #E3CDB8}
+#oyn-as details:first-of-type{border-top:1px solid #E3CDB8}
+#oyn-as summary{cursor:pointer;list-style:none;position:relative;padding:18px 44px 18px 0;font-weight:700;font-size:17.5px;line-height:1.35;min-height:56px}
+#oyn-as summary::-webkit-details-marker{display:none}
+#oyn-as summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:var(--a-t2);color:var(--a-ink);font-size:22px;line-height:29px;text-align:center}
+#oyn-as details[open] summary::after{content:"\2212"}
+#oyn-as details>div{padding:0 0 18px;font-size:16.5px}
+#oyn-as details>div p+p{margin-top:8px}
+/* cierre */
+#oyn-as .final{background:linear-gradient(180deg,var(--bg) 0%,var(--a-t) 55%,var(--b-t) 100%);text-align:center}
+#oyn-as .final .tri{list-style:none;padding:0;margin:18px 0;font-family:var(--serif);font-style:italic;font-weight:700;font-size:22px;line-height:1.5;color:var(--a-ink)}
+#oyn-as .final .price{margin-top:26px}
+#oyn-as .final .inc{font-weight:800;color:var(--ol-ink);margin-top:8px;font-size:15px}
+#oyn-as .foot{background:var(--b-t);text-align:center;font-size:14px;padding:6px 16px 26px}
+/* barra fija (móvil) */
+#oyn-as .bar{display:none}
+@media (prefers-reduced-motion:reduce){#oyn-as *{transition:none!important}}
 @media (max-width:759px){
-#oyn-as .hero{padding-top:6px}
-#oyn-as .hero h1{font-size:31px}
-#oyn-as .hero .lead{font-size:17px}
-#oyn-as .tg{margin-top:20px}
-#oyn-as .tc{flex-basis:84%}
-#oyn-as .tc img{max-height:460px}
-#oyn-as .bio .two.rev .photo{width:86%}
+#oyn-as .hp{order:2}
+#oyn-as .eb.c::before{display:none}
+#oyn-as .arch{max-width:300px}
+#oyn-as .tg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;margin:26px -22px;padding:4px 22px 18px;scroll-padding:0 22px;overscroll-behavior-x:contain}
+#oyn-as .tc{flex:0 0 84%;max-width:310px;scroll-snap-align:start}
+#oyn-as .bio .two>div:last-child{order:-1}
+#oyn-as .bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:99999;background:var(--bg);border-top:1px solid #E3CDB8;box-shadow:0 -6px 18px rgba(58,46,40,.10);padding:6px 14px calc(8px + env(safe-area-inset-bottom));transform:translateY(110%);visibility:hidden;transition:transform .25s,visibility .25s}
+#oyn-as .bar.on{transform:none;visibility:visible}
+#oyn-as .bline{font-size:13px;font-weight:700;text-align:center;line-height:1.3}
+#oyn-as .bline b{color:var(--tc-ink)}
+#oyn-as .bar .cta{margin:5px auto 0;min-height:48px;padding:8px 14px;max-width:none;font-size:16px;box-shadow:none}
 }
+@media (max-width:380px){#oyn-as h1{font-size:33px}#oyn-as h2{font-size:27px}#oyn-as .price b{font-size:56px}}
 @media (min-width:760px){
-#oyn-as .hw{grid-template-columns:1.1fr .9fr;gap:48px}
-#oyn-as .hero h1{font-size:44px}
-#oyn-as .hero{padding-top:10px}
-#oyn-as .inc6{grid-template-columns:1fr 1fr}
-#oyn-as .tg{columns:4;column-gap:16px}
-#oyn-as .warm{padding:30px 34px}
+#oyn-as .s{padding:92px 0}
+#oyn-as h1{font-size:52px}#oyn-as h2{font-size:40px}
+#oyn-as .top{padding-top:28px}#oyn-as .top img{width:110px}
+#oyn-as .hero{padding:24px 0 92px}
+#oyn-as .hw{grid-template-columns:1.15fr .85fr;gap:64px}
+#oyn-as .two{grid-template-columns:1fr 1fr;gap:64px}
+#oyn-as .chk{grid-template-columns:1fr 1fr;gap:16px 36px}
+#oyn-as .nums{grid-template-columns:1fr 1fr}
+#oyn-as .nums li:nth-child(2){border-top:1px solid var(--a-t2)}
+#oyn-as .tg{grid-template-columns:repeat(4,1fr);align-items:start}
+#oyn-as .bio .two{grid-template-columns:.8fr 1.2fr}
+#oyn-as .warm{padding:40px 46px}
+#oyn-as .plan .pb{padding:26px 34px 30px}
 }
-/* ---------- paleta Orejas y Narices (5-dic-2026): colores solo en fondos, bordes e íconos; TODO el texto en café ---------- */
-#oyn-as{--cr:#FAF1E8;--du:#F5E5D4;--or:#E87D41;--cta-bg:#E87D41;--or-hover:#EE9460;--ol:#AAA155;--go:#E1A24B;--pk:#CE8EBF;--lv:#B4B9D9;
---tx:#3A2E28;--tx2:#3A2E28;--cta-fg:#3A2E28;--or-ink:#3A2E28;--ol-ink:#3A2E28;--pk-ink:#3A2E28;background:var(--cr)}
-#oyn-as .s.du::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 16' preserveAspectRatio='none'%3E%3Cpath d='M0 10C23 2 47 2 70 8s47 8 70 2v6H0z' fill='%23F5E5D4'/%3E%3C/svg%3E")}
-#oyn-as .s.cr::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 16' preserveAspectRatio='none'%3E%3Cpath d='M0 10C23 2 47 2 70 8s47 8 70 2v6H0z' fill='%23FAF1E8'/%3E%3C/svg%3E")}
-#oyn-as .top,#oyn-as .foot,#oyn-as .bar{background:var(--cr)}
-#oyn-as h1 em{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M3 7c18-5 34-5 52-2s36 3 62-3' fill='none' stroke='%23E1A24B' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E")}
-#oyn-as .chk li::before{color:var(--tx)}
-#oyn-as .eb{display:inline-block;background:var(--lv);border-radius:var(--r-pill);padding:4px 12px;font-size:12px;margin-bottom:12px}
-#oyn-as .eb.c{display:table;margin-left:auto;margin-right:auto}
-#oyn-as .offer{border-color:var(--go)}
-#oyn-as .inc6 li::before{background:var(--go);color:var(--tx)}
-#oyn-as .inc6 li.star{border-color:var(--ol)}
-#oyn-as .due{background:var(--go)}
-#oyn-as .quote{background:var(--lv);border-left-color:var(--pk)}
-#oyn-as .tc{border-top:5px solid var(--pk)}
-#oyn-as .tc:nth-child(even){border-top-color:var(--lv)}
-#oyn-as .multi{background:var(--lv)}
-#oyn-as .cred{border-left-color:var(--pk)}
-#oyn-as .warm{border-left-color:var(--ol)}
-#oyn-as .plan{border-color:var(--or)}
-#oyn-as summary::after{color:var(--tx)}
-#oyn-as .bar{border-top-color:var(--tx)}
-@media (max-width:759px){#oyn-as .eb.c{margin-left:0}}
-
 </style>
-<div class="top"><img class="lg" src="/img/as-logo.webp" width="360" height="358" decoding="async" alt="Orejas y Narices: bienestar canino integral"></div>
+<div class="top"><img src="/img/as-logo.webp" width="360" height="358" decoding="async" alt="Orejas y Narices: bienestar canino integral"></div>
 <section class="hero"><div class="w"><div class="hw">
 <div>
 <h1>Asesoría nutricional <em>personalizada</em> <span style="white-space:nowrap">🐶🥕🥩</span></h1>
 <p class="lead">Te ayudo a crear una alimentación natural, completa y equilibrada para tu perrunito, adaptada a sus necesidades y también a tu realidad.</p>
-<p class="lead2">Podemos trabajar con alimentación cocida, cruda o mixta, teniendo en cuenta su etapa de vida, requerimientos, alimentación actual y lo que realmente funciona para tu rutina y presupuesto.</p>
-<p class="lead2"><b>No vas a recibir simplemente una receta.</b></p>
-<p class="lead2">Vas a tener un plan nutricional formulado especialmente para tu perrunito y mi acompañamiento durante 2 meses para ayudarte a llevarlo a la práctica con tranquilidad.</p>
+<p class="sub">Podemos trabajar con alimentación cocida, cruda o mixta, teniendo en cuenta su etapa de vida, requerimientos, alimentación actual y lo que realmente funciona para tu rutina y presupuesto.</p>
+<p class="nr">No vas a recibir simplemente una receta.</p>
+<p class="sub">Vas a tener un plan nutricional formulado especialmente para tu perrunito y mi acompañamiento durante 2 meses para ayudarte a llevarlo a la práctica con tranquilidad.</p>
 <div class="offer">
 <p class="inc">Consulta 1:1 + plan nutricional personalizado + 2 meses de acompañamiento</p>
-<div class="now"><b>$97</b><span>USD</span></div>
-<a class="oyn-cta" id="oyn-as-cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA 🐶❤️</span></span></a>
+<div class="price"><b>$97</b><span>USD</span></div>
+<a class="cta" id="oyn-as-cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA 🐶❤️</span></span></a>
 <p class="fine">Atención virtual · Google Meet · Disponible para familias de diferentes países</p>
 </div>
 </div>
-<div class="hp"><img class="photo" src="/img/c9851aa6d0be.webp" srcset="/img/c9851aa6d0be.webp 520w, /img/20355d1a2348.webp 1040w" sizes="(min-width:760px) 420px, calc(100vw - 40px)" width="520" height="420" fetchpriority="high" decoding="async" alt="Daniela, asesora nutricional canina, abrazando a su perrito Charlie en casa"></div>
+<div class="hp"><div class="arch"><img src="/img/aa68e4f9d428.webp" srcset="/img/aa68e4f9d428.webp 400w, /img/e79921493d02.webp 800w" sizes="(min-width:760px) 400px, 300px" width="400" height="480" fetchpriority="high" decoding="async" alt="Daniela, asesora nutricional canina, abrazando a su perrito Charlie en casa"></div></div>
 </div></div></section>
 
-<section class="s cr"><div class="w n">
-<span class="eb">¿Esta asesoría puede ayudarte?</span>
-<h2>Puede ser para ti si… 🌿</h2>
-<div class="panel"><ul class="chk"><li>Quieres empezar a preparar comida casera y no sabes cómo hacerlo de forma completa y equilibrada.</li><li>Ya alimentas a tu perrunito con comida casera y quieres revisar si estás cubriendo sus necesidades nutricionales.</li><li>Tu perrunito come poco, es selectivo o no disfruta mucho su comida.</li><li>Quieres complementar sus croquetas con alimentos frescos de una forma más organizada.</li><li>Encuentras información diferente en internet y necesitas una guía clara para tomar decisiones.</li><li>Quieres saber cuánto darle, qué ingredientes utilizar y cómo organizar su alimentación.</li><li>Buscas una dieta que pueda adaptarse a sus necesidades, pero también a tu rutina y presupuesto.</li></ul></div>
-<div class="close"><p>No importa si estás empezando desde cero o si ya llevas tiempo alimentándolo de forma natural.</p>
-<p><b>La idea es partir exactamente desde donde están hoy.</b></p></div>
+<section class="s bg"><div class="w">
+<div class="n" style="max-width:none">
+<span class="eb o">¿Esta asesoría puede ayudarte?</span>
+<h2>Puede ser para ti <em class="o">si…</em> 🌿</h2>
+<ul class="chk"><li>Quieres empezar a preparar comida casera y no sabes cómo hacerlo de forma completa y equilibrada.</li><li>Ya alimentas a tu perrunito con comida casera y quieres revisar si estás cubriendo sus necesidades nutricionales.</li><li>Tu perrunito come poco, es selectivo o no disfruta mucho su comida.</li><li>Quieres complementar sus croquetas con alimentos frescos de una forma más organizada.</li><li>Encuentras información diferente en internet y necesitas una guía clara para tomar decisiones.</li><li>Quieres saber cuánto darle, qué ingredientes utilizar y cómo organizar su alimentación.</li><li>Buscas una dieta que pueda adaptarse a sus necesidades, pero también a tu rutina y presupuesto.</li></ul>
+<div class="note"><p>No importa si estás empezando desde cero o si ya llevas tiempo alimentándolo de forma natural.</p>
+<p>La idea es partir exactamente desde donde están hoy.</p></div>
+</div>
 </div></section>
 
-<section class="s du"><div class="w"><div class="two">
+<section class="s bg2"><div class="w"><div class="two">
 <div>
 <span class="eb">¿Qué vamos a hacer juntas?</span>
-<h2>Primero quiero conocer realmente a tu perrunito 🐶</h2>
+<h2>Primero quiero conocer <em class="b">realmente</em> a tu perrunito 🐶</h2>
 <p>Antes de formular su alimentación reviso su historia, alimentación actual, estado de salud, etapa de vida, estilo de vida y todo lo que pueda ser relevante para su caso.</p>
 <p>A partir de ahí construyo un plan nutricional personalizado para él o ella.</p>
 <p>En las dietas caseras calculo sus cantidades y nutrientes tomando como referencia los estándares nutricionales del National Research Council (NRC) y sus requerimientos individuales.</p>
@@ -382,52 +219,52 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 <p>Durante los siguientes 2 meses seguimos observando cómo responde y puedo acompañarte con las dudas o ajustes que vayan apareciendo.</p>
 </div>
 <div><img class="photo" src="/img/as-preparacion.webp" width="900" height="346" loading="lazy" decoding="async" alt="Porciones de dieta cruda casera servidas en recipientes, preparadas para un perrunito">
-<blockquote class="quote"><p>No quiero entregarte un PDF y dejarte sola.</p>
+<blockquote class="pull"><p>No quiero entregarte un PDF y dejarte sola.</p>
 <p>Quiero que entiendas el plan, sepas cómo aplicarlo y tengas acompañamiento mientras tú y tu perrunito se adaptan.</p></blockquote>
 </div>
 </div></div></section>
 
-<section class="s cr"><div class="w">
-<span class="eb c">Todo lo que recibes con tu asesoría</span>
-<h2 class="c">¿Qué incluye? 🥕📋</h2>
+<section class="s incl"><div class="w">
+<span class="eb a c">Todo lo que recibes con tu asesoría</span>
+<h2 class="c">¿Qué <em>incluye</em>? 🥕📋</h2>
 <img class="mats" src="/img/as-materiales.webp" width="1040" height="585" loading="lazy" decoding="async" alt="Materiales reales de la asesoría en pantallas: plan nutricional, guía de ingredientes, guía de preparación y guía de transición">
-<ol class="inc6"><li><h3>Consulta virtual 1:1 de una hora</h3><p>Nos vemos por Google Meet.</p><p>Conozco a fondo a tu perrunito, resolvemos tus dudas y hablamos sobre cómo llevar su nueva alimentación a tu vida real.</p></li><li><h3>Plan nutricional personalizado</h3><p>Recibes un PDF con su dieta base, cantidades exactas, distribución diaria e ideas de menú.</p></li><li><h3>Suplementos, snacks y cuidado dental</h3><p>Incluyo recomendaciones de complementos o suplementos cuando su caso lo requiere, además de ideas de snacks, premios y cuidado dental.</p></li><li><h3>Guía de ingredientes</h3><p>Para que tengas alternativas y puedas variar alimentos de forma segura sin perder el equilibrio nutricional.</p></li><li><h3>Guías de preparación y transición</h3><p>Te explico cómo preparar su alimentación según sea cruda, cocida o mixta y cómo hacer el cambio progresivamente.</p></li><li class="star"><h3>Dos meses de acompañamiento</h3><p>Después de recibir el plan puedes escribirme por email para resolver dudas, contarme cómo va y revisar los ajustes que puedan ser necesarios durante el proceso.</p></li></ol>
+<ol class="nums"><li><h3>Consulta virtual 1:1 de una hora</h3><p>Nos vemos por Google Meet.</p><p>Conozco a fondo a tu perrunito, resolvemos tus dudas y hablamos sobre cómo llevar su nueva alimentación a tu vida real.</p></li><li><h3>Plan nutricional personalizado</h3><p>Recibes un PDF con su dieta base, cantidades exactas, distribución diaria e ideas de menú.</p></li><li><h3>Suplementos, snacks y cuidado dental</h3><p>Incluyo recomendaciones de complementos o suplementos cuando su caso lo requiere, además de ideas de snacks, premios y cuidado dental.</p></li><li><h3>Guía de ingredientes</h3><p>Para que tengas alternativas y puedas variar alimentos de forma segura sin perder el equilibrio nutricional.</p></li><li><h3>Guías de preparación y transición</h3><p>Te explico cómo preparar su alimentación según sea cruda, cocida o mixta y cómo hacer el cambio progresivamente.</p></li><li class="star"><h3>Dos meses de acompañamiento</h3><p>Después de recibir el plan puedes escribirme por email para resolver dudas, contarme cómo va y revisar los ajustes que puedan ser necesarios durante el proceso.</p></li></ol>
 <p class="due">Recibes tu plan nutricional en máximo 2 días hábiles después de nuestra consulta.</p>
 </div></section>
 
-<section class="s du"><div class="w">
-<div class="n" style="margin:0 auto">
+<section class="s tes"><div class="w">
+<div class="n">
 <span class="eb">Lo que dicen otras familias</span>
-<h2 class="pinkh">Más de 300 familias ya han pasado por este proceso conmigo 🐶❤️</h2>
+<h2>Más de 300 familias ya han pasado por este proceso <em class="b">conmigo</em> 🐶❤️</h2>
 <p>Una de mis partes favoritas de este trabajo es ver cómo una alimentación más organizada y un acompañamiento claro puede ayudar a que las familias se sientan mucho más tranquilas con lo que están haciendo.</p>
 </div>
 <div class="tg">
-<div class="tc"><p class="tq">“…la información que entregas, la claridad, la Organización, tú calidez, LO HACEN TODO DIFERENTE.”</p><img src="/img/2e494b75f22d.webp" width="340" height="860" loading="lazy" decoding="async" alt="Mensaje de una familia agradeciendo la claridad, la organización y la calidez del acompañamiento, con foto de su perrita comiendo"></div>
-<div class="tc"><p class="tq">“Está comiendo con mucho apetito y sin necesidad de que le ruegue”</p><img src="/img/6a8ede0f9d75.webp" width="340" height="574" loading="lazy" decoding="async" alt="Mensaje por WhatsApp con foto de un perro negro comiendo: está comiendo con mucho apetito"></div>
-<div class="tc"><p class="tq">“Ya alcanzó su peso y está hermosa y feliz 😍”</p><img src="/img/7e8cbfbd12c4.webp" width="340" height="538" loading="lazy" decoding="async" alt="Mensaje por WhatsApp: Roma ya alcanzó su peso y está hermosa y feliz, con foto de Roma en el pasto"></div>
-<div class="tc"><p class="tq">“Gracias por todos los consejos ! Nos está yendo súper bien con su alimentación…”</p><img src="/img/5bc73eb6f21e.webp" width="340" height="675" loading="lazy" decoding="async" alt="Mensaje por WhatsApp con foto de Brandy disfrutando una oreja de cerdo: les está yendo súper bien con su alimentación"></div>
+<figure class="tc"><p class="tq">“…la información que entregas, la claridad, la Organización, tú calidez, LO HACEN TODO DIFERENTE.”</p><img src="/img/2e494b75f22d.webp" width="340" height="860" loading="lazy" decoding="async" alt="Mensaje de una familia agradeciendo la claridad, la organización y la calidez del acompañamiento, con foto de su perrita comiendo"></figure>
+<figure class="tc"><p class="tq">“Está comiendo con mucho apetito y sin necesidad de que le ruegue”</p><img src="/img/6a8ede0f9d75.webp" width="340" height="574" loading="lazy" decoding="async" alt="Mensaje por WhatsApp con foto de un perro negro comiendo: está comiendo con mucho apetito"></figure>
+<figure class="tc"><p class="tq">“Ya alcanzó su peso y está hermosa y feliz 😍”</p><img src="/img/7e8cbfbd12c4.webp" width="340" height="538" loading="lazy" decoding="async" alt="Mensaje por WhatsApp: Roma ya alcanzó su peso y está hermosa y feliz, con foto de Roma en el pasto"></figure>
+<figure class="tc"><p class="tq">“Gracias por todos los consejos ! Nos está yendo súper bien con su alimentación…”</p><img src="/img/5bc73eb6f21e.webp" width="340" height="675" loading="lazy" decoding="async" alt="Mensaje por WhatsApp con foto de Brandy disfrutando una oreja de cerdo: les está yendo súper bien con su alimentación"></figure>
 </div>
-<a class="oyn-cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA</span></span></a>
+<a class="cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA</span></span></a>
 </div></section>
 
-<section class="s cr bio"><div class="w"><div class="two rev">
+<section class="s bg bio"><div class="w"><div class="two">
 <div>
-<h2 class="pinkh">Hola!! Soy Daniela 🙋🏽‍♀️🐶🌻</h2>
+<h2>Hola!! Soy <em>Daniela</em> 🙋🏽‍♀️🐶🌻</h2>
 <p><strong>Soy mamá perruna de Charlie y creadora de Orejas y Narices.</strong></p>
 <p>Desde hace más de 5 años acompaño a familias que quieren alimentar y cuidar mejor a sus perrunitos desde un enfoque natural, consciente y respetuoso.</p>
 <p>Hasta hoy he acompañado a más de 300 familias a través de mis asesorías nutricionales.</p>
-<ul class="cred"><li><b>Certified Professional Canine Nutritionist (CPCN)</b><small>FRI · San Diego, California</small></li><li><b>Certified Pet Nutrition Coach</b><small>NAVC · Orlando, Florida</small></li></ul>
-<p>Para mí, la nutrición es una parte fundamental del bienestar de nuestros perros, pero trabaja de la mano con su atención veterinaria.</p>
+<ul class="cred"><li><b>Certified Professional Canine Nutritionist (CPCN)</b>FRI · San Diego, California</li><li><b>Certified Pet Nutrition Coach</b>NAVC · Orlando, Florida</li></ul>
+<p class="q">Para mí, la nutrición es una parte fundamental del bienestar de nuestros perros, pero trabaja de la mano con su atención veterinaria.</p>
 <p>Mi rol es el de asesora nutricional canina. No soy médica veterinaria ni zootecnista.</p>
 <p>Si durante el proceso encuentro algo que necesita una evaluación clínica, te lo voy a decir con total honestidad y te recomendaré consultar con tu veterinario/a de confianza.</p>
 </div>
-<div><img class="photo" src="/img/add1fffc07d3.webp" srcset="/img/add1fffc07d3.webp 380w, /img/d18d596f314b.webp 760w" sizes="(min-width:760px) 380px, 86vw" width="380" height="475" loading="lazy" decoding="async" alt="Daniela sonriendo junto a Charlie"></div>
+<div><div class="arch lv"><img src="/img/ebfd72ad2714.webp" srcset="/img/ebfd72ad2714.webp 400w, /img/8eac14c9374f.webp 800w" sizes="(min-width:760px) 400px, 300px" width="400" height="480" loading="lazy" decoding="async" alt="Daniela sonriendo junto a Charlie"></div></div>
 </div></div></section>
 
-<section class="s du" id="reservar"><div class="w">
+<section class="s bg2" id="reservar"><div class="w">
 <div class="plan">
-<h2 class="rib">Tu asesoría nutricional personalizada</h2>
-<div class="now"><b>$97</b><span>USD</span></div>
+<div class="ph"><h2>Tu asesoría nutricional personalizada</h2><div class="price"><b>$97</b><span>USD</span></div></div>
+<div class="pb">
 <p class="lbl">Incluye:</p>
 <ul class="chk"><li>Consulta virtual de 1 hora</li><li>Plan nutricional personalizado</li><li>Cantidades exactas y organización diaria</li><li>Guías y materiales complementarios</li><li>Recomendaciones según su caso</li><li>2 meses de acompañamiento por email</li></ul>
 <div class="multi"><h3>¿Tienes más de un <span style="white-space:nowrap">perrunito? 🐶🐶</span></h3>
@@ -435,17 +272,18 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 <p>Cada perrunito adicional tiene un valor de $59 USD y recibe su propio plan nutricional personalizado.</p>
 <p>Ejemplos:</p><ul><li>2 perrunitos: $156 USD</li><li>3 perrunitos: $215 USD</li></ul></div>
 </div>
+</div>
 <div class="book">
-<h2>¿Cómo reservas?</h2>
-<ul class="steps"><li><span aria-hidden="true">💬</span><div><b>1. Me escribes por WhatsApp</b><p>Me cuentas que quieres información sobre la asesoría y me compartes tu nombre y el de tu perrunito.</p><p>Te envío los medios de pago disponibles según tu país y resolvemos cualquier duda que tengas antes de reservar.</p></div></li><li><span aria-hidden="true">📅</span><div><b>2. Agendas tu cita</b><p>Después del pago eliges la fecha y hora disponible que mejor te funcione.</p><p>También recibirás un formulario para que pueda conocer a tu perrunito antes de nuestra consulta.</p></div></li><li><span aria-hidden="true">💻</span><div><b>3. Nos vemos por Google Meet</b><p>Tenemos nuestra consulta y, en máximo 2 días hábiles, recibes por email tu plan nutricional y los materiales correspondientes.</p><p>A partir de ahí comienzan tus 2 meses de acompañamiento por email.</p></div></li></ul>
-<a class="oyn-cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA 🐶❤️</span></span></a>
+<h2 class="c">¿Cómo <em class="t">reservas</em>?</h2>
+<ol class="tl"><li><span class="ic" aria-hidden="true">💬</span><b>1. Me escribes por WhatsApp</b><p>Me cuentas que quieres información sobre la asesoría y me compartes tu nombre y el de tu perrunito.</p><p>Te envío los medios de pago disponibles según tu país y resolvemos cualquier duda que tengas antes de reservar.</p></li><li><span class="ic" aria-hidden="true">📅</span><b>2. Agendas tu cita</b><p>Después del pago eliges la fecha y hora disponible que mejor te funcione.</p><p>También recibirás un formulario para que pueda conocer a tu perrunito antes de nuestra consulta.</p></li><li><span class="ic" aria-hidden="true">💻</span><b>3. Nos vemos por Google Meet</b><p>Tenemos nuestra consulta y, en máximo 2 días hábiles, recibes por email tu plan nutricional y los materiales correspondientes.</p><p>A partir de ahí comienzan tus 2 meses de acompañamiento por email.</p></li></ol>
+<a class="cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA 🐶❤️</span></span></a>
 </div>
 </div></section>
 
-<section class="s cr"><div class="w">
+<section class="s bg"><div class="w">
 <div class="warm">
-<span class="eb">Antes de reservar</span>
-<h2>Hay algo importante que quiero que tengas en cuenta 🌿</h2>
+<span class="eb o">Antes de reservar</span>
+<h2>Hay algo <em class="o">importante</em> que quiero que tengas en cuenta 🌿</h2>
 <p>Para formular su alimentación de la forma más precisa posible, necesito conocer cómo está su estado de salud.</p>
 <p>Por eso es importante que tu perrunito tenga sus controles veterinarios al día.</p>
 <p>Si tiene una condición de salud, toma medicamentos, necesita una dieta terapéutica o hay algo particular que debamos considerar, cuéntamelo cuando me escribas.</p>
@@ -455,8 +293,8 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 </div>
 </div></section>
 
-<section class="s du"><div class="w n">
-<h2>Preguntas frecuentes</h2>
+<section class="s bg2"><div class="w n">
+<h2>Preguntas <em>frecuentes</em></h2>
 <details><summary>¿La dieta puede ser cocida, cruda o mixta?</summary><div><p>Sí.</p><p>Podemos trabajar cualquiera de estas formas de alimentación según las necesidades de tu perrunito y lo que sea viable para ti.</p></div></details>
 <details><summary>Mi perrunito come croquetas. ¿Puedo hacer la asesoría?</summary><div><p>Sí.</p><p>No necesitas estar alimentándolo de forma natural antes de la consulta.</p><p>Podemos organizar una transición progresiva desde su alimentación actual.</p></div></details>
 <details><summary>¿El plan es realmente personalizado?</summary><div><p>Sí.</p><p>El plan se formula específicamente para tu perrunito teniendo en cuenta su información, etapa de vida, requerimientos nutricionales y el tipo de alimentación que vayamos a trabajar.</p><p>En las dietas caseras realizo la formulación tomando como referencia los estándares nutricionales del National Research Council (NRC).</p></div></details>
@@ -466,19 +304,19 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 <details><summary>¿Qué pasa si mi perrunito tiene una condición de salud?</summary><div><p>Cuéntamelo antes de reservar.</p><p>Revisaré su caso para confirmar si puedo acompañarlo dentro del alcance de esta asesoría o si primero necesita otro tipo de atención profesional.</p></div></details>
 </div></section>
 
-<section class="s cr final" id="oyn-as-final"><div class="w n">
-<h2>Quiero que alimentar a tu perrunito se sienta mucho más claro 🐶❤️</h2>
+<section class="s final" id="oyn-as-final"><div class="w n">
+<h2>Quiero que alimentar a tu perrunito se sienta mucho más <em>claro</em> 🐶❤️</h2>
 <p>No tienes que seguir probando recetas al azar ni sentir que tienes que resolver todas tus dudas sola.</p>
 <p>Podemos construir una alimentación pensada para él o ella, pero que también sea posible para ti.</p>
-<ul class="ul3"><li>Una alimentación que entiendas.</li><li>Que sepas cómo preparar.</li><li>Que puedas mantener.</li></ul>
+<ul class="tri"><li>Una alimentación que entiendas.</li><li>Que sepas cómo preparar.</li><li>Que puedas mantener.</li></ul>
 <p>Y en la que tengas acompañamiento mientras avanzan poquito a poquito.</p>
 <p>Si sientes que esto es lo que necesitas, escríbeme y revisamos juntas el siguiente paso.</p>
-<div class="now"><b>$97</b><span>USD</span></div>
+<div class="price"><b>$97</b><span>USD</span></div>
 <p class="inc">Consulta 1:1 · Plan nutricional personalizado · 2 meses de acompañamiento</p>
-<a class="oyn-cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA 🐶❤️</span></span></a>
+<a class="cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA 🐶❤️</span></span></a>
 </div></section>
 <footer class="foot"><p>© 2026 Orejas y Narices</p></footer>
-<div class="bar" data-bar><p class="bline">Asesoría nutricional personalizada · <b>$97 USD</b></p><a class="oyn-cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO RESERVAR MI ASESORÍA</span></a></div>
+<div class="bar" data-bar><p class="bline">Asesoría nutricional personalizada · <b>$97 USD</b></p><a class="cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO RESERVAR MI ASESORÍA</span></a></div>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
