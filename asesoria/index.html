@@ -318,6 +318,31 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 #oyn-as .tg{columns:4;column-gap:16px}
 #oyn-as .warm{padding:30px 34px}
 }
+/* ---------- paleta Orejas y Narices (5-dic-2026): colores solo en fondos, bordes e íconos; TODO el texto en café ---------- */
+#oyn-as{--cr:#FAF1E8;--du:#F5E5D4;--or:#E87D41;--cta-bg:#E87D41;--or-hover:#EE9460;--ol:#AAA155;--go:#E1A24B;--pk:#CE8EBF;--lv:#B4B9D9;
+--tx:#3A2E28;--tx2:#3A2E28;--cta-fg:#3A2E28;--or-ink:#3A2E28;--ol-ink:#3A2E28;--pk-ink:#3A2E28;background:var(--cr)}
+#oyn-as .s.du::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 16' preserveAspectRatio='none'%3E%3Cpath d='M0 10C23 2 47 2 70 8s47 8 70 2v6H0z' fill='%23F5E5D4'/%3E%3C/svg%3E")}
+#oyn-as .s.cr::before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 16' preserveAspectRatio='none'%3E%3Cpath d='M0 10C23 2 47 2 70 8s47 8 70 2v6H0z' fill='%23FAF1E8'/%3E%3C/svg%3E")}
+#oyn-as .top,#oyn-as .foot,#oyn-as .bar{background:var(--cr)}
+#oyn-as h1 em{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10' preserveAspectRatio='none'%3E%3Cpath d='M3 7c18-5 34-5 52-2s36 3 62-3' fill='none' stroke='%23E1A24B' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E")}
+#oyn-as .chk li::before{color:var(--tx)}
+#oyn-as .eb{display:inline-block;background:var(--lv);border-radius:var(--r-pill);padding:4px 12px;font-size:12px;margin-bottom:12px}
+#oyn-as .eb.c{display:table;margin-left:auto;margin-right:auto}
+#oyn-as .offer{border-color:var(--go)}
+#oyn-as .inc6 li::before{background:var(--go);color:var(--tx)}
+#oyn-as .inc6 li.star{border-color:var(--ol)}
+#oyn-as .due{background:var(--go)}
+#oyn-as .quote{background:var(--lv);border-left-color:var(--pk)}
+#oyn-as .tc{border-top:5px solid var(--pk)}
+#oyn-as .tc:nth-child(even){border-top-color:var(--lv)}
+#oyn-as .multi{background:var(--lv)}
+#oyn-as .cred{border-left-color:var(--pk)}
+#oyn-as .warm{border-left-color:var(--ol)}
+#oyn-as .plan{border-color:var(--or)}
+#oyn-as summary::after{color:var(--tx)}
+#oyn-as .bar{border-top-color:var(--tx)}
+@media (max-width:759px){#oyn-as .eb.c{margin-left:0}}
+
 </style>
 <div class="top"><img class="lg" src="/img/as-logo.webp" width="360" height="358" decoding="async" alt="Orejas y Narices: bienestar canino integral"></div>
 <section class="hero"><div class="w"><div class="hw">
@@ -337,7 +362,7 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 <div class="hp"><img class="photo" src="/img/c9851aa6d0be.webp" srcset="/img/c9851aa6d0be.webp 520w, /img/20355d1a2348.webp 1040w" sizes="(min-width:760px) 420px, calc(100vw - 40px)" width="520" height="420" fetchpriority="high" decoding="async" alt="Daniela, asesora nutricional canina, abrazando a su perrito Charlie en casa"></div>
 </div></div></section>
 
-<section class="s wh"><div class="w n">
+<section class="s cr"><div class="w n">
 <span class="eb">¿Esta asesoría puede ayudarte?</span>
 <h2>Puede ser para ti si… 🌿</h2>
 <div class="panel"><ul class="chk"><li>Quieres empezar a preparar comida casera y no sabes cómo hacerlo de forma completa y equilibrada.</li><li>Ya alimentas a tu perrunito con comida casera y quieres revisar si estás cubriendo sus necesidades nutricionales.</li><li>Tu perrunito come poco, es selectivo o no disfruta mucho su comida.</li><li>Quieres complementar sus croquetas con alimentos frescos de una forma más organizada.</li><li>Encuentras información diferente en internet y necesitas una guía clara para tomar decisiones.</li><li>Quieres saber cuánto darle, qué ingredientes utilizar y cómo organizar su alimentación.</li><li>Buscas una dieta que pueda adaptarse a sus necesidades, pero también a tu rutina y presupuesto.</li></ul></div>
@@ -370,7 +395,7 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 <p class="due">Recibes tu plan nutricional en máximo 2 días hábiles después de nuestra consulta.</p>
 </div></section>
 
-<section class="s wh"><div class="w">
+<section class="s du"><div class="w">
 <div class="n" style="margin:0 auto">
 <span class="eb">Lo que dicen otras familias</span>
 <h2 class="pinkh">Más de 300 familias ya han pasado por este proceso conmigo 🐶❤️</h2>
@@ -385,7 +410,7 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 <a class="oyn-cta" href="https://wa.me/573017852351?text=Hola%20Dani%20%F0%9F%8D%B2%F0%9F%90%B6%20Quiero%20informaci%C3%B3n%20sobre%20la%20asesor%C3%ADa%20nutricional%20para%20mi%28s%29%20perrunito%28s%29%20%E2%9D%A4%EF%B8%8F%0ASu%20nombre%20es%3A%0AY%20yo%20me%20llamo%3A" target="_blank" rel="noopener"><span>QUIERO INFORMACIÓN SOBRE LA <span style="white-space:nowrap">ASESORÍA</span></span></a>
 </div></section>
 
-<section class="s du bio"><div class="w"><div class="two rev">
+<section class="s cr bio"><div class="w"><div class="two rev">
 <div>
 <h2 class="pinkh">Hola!! Soy Daniela 🙋🏽‍♀️🐶🌻</h2>
 <p><strong>Soy mamá perruna de Charlie y creadora de Orejas y Narices.</strong></p>
@@ -399,7 +424,7 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 <div><img class="photo" src="/img/add1fffc07d3.webp" srcset="/img/add1fffc07d3.webp 380w, /img/d18d596f314b.webp 760w" sizes="(min-width:760px) 380px, 86vw" width="380" height="475" loading="lazy" decoding="async" alt="Daniela sonriendo junto a Charlie"></div>
 </div></div></section>
 
-<section class="s cr" id="reservar"><div class="w">
+<section class="s du" id="reservar"><div class="w">
 <div class="plan">
 <h2 class="rib">Tu asesoría nutricional personalizada</h2>
 <div class="now"><b>$97</b><span>USD</span></div>
@@ -417,7 +442,7 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 </div>
 </div></section>
 
-<section class="s du"><div class="w">
+<section class="s cr"><div class="w">
 <div class="warm">
 <span class="eb">Antes de reservar</span>
 <h2>Hay algo importante que quiero que tengas en cuenta 🌿</h2>
@@ -430,7 +455,7 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 </div>
 </div></section>
 
-<section class="s cr"><div class="w n">
+<section class="s du"><div class="w n">
 <h2>Preguntas frecuentes</h2>
 <details><summary>¿La dieta puede ser cocida, cruda o mixta?</summary><div><p>Sí.</p><p>Podemos trabajar cualquiera de estas formas de alimentación según las necesidades de tu perrunito y lo que sea viable para ti.</p></div></details>
 <details><summary>Mi perrunito come croquetas. ¿Puedo hacer la asesoría?</summary><div><p>Sí.</p><p>No necesitas estar alimentándolo de forma natural antes de la consulta.</p><p>Podemos organizar una transición progresiva desde su alimentación actual.</p></div></details>
@@ -441,7 +466,7 @@ font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,san
 <details><summary>¿Qué pasa si mi perrunito tiene una condición de salud?</summary><div><p>Cuéntamelo antes de reservar.</p><p>Revisaré su caso para confirmar si puedo acompañarlo dentro del alcance de esta asesoría o si primero necesita otro tipo de atención profesional.</p></div></details>
 </div></section>
 
-<section class="s wh final" id="oyn-as-final"><div class="w n">
+<section class="s cr final" id="oyn-as-final"><div class="w n">
 <h2>Quiero que alimentar a tu perrunito se sienta mucho más claro 🐶❤️</h2>
 <p>No tienes que seguir probando recetas al azar ni sentir que tienes que resolver todas tus dudas sola.</p>
 <p>Podemos construir una alimentación pensada para él o ella, pero que también sea posible para ti.</p>
