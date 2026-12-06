@@ -11,7 +11,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
 <meta name="theme-color" content="#FDF5EE">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'none'; form-action 'self' https://www.fergussononline.org; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 </head><body style="margin:0;background:#fff">
 <div id="oyn-ln">
@@ -90,6 +90,8 @@ border:1px solid var(--line);color:var(--tx)!important;text-decoration:none!impo
 #oyn-ln .mail form{display:grid;gap:10px;margin-top:16px}
 #oyn-ln .mail input{min-height:52px;border-radius:999px;border:2px solid var(--a);padding:10px 20px;font:inherit;background:#fff;color:var(--tx)}
 #oyn-ln .mail button{min-height:52px;border-radius:999px;border:0;background:var(--a-ink);color:#fff;font:inherit;font-weight:800;letter-spacing:.4px;cursor:pointer}
+#oyn-ln .mail .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+#oyn-ln .msg{margin-top:12px;font-weight:800;color:var(--ol-ink)}#oyn-ln .msg.err{color:var(--tc-ink)}
 #oyn-ln .bye{margin:40px 0 0;padding:0 0 36px;text-align:center;font-family:var(--serif);font-style:italic;font-weight:600;font-size:18px;line-height:1.45;color:var(--a-ink)}
 #oyn-ln .foot{text-align:center;font-size:13px;padding:0 0 24px}
 @media (prefers-reduced-motion:reduce){#oyn-ln *{transition:none!important}}
@@ -110,7 +112,7 @@ border:1px solid var(--line);color:var(--tx)!important;text-decoration:none!impo
 <p>Si quieres una alimentación formulada especialmente para tu perrunito y un acompañamiento mucho más cercano durante el proceso, esta asesoría es para ti.</p>
 <p>Trabajamos 1:1 para crear una dieta cocida, cruda o mixta, adaptada a sus necesidades y también a tu realidad.</p>
 <p>Incluye mi acompañamiento durante 2 meses para resolver dudas, revisar cómo va respondiendo y hacer los ajustes que necesitemos.</p>
-<a class="cta" href="https://www.orejasynarices.com/asesorias">CONOCE LA ASESORÍA PERSONALIZADA</a>
+<a class="cta" href="/asesoria/">CONOCE LA ASESORÍA PERSONALIZADA</a>
 </section>
 <section class="path clb">
 <span class="tag">Membresía</span>
@@ -118,7 +120,7 @@ border:1px solid var(--line);color:var(--tx)!important;text-decoration:none!impo
 <p>Si quieres aprender a alimentar a tu perrunito de forma natural, completa y equilibrada y seguir aprendiendo sobre su bienestar, puedes hacerlo a tu ritmo dentro del CLUB.</p>
 <p>Tendrás acceso a mis clases, una ruta para saber por dónde empezar, comunidad y mi acompañamiento mientras aprendes.</p>
 <p class="from">Desde $19 USD al mes.</p>
-<a class="cta" href="https://www.orejasynarices.com/club">CONOCE EL CLUB 🐶❤️</a>
+<a class="cta" href="/club/">CONOCE EL CLUB 🐶❤️</a>
 </section>
 </div>
 <section class="me">
@@ -137,10 +139,13 @@ border:1px solid var(--line);color:var(--tx)!important;text-decoration:none!impo
 <a class="btn2" href="https://www.youtube.com/@OrejasyNarices" target="_blank" rel="noopener">VER MI CANAL DE YOUTUBE</a>
 </section>
 <ul class="more"><li><a href="https://www.tiktok.com/@orejasynarices" target="_blank" rel="noopener"><span>🐶 TikTok</span><b>VER MI TIKTOK</b></a></li><li><a href="https://www.amazon.com/-/es/shop/orejasynarices" target="_blank" rel="noopener"><span>🛒 Mis favoritos de Amazon</span><b>VER MIS FAVORITOS</b></a></li><li><a class="ig" href="https://www.instagram.com/orejasynarices" target="_blank" rel="noopener"><span>❤️ Instagram</span></a></li></ul>
-
+<section class="mail" id="suscripcion"><h2>¿Quieres que sigamos en contacto? 💌🐶</h2><p>Déjame tu email y te enviaré contenidos, novedades y recursos para seguir aprendiendo sobre alimentación y bienestar canino.</p><form action="https://www.fergussononline.org/orejasynarices/api/suscribir" method="post"><label for="ln-mail" style="position:absolute;left:-9999px">Tu email</label><input id="ln-mail" type="email" name="email" autocomplete="email" placeholder="tu@email.com" required><input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">QUIERO RECIBIRLOS</button></form><p class="msg" data-ok hidden>¡Gracias por unirte! 💌</p><p class="msg err" data-err hidden>No pudimos registrar tu email. Revísalo e inténtalo de nuevo.</p></section>
 <p class="bye">Gracias por estar aquí y por querer aprender cada día un poquito más para darle a tu perrunito la mejor vida posible 🐶❤️</p>
 </main>
 <footer class="foot"><p>© 2026 Orejas y Narices</p></footer>
+<script>(function(){var q=new URLSearchParams(location.search).get('suscripcion'),r=document.getElementById('oyn-ln');
+if(!q||!r)return;var m=r.querySelector(q==='ok'?'[data-ok]':'[data-err]');if(m)m.hidden=false;
+if(q==='ok'){var f=r.querySelector('.mail form');if(f)f.style.display='none'}})();</script>
 </div>
 
 </body></html>
