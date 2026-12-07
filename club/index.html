@@ -30,7 +30,6 @@
 #oyn-cl .nw{white-space:nowrap}
 #oyn-cl .s{padding:40px 0;position:relative}
 /* franja superior de 3 colores: la firma de la presentación de Daniela */
-#oyn-cl::before{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--s1) 0 33.4%,var(--s2) 33.4% 66.7%,var(--s3) 66.7%)}
 /* estilo editorial de la presentación: todo sobre crema; el crema oscuro solo marca ritmo. Sin ondas ni bandas de color */
 #oyn-cl .bg,#oyn-cl .ta,#oyn-cl .tb,#oyn-cl .sa,#oyn-cl .sb{background:var(--bg)}#oyn-cl .bg2{background:var(--bg2)}
 #oyn-cl .s.bg+.s.bg>.w,#oyn-cl .s.ta+.s.bg>.w,#oyn-cl .s.bg+.s.ta>.w,#oyn-cl .s.ta+.s.ta>.w{border-top:1px solid var(--line);padding-top:40px}#oyn-cl .s.bg+.s.bg,#oyn-cl .s.ta+.s.bg,#oyn-cl .s.bg+.s.ta,#oyn-cl .s.ta+.s.ta{padding-top:0}
@@ -56,10 +55,10 @@
 #oyn-cl .fine{font-size:13.5px;line-height:1.4;margin-top:10px;text-align:center}
 #oyn-cl .top{padding:30px 20px 0;text-align:center}
 #oyn-cl .top img{width:104px;margin:0 auto}
-#oyn-cl .cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:56px;margin:22px auto 0;padding:14px 24px;background:var(--tc);color:var(--tx)!important;border:0;border-radius:999px;box-shadow:0 8px 20px rgba(232,125,65,.30);font-weight:700;font-size:15.5px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;text-align:center;text-decoration:none!important;text-wrap:balance;transition:transform .12s,box-shadow .12s,background-color .12s;cursor:pointer;font-family:inherit}
-#oyn-cl .cta:hover{background:var(--tc-h);transform:translateY(-1px)}
-#oyn-cl .cta:active{transform:translateY(1px)}
-#oyn-cl .cta.alt{background:var(--wh);box-shadow:inset 0 0 0 1.5px var(--line)}#oyn-cl .cta.alt:hover{background:var(--bg)}
+#oyn-cl .cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:56px;margin:22px auto 0;padding:14px 24px;background:var(--tc);color:var(--tx)!important;border:1.5px solid var(--tx);border-radius:14px;box-shadow:0 4px 0 var(--tx);font-weight:700;font-size:15.5px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;text-align:center;text-decoration:none!important;text-wrap:balance;transition:transform .12s,box-shadow .12s,background-color .12s;cursor:pointer;font-family:inherit}
+#oyn-cl .cta:hover{background:var(--tc-h);transform:translateY(2px);box-shadow:0 2px 0 var(--tx)}
+#oyn-cl .cta:active{transform:translateY(4px);box-shadow:none}
+#oyn-cl .cta.alt{background:var(--wh)}#oyn-cl .cta.alt:hover{background:var(--bg)}
 #oyn-cl a:focus-visible,#oyn-cl summary:focus-visible,#oyn-cl button:focus-visible,#oyn-cl input:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
 /* viñetas: puntos que alternan apoyo, protagonista y dorado (en asesoría: terracota, oliva, dorado, como la presentación) */
 #oyn-cl .chk li{position:relative;padding-left:26px}
@@ -208,11 +207,34 @@ html{scroll-padding-top:16px}
 #oyn-cl .gar .seal{width:64px;height:64px;font-size:26px}
 }
 @media (max-width:759px){#oyn-cl .top{padding:24px 20px 0}}
+/* ---------- v5: lenguaje Black Friday ---------- */
+#oyn-cl .hero,#oyn-cl .final{background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 100%);text-align:center}
+#oyn-cl .hero{padding:0 0 44px}#oyn-cl .hero .w{position:relative;z-index:0}#oyn-cl #planes .w{position:relative;z-index:0}
+#oyn-cl .hw{display:block;max-width:680px;margin:0 auto}
+#oyn-cl .hero h1{font-size:30px;margin-top:12px}#oyn-cl .hero h1::after,#oyn-cl .final h2::after{margin-left:auto;margin-right:auto}
+#oyn-cl .hero .lead{max-width:540px;margin:14px auto 0}
+#oyn-cl .offer{position:relative;max-width:420px;margin:26px auto 0;border:2px solid var(--pk);border-radius:22px;box-shadow:none;text-align:left}
+#oyn-cl .offer::before,#oyn-cl .plan.best::after{content:"";position:absolute;inset:-2px;background:var(--pk);border-radius:inherit;transform:rotate(-3deg);z-index:-1}
+#oyn-cl .offer .from{font-size:26px;letter-spacing:-.4px;margin:0 0 2px}
+#oyn-cl .himg{max-width:600px;margin:30px auto 0}#oyn-cl .himg img{border-radius:18px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 26px rgba(58,46,40,.09)}
+#oyn-cl .hx{border:0;background:var(--wh);border-radius:18px;border-top:5px solid var(--go);padding:20px;margin:26px auto 0;max-width:560px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 26px rgba(58,46,40,.09)}
+#oyn-cl .ways .way{background:var(--wh);border-radius:16px;padding:2px 18px;margin-top:10px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 26px rgba(58,46,40,.09)}#oyn-cl .ways details:first-of-type{border-top:0}
+#oyn-cl .ways .way summary{font-weight:700}
+#oyn-cl .pull{border:0;background:var(--pk-t);border-radius:16px;padding:16px 18px}
+#oyn-cl .note{border:0;background:var(--go-t);border-radius:16px;padding:16px 18px}
+#oyn-cl .route li{background:var(--wh);border:0;border-radius:14px;margin-top:10px;padding:14px 14px 14px 60px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 26px rgba(58,46,40,.09)}#oyn-cl .route li:last-child{border:0}
+#oyn-cl .route li::before{left:14px}
+#oyn-cl .routes{gap:10px}#oyn-cl .routes li{background:var(--wh);border-radius:14px;padding:16px 8px 14px;border-top-width:5px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 26px rgba(58,46,40,.09)}#oyn-cl .routes li span{font-size:30px}
+#oyn-cl .cred{border:0;padding:0}#oyn-cl .cred li{background:var(--lv-t);border-radius:12px;padding:10px 14px}
+#oyn-cl .plan::before{display:none}#oyn-cl .plan{border-top:5px solid var(--lv)}
+#oyn-cl .plan.best{border:2px solid var(--go);box-shadow:none;margin-top:18px}#oyn-cl .plan.best::after{background:var(--go);transform:rotate(-2deg)}
+#oyn-cl .final{padding-bottom:48px}#oyn-cl .final .tri{display:inline-block;text-align:left}#oyn-cl .final p{max-width:540px;margin-left:auto;margin-right:auto}
+#oyn-cl .fcard{max-width:460px;margin-left:auto;margin-right:auto}
+@media (min-width:760px){#oyn-cl .hero h1{font-size:44px}#oyn-cl .hw{display:block}#oyn-cl .offer,#oyn-cl .hx{max-width:460px}#oyn-cl .himg{max-width:640px}}
+
 @media (max-width:380px){#oyn-cl .big{font-size:19px}#oyn-cl .bub{font-size:17px}}
 </style>
-<div class="top"><img src="/img/as-logo.webp" width="360" height="358" decoding="async" alt="Orejas y Narices: bienestar canino integral"></div>
-<section class="hero"><div class="w"><div class="hw">
-<div class="himg"><img src="/img/cl-plataforma.webp" width="960" height="540" fetchpriority="high" decoding="async" alt="La plataforma del CLUB en computador, tablet y celular, con las clases de alimentación natural"></div>
+<section class="hero"><div class="top"><img src="/img/as-logo.webp" width="360" height="358" decoding="async" alt="Orejas y Narices: bienestar canino integral"></div><div class="w"><div class="hw">
 <div class="ht">
 <h1>Aprende a alimentar a tu perrunito de forma <em>natural</em>, completa y equilibrada <span style="white-space:nowrap">🐶🥕🥩</span></h1>
 <p class="lead">Aprende paso a paso cómo mejorar su alimentación con dieta cocida, cruda o mixta, adaptándola a tu rutina, presupuesto y realidad.</p>
@@ -223,6 +245,7 @@ html{scroll-padding-top:16px}
 <p class="fine">Acceso inmediato · Garantía de 7 días</p>
 <ul class="chk"><li>Todas las clases y contenidos del CLUB</li><li>Una ruta para saber qué te recomiendo ver primero</li><li>Comunidad privada de mamás perrunas</li><li>Mi acompañamiento mientras aprendes</li><li>Una nueva clase cada mes</li></ul>
 </div>
+<div class="himg"><img src="/img/cl-plataforma.webp" width="960" height="540" fetchpriority="high" decoding="async" alt="La plataforma del CLUB en computador, tablet y celular, con las clases de alimentación natural"></div>
 <div class="hx">
 <p class="it">No necesitas saber de nutrición ni estar alimentando natural desde antes.</p>
 <p>Dentro del CLUB encontrarás las clases, herramientas y mi acompañamiento para saber por dónde empezar y seguir aprendiendo con más seguridad.</p>
@@ -370,7 +393,7 @@ html{scroll-padding-top:16px}
 <details><summary>¿Puedo verlo desde el celular?</summary><div><p>Sí.</p><p>Puedes acceder desde celular, tablet o computador y también utilizar la aplicación de Hotmart.</p></div></details>
 </div></section>
 
-<section class="s bg final"><div class="w n">
+<section class="s final"><div class="w n">
 <h2>No tienes que aprenderlo todo ni hacerlo <em>sola</em> 🐶❤️</h2>
 <p>Puedes empezar desde donde estás.</p>
 <ul class="tri"><li>Aprender a alimentar mejor a tu perrunito.</li><li>Entender lo que haces.</li><li>Hacer cambios poquito a poquito.</li></ul>

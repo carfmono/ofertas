@@ -30,7 +30,6 @@
 #oyn-ln .nw{white-space:nowrap}
 #oyn-ln .s{padding:40px 0;position:relative}
 /* franja superior de 3 colores: la firma de la presentación de Daniela */
-#oyn-ln::before{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--s1) 0 33.4%,var(--s2) 33.4% 66.7%,var(--s3) 66.7%)}
 /* estilo editorial de la presentación: todo sobre crema; el crema oscuro solo marca ritmo. Sin ondas ni bandas de color */
 #oyn-ln .bg,#oyn-ln .ta,#oyn-ln .tb,#oyn-ln .sa,#oyn-ln .sb{background:var(--bg)}#oyn-ln .bg2{background:var(--bg2)}
 #oyn-ln .s.bg+.s.bg>.w,#oyn-ln .s.ta+.s.bg>.w,#oyn-ln .s.bg+.s.ta>.w,#oyn-ln .s.ta+.s.ta>.w{border-top:1px solid var(--line);padding-top:40px}#oyn-ln .s.bg+.s.bg,#oyn-ln .s.ta+.s.bg,#oyn-ln .s.bg+.s.ta,#oyn-ln .s.ta+.s.ta{padding-top:0}
@@ -56,10 +55,10 @@
 #oyn-ln .fine{font-size:13.5px;line-height:1.4;margin-top:10px;text-align:center}
 #oyn-ln .top{padding:30px 20px 0;text-align:center}
 #oyn-ln .top img{width:104px;margin:0 auto}
-#oyn-ln .cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:56px;margin:22px auto 0;padding:14px 24px;background:var(--tc);color:var(--tx)!important;border:0;border-radius:999px;box-shadow:0 8px 20px rgba(232,125,65,.30);font-weight:700;font-size:15.5px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;text-align:center;text-decoration:none!important;text-wrap:balance;transition:transform .12s,box-shadow .12s,background-color .12s;cursor:pointer;font-family:inherit}
-#oyn-ln .cta:hover{background:var(--tc-h);transform:translateY(-1px)}
-#oyn-ln .cta:active{transform:translateY(1px)}
-#oyn-ln .cta.alt{background:var(--wh);box-shadow:inset 0 0 0 1.5px var(--line)}#oyn-ln .cta.alt:hover{background:var(--bg)}
+#oyn-ln .cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:56px;margin:22px auto 0;padding:14px 24px;background:var(--tc);color:var(--tx)!important;border:1.5px solid var(--tx);border-radius:14px;box-shadow:0 4px 0 var(--tx);font-weight:700;font-size:15.5px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;text-align:center;text-decoration:none!important;text-wrap:balance;transition:transform .12s,box-shadow .12s,background-color .12s;cursor:pointer;font-family:inherit}
+#oyn-ln .cta:hover{background:var(--tc-h);transform:translateY(2px);box-shadow:0 2px 0 var(--tx)}
+#oyn-ln .cta:active{transform:translateY(4px);box-shadow:none}
+#oyn-ln .cta.alt{background:var(--wh)}#oyn-ln .cta.alt:hover{background:var(--bg)}
 #oyn-ln a:focus-visible,#oyn-ln summary:focus-visible,#oyn-ln button:focus-visible,#oyn-ln input:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
 /* viñetas: puntos que alternan apoyo, protagonista y dorado (en asesoría: terracota, oliva, dorado, como la presentación) */
 #oyn-ln .chk li{position:relative;padding-left:26px}
@@ -102,30 +101,28 @@
 @media (prefers-reduced-motion:reduce){#oyn-ln *{transition:none!important;scroll-behavior:auto!important}}
 
 #oyn-ln .col{max-width:520px;margin:0 auto;padding:0 16px}
-#oyn-ln .head{padding:20px 0 0;text-align:center}
+#oyn-ln .head{padding:28px 0 6px;text-align:center;background:linear-gradient(180deg,var(--bg) 0,var(--bg2) 100%)}
 #oyn-ln .av{width:100px;height:100px;border-radius:50%;margin:0 auto;border:4px solid var(--lv);object-fit:cover}
 #oyn-ln h1{font-size:24px;line-height:1.2;margin:18px 0 10px;color:var(--tx)}
 #oyn-ln h1 em{color:var(--pk-d);text-decoration-color:var(--lv)}
 #oyn-ln .head p{font-size:15.5px}
 #oyn-ln .ask{font-weight:700;margin-top:14px!important}
 /* asesoría y club: crema oscuro, el color va en el título y el sello, no en el fondo */
-#oyn-ln .pc{border-radius:22px;padding:22px 20px 22px;background:var(--bg2);position:relative}
+#oyn-ln main.col{position:relative;z-index:0}
+#oyn-ln .pc{border-radius:22px;padding:22px 20px 22px;background:var(--wh);position:relative;border:2px solid var(--ol)}#oyn-ln .pc::before{content:"";position:absolute;inset:-2px;border-radius:inherit;background:var(--ol);transform:rotate(-2deg);z-index:-1}
+#oyn-ln .clb{border-color:var(--pk)}#oyn-ln .clb::before{background:var(--pk);transform:rotate(2deg)}
 #oyn-ln .pc h2{font-size:21px;line-height:1.22;margin-bottom:10px}
 #oyn-ln .ase h2{color:var(--ol-d)}#oyn-ln .clb h2{color:var(--pk-d)}#oyn-ln .ase h2::after{background:var(--ol)}#oyn-ln .clb h2::after{background:var(--pk)}#oyn-ln .pc h2::after{width:36px;margin-top:10px}
-#oyn-ln .feed{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:16px 0 0;border-radius:14px;overflow:hidden}#oyn-ln .feed img{width:100%;aspect-ratio:1;object-fit:cover}
 #oyn-ln .head h1::after{margin-left:auto;margin-right:auto}#oyn-ln .yt h2::after{background:var(--lv)}#oyn-ln .mail h2::after{background:var(--go)}
 #oyn-ln .pc .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:99px;margin-bottom:10px}
 #oyn-ln .pc p{font-size:15px}
 #oyn-ln .pc .cta{margin-top:18px}
-#oyn-ln .ase{margin-top:26px}#oyn-ln .clb{margin-top:16px}
+#oyn-ln .ase{margin-top:30px}#oyn-ln .clb{margin-top:26px}
 #oyn-ln .pc .more summary{font-size:14.5px}
-#oyn-ln .from{display:inline-block;font-weight:700;background:var(--wh);border-radius:99px;padding:5px 12px;margin-top:12px!important;font-size:14.5px}
+#oyn-ln .from{display:inline-block;font-weight:700;background:var(--go-t);border-radius:99px;padding:5px 12px;margin-top:12px!important;font-size:14.5px}
 /* daniela: una sola tarjeta centrada */
-#oyn-ln .me{margin-top:18px;background:var(--wh);border-radius:22px;padding:22px 20px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 26px rgba(58,46,40,.08)}
-#oyn-ln .mehead{display:grid;grid-template-columns:128px 1fr;gap:16px;align-items:center;margin-bottom:12px}
-#oyn-ln .mehead .mpol{width:128px;transform:rotate(-3deg);filter:drop-shadow(0 6px 10px rgba(58,46,40,.18))}
-#oyn-ln .mehead h2{margin-bottom:8px}#oyn-ln .mehead h2::after{margin-top:10px;width:36px;background:var(--pk)}
-#oyn-ln .me h2{font-size:21px;line-height:1.2;margin-bottom:8px;color:var(--pk-d)}#oyn-ln .me h2 em{color:var(--tc-d)}
+#oyn-ln .me{margin-top:30px;background:var(--wh);border-radius:22px;border-top:5px solid var(--lv);padding:22px 20px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 26px rgba(58,46,40,.08)}
+#oyn-ln .me h2{font-size:21px;line-height:1.2;margin-bottom:8px;color:var(--pk-d)}#oyn-ln .me h2::after{width:36px;margin-top:10px;background:var(--pk)}#oyn-ln .me h2 em{color:var(--tc-d)}
 #oyn-ln .me p{font-size:15px}
 #oyn-ln .pills{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 10px}
 #oyn-ln .pills li{background:var(--lv-mk);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:700;line-height:1.3}
@@ -160,7 +157,6 @@
 <img class="av" src="/img/ln-avatar.webp" width="360" height="360" fetchpriority=high decoding="async" alt="Daniela abrazando a su perrito Charlie">
 <h1>Holaaa!! Soy <em>Dani</em> de @orejasynarices 🙋🏽‍♀️🐶🌻</h1>
 <p>Soy asesora nutricional canina certificada y te ayudo a mejorar la alimentación y el bienestar de tu perrunito de una forma natural, consciente y adaptada a tu realidad.</p>
-<div class="feed"><img class="" src="/img/as-h-charlie.webp" width="720" height="720" loading=lazy decoding="async" alt="Charlie mirando su plato de comida natural"><img class="" src="/img/as-h-poodle.webp" width="400" height="400" loading=lazy decoding="async" alt="Perrito café esperando su comida casera"><img class="" src="/img/as-h-brandy.webp" width="440" height="429" loading=lazy decoding="async" alt="Perrita negra comiendo con apetito su comida casera"></div>
 <p class="ask">¿Cómo puedo ayudarte? 👇🏽</p>
 </div></header>
 <main class="col">
@@ -179,9 +175,8 @@
 <a class="cta" href="/club/"><span>CONOCE EL CLUB 🐶❤️</span></a>
 </section>
 <section class="me">
-<div class="mehead"><img class="mpol" src="/img/ln-pol.webp" width="520" height="619" loading=lazy decoding="async" alt="Polaroid de Daniela con Charlie en el pasto">
-<div><h2>🙋🏽‍♀️🐶 Hola, soy <em>Daniela</em></h2>
-<p>Soy mamá perruna de Charlie y asesora nutricional canina certificada.</p></div></div>
+<h2>🙋🏽‍♀️🐶 Hola, soy <em>Daniela</em></h2>
+<p>Soy mamá perruna de Charlie y asesora nutricional canina certificada.</p>
 <ul class="pills"><li>Certified Professional Canine Nutritionist · FRI</li><li>Certified Pet Nutrition Coach · NAVC</li></ul>
 <p>Desde hace más de 5 años acompaño a familias que quieren alimentar y cuidar mejor a sus perrunitos.</p>
 <p><b>Más de 300 familias ya han pasado por mis asesorías nutricionales.</b></p>
