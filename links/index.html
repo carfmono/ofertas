@@ -16,7 +16,7 @@
 </head><body style="margin:0;background:#fff">
 <div id="oyn-ln">
 <style>@font-face{font-family:"OyN Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/img/oyn-sans-regular.woff2) format("woff2")}@font-face{font-family:"OyN Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/img/oyn-sans-bold.woff2) format("woff2")}@font-face{font-family:"OyN Sans";font-style:italic;font-weight:400;font-display:swap;src:url(/img/oyn-sans-italic.woff2) format("woff2")}@font-face{font-family:"OyN Sans";font-style:italic;font-weight:700;font-display:swap;src:url(/img/oyn-sans-bolditalic.woff2) format("woff2")}
-#oyn-ln{--bg:#FAF1E8;--bg2:#F5E5D4;--tx:#3A2E28;--tx2:#5E4D44;--wh:#FFFFFF;--line:#E7D3C0;--tc:#E87D41;--tc-h:#EE9460;--ol:#AAA155;--go:#E1A24B;--pk:#CE8EBF;--lv:#B4B9D9;--ol-t:#E6E3CC;--ol-mk:#D0CBA2;--go-t:#F2D9B9;--go-mk:#ECC692;--pk-t:#EDD3DC;--pk-mk:#E2BBD1;--lv-t:#E8EAF4;--lv-mk:#D6D8EA;--tc-t:#F5CEB6;--tc-mk:#F0B18C;--tc-d:#B8531B;--ol-d:#6E6A2A;--pk-d:#9A4F86;--lv-d:#555F9C;--go-d:#9A6414;--a:var(--lv);--a-t:var(--lv-t);--a-mk:var(--lv-mk);--a-d:var(--lv-d);--b:var(--pk);--b-t:var(--pk-t);--b-mk:var(--pk-mk);--b-d:var(--pk-d);--e-d:var(--pk-d);font-family:"Helvetica Neue","OyN Sans",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:var(--tx);background:var(--bg);-webkit-text-size-adjust:100%;overflow-x:clip;text-align:left}
+#oyn-ln{--bg:#FAF1E8;--bg2:#F5E5D4;--tx:#3A2E28;--tx2:#5E4D44;--wh:#FFFFFF;--line:#E7D3C0;--tc:#E87D41;--tc-h:#EE9460;--ol:#AAA155;--go:#E1A24B;--pk:#CE8EBF;--lv:#B4B9D9;--ol-t:#E6E3CC;--ol-mk:#D0CBA2;--go-t:#F2D9B9;--go-mk:#ECC692;--pk-t:#EDD3DC;--pk-mk:#E2BBD1;--lv-t:#E8EAF4;--lv-mk:#D6D8EA;--tc-t:#F5CEB6;--tc-mk:#F0B18C;--tc-d:#B8531B;--ol-d:#6E6A2A;--pk-d:#9A4F86;--lv-d:#555F9C;--go-d:#9A6414;--s1:var(--lv);--s2:var(--pk);--s3:var(--ol);--a:var(--lv);--a-t:var(--lv-t);--a-mk:var(--lv-mk);--a-d:var(--lv-d);--b:var(--pk);--b-t:var(--pk-t);--b-mk:var(--pk-mk);--b-d:var(--pk-d);--e-d:var(--pk-d);font-family:"Helvetica Neue","OyN Sans",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:var(--tx);background:var(--bg);-webkit-text-size-adjust:100%;overflow-x:clip;text-align:left}
 #oyn-ln *,#oyn-ln *::before,#oyn-ln *::after{box-sizing:border-box}
 #oyn-ln img{max-width:100%;height:auto;display:block}
 #oyn-ln h1,#oyn-ln h2,#oyn-ln h3,#oyn-ln p,#oyn-ln ul,#oyn-ln ol,#oyn-ln figure,#oyn-ln blockquote{margin:0;padding:0}
@@ -28,36 +28,44 @@
 #oyn-ln .n{max-width:680px;margin-left:auto;margin-right:auto}
 #oyn-ln .c{text-align:center}
 #oyn-ln .nw{white-space:nowrap}
-#oyn-ln .s{padding:52px 0;position:relative}
-#oyn-ln .bg{background:var(--bg)}#oyn-ln .bg2{background:var(--bg2)}#oyn-ln .ta{background:var(--a-t)}#oyn-ln .tb{background:var(--b-t)}
-/* sobre fondos teñidos la palabra destacada va en café con subrayado de color: el color profundo ahí baja de 4.5:1 */
-#oyn-ln .ta :is(h1,h2) em,#oyn-ln .tb :is(h1,h2) em,#oyn-ln .bg2 :is(h1,h2) em,#oyn-ln .ta .mk,#oyn-ln .tb .mk,#oyn-ln .bg2 .mk{color:var(--tx);text-decoration:underline;text-decoration-color:var(--e-d);text-decoration-thickness:.1em;text-underline-offset:.16em;text-decoration-skip-ink:none}
-#oyn-ln .sa{background:var(--a)}#oyn-ln .sb{background:var(--b)}
-#oyn-ln .wv::before{content:"";position:absolute;left:0;right:0;top:-13px;height:14px;background:inherit;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") left top/120px 14px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") left top/120px 14px repeat-x;pointer-events:none}
+#oyn-ln .s{padding:40px 0;position:relative}
+/* franja superior de 3 colores: la firma de la presentación de Daniela */
+#oyn-ln::before{content:"";display:block;height:6px;background:linear-gradient(90deg,var(--s1) 0 33.4%,var(--s2) 33.4% 66.7%,var(--s3) 66.7%)}
+/* estilo editorial de la presentación: todo sobre crema; el crema oscuro solo marca ritmo. Sin ondas ni bandas de color */
+#oyn-ln .bg,#oyn-ln .ta,#oyn-ln .tb,#oyn-ln .sa,#oyn-ln .sb{background:var(--bg)}#oyn-ln .bg2{background:var(--bg2)}
+#oyn-ln .s.bg+.s.bg>.w,#oyn-ln .s.ta+.s.bg>.w,#oyn-ln .s.bg+.s.ta>.w,#oyn-ln .s.ta+.s.ta>.w{border-top:1px solid var(--line);padding-top:40px}#oyn-ln .s.bg+.s.bg,#oyn-ln .s.ta+.s.bg,#oyn-ln .s.bg+.s.ta,#oyn-ln .s.ta+.s.ta{padding-top:0}
 #oyn-ln h1{font-size:27px;line-height:1.15;font-weight:700;letter-spacing:-.4px;text-wrap:balance;color:var(--a-d)}
 #oyn-ln h2{font-size:24px;line-height:1.18;font-weight:700;letter-spacing:-.3px;margin-bottom:14px;text-wrap:balance;color:var(--a-d)}
 #oyn-ln h3{font-size:17px;line-height:1.3;font-weight:700}
 #oyn-ln h1 em,#oyn-ln h2 em,#oyn-ln .mk{font-style:italic;color:var(--e-d)}
-#oyn-ln h1 em{text-decoration:underline;text-decoration-color:var(--a);text-decoration-thickness:.12em;text-underline-offset:.16em;text-decoration-skip-ink:none}
+/* barra corta de color bajo cada título y etiqueta superior (presentación) */
+#oyn-ln h1::after,#oyn-ln h2::after{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--a);margin-top:14px}
+#oyn-ln .c h2::after,#oyn-ln h2.c::after{margin-left:auto;margin-right:auto}
+#oyn-ln section:nth-of-type(5n+2) h2::after{background:var(--go)}#oyn-ln section:nth-of-type(5n+3) h2::after{background:var(--lv)}#oyn-ln section:nth-of-type(5n+4) h2::after{background:var(--tc)}#oyn-ln section:nth-of-type(5n) h2::after{background:var(--pk)}
+#oyn-ln .eb{display:block;font-size:12px;line-height:1.3;letter-spacing:2.2px;text-transform:uppercase;font-weight:700;color:var(--a-d);margin-bottom:10px}
 #oyn-ln .lead{font-size:17.5px;line-height:1.45;margin-top:14px}
 #oyn-ln .soft{color:var(--tx2);font-size:15px;line-height:1.5}
-#oyn-ln .more{margin-top:10px}#oyn-ln .more>summary{display:inline-flex;gap:6px;padding:4px 0;font-size:15px;font-weight:700;text-decoration:underline;text-decoration-color:var(--a);text-decoration-thickness:2px;text-underline-offset:4px}
+#oyn-ln .more{margin-top:12px}#oyn-ln .more>summary{display:inline-flex;gap:6px;padding:7px 16px;font-size:14.5px;font-weight:700;border:1.5px solid var(--a);border-radius:999px;background:var(--wh)}
 #oyn-ln .more>summary::after{content:"↓";width:auto;height:auto;background:none;font-size:15px;line-height:inherit}#oyn-ln .more[open]>summary{display:none}#oyn-ln .more>div{padding:0}#oyn-ln details.more,#oyn-ln details.more:first-of-type{border:0}
-#oyn-ln .steps{counter-reset:st;display:grid;gap:14px;margin:18px 0}#oyn-ln .steps li{counter-increment:st;position:relative;padding-left:44px}
-#oyn-ln .steps li::before{content:counter(st);position:absolute;left:0;top:-1px;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--tx);background:var(--a-t);font-weight:700;font-size:14px;line-height:27px;text-align:center}
+/* listas numeradas: círculos sólidos que alternan terracota, oliva y dorado, con línea fina entre ítems (presentación) */
+#oyn-ln .steps{counter-reset:st;margin:18px 0}#oyn-ln .steps li{counter-increment:st;position:relative;padding:12px 0 12px 46px;border-top:1px solid var(--line)}#oyn-ln .steps li:last-child{border-bottom:1px solid var(--line)}
+#oyn-ln .steps li::before,#oyn-ln .nums li::before{content:counter(st);position:absolute;left:0;top:11px;width:32px;height:32px;border-radius:50%;background:var(--b);font-weight:700;font-size:15px;line-height:32px;text-align:center;color:var(--tx)}
+#oyn-ln :is(.steps,.nums) li:nth-child(3n+2)::before{background:var(--a)}#oyn-ln :is(.steps,.nums) li:nth-child(3n)::before{background:var(--go)}
 #oyn-ln .it{font-style:italic;font-weight:700;font-size:18px;line-height:1.35;color:var(--a-d)}
 #oyn-ln .small{font-size:14px;line-height:1.45}
 #oyn-ln .fine{font-size:13.5px;line-height:1.4;margin-top:10px;text-align:center}
-#oyn-ln .top{padding:40px 20px 0;text-align:center}
-#oyn-ln .top img{width:92px;margin:0 auto}
-#oyn-ln .cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:54px;margin:22px auto 0;padding:13px 18px;background:var(--tc);color:var(--tx)!important;border:1.5px solid var(--tx);border-radius:12px;box-shadow:0 4px 0 var(--tx);font-weight:700;font-size:15.5px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;text-align:center;text-decoration:none!important;text-wrap:balance;transition:transform .12s,box-shadow .12s,background-color .12s;cursor:pointer;font-family:inherit}
-#oyn-ln .cta:hover{background:var(--tc-h);transform:translateY(2px);box-shadow:0 2px 0 var(--tx)}
-#oyn-ln .cta:active{transform:translateY(4px);box-shadow:0 0 0 var(--tx)}
-#oyn-ln .cta.alt{background:var(--wh)}#oyn-ln .cta.alt:hover{background:var(--bg)}
+#oyn-ln .top{padding:30px 20px 0;text-align:center}
+#oyn-ln .top img{width:104px;margin:0 auto}
+#oyn-ln .cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:56px;margin:22px auto 0;padding:14px 24px;background:var(--tc);color:var(--tx)!important;border:0;border-radius:999px;box-shadow:0 8px 20px rgba(232,125,65,.30);font-weight:700;font-size:15.5px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;text-align:center;text-decoration:none!important;text-wrap:balance;transition:transform .12s,box-shadow .12s,background-color .12s;cursor:pointer;font-family:inherit}
+#oyn-ln .cta:hover{background:var(--tc-h);transform:translateY(-1px)}
+#oyn-ln .cta:active{transform:translateY(1px)}
+#oyn-ln .cta.alt{background:var(--wh);box-shadow:inset 0 0 0 1.5px var(--line)}#oyn-ln .cta.alt:hover{background:var(--bg)}
 #oyn-ln a:focus-visible,#oyn-ln summary:focus-visible,#oyn-ln button:focus-visible,#oyn-ln input:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
-#oyn-ln .chk li{position:relative;padding-left:32px}
-#oyn-ln .chk li+li{margin-top:9px}
-#oyn-ln .chk li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--a);color:var(--tx);font-size:13px;font-weight:700;line-height:22px;text-align:center}
+/* viñetas: puntos que alternan apoyo, protagonista y dorado (en asesoría: terracota, oliva, dorado, como la presentación) */
+#oyn-ln .chk li{position:relative;padding-left:26px}
+#oyn-ln .chk li+li{margin-top:12px}
+#oyn-ln .chk li::before{content:"";position:absolute;left:3px;top:.52em;width:10px;height:10px;border-radius:50%;background:var(--b)}
+#oyn-ln .chk li:nth-child(3n+2)::before{background:var(--a)}#oyn-ln .chk li:nth-child(3n)::before{background:var(--go)}
 #oyn-ln .card{background:var(--wh);border-radius:18px;padding:22px 20px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 8px 24px rgba(58,46,40,.07)}
 #oyn-ln .ph{border-radius:16px;overflow:hidden}
 #oyn-ln .pol{background:#fff;padding:9px 9px 30px;box-shadow:0 10px 24px rgba(58,46,40,.16);transform:rotate(-2deg);max-width:290px;margin:0 auto}
@@ -66,8 +74,10 @@
 #oyn-ln .car{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 20px 18px;margin:22px -20px 0;scroll-padding:0 20px;scrollbar-width:none}
 #oyn-ln .car::-webkit-scrollbar{display:none}
 #oyn-ln .car>*{flex:0 0 78%;max-width:320px;scroll-snap-align:start}
-#oyn-ln .tc{background:var(--wh);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(58,46,40,.06),0 8px 22px rgba(58,46,40,.09)}
-#oyn-ln .tc img{display:block;width:100%;height:auto}
+/* testimonios: misma altura para todas; el pantallazo alto se angosta, el ancho se centra en la tarjeta (pedido 7-dic) */
+#oyn-ln .car>.tc{flex:0 0 auto;width:auto;max-width:300px;height:400px}
+#oyn-ln .tc{background:var(--wh);border-radius:18px;overflow:hidden;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(58,46,40,.06),0 8px 22px rgba(58,46,40,.09)}
+#oyn-ln .tc img{display:block;width:auto;height:auto;max-width:300px;max-height:400px}
 #oyn-ln .dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
 #oyn-ln .dots button{width:9px;height:9px;border-radius:50%;border:0;background:var(--line);padding:0;cursor:pointer}
 #oyn-ln .dots button[aria-current=true]{background:var(--tc);width:22px;border-radius:9px}
@@ -75,10 +85,10 @@
 #oyn-ln details:first-of-type{border-top:1.5px solid var(--line)}
 #oyn-ln summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;padding:15px 0;font-weight:700;line-height:1.35}
 #oyn-ln summary::-webkit-details-marker{display:none}
-#oyn-ln summary::after{content:"+";flex:0 0 26px;height:26px;border-radius:50%;background:var(--a);font-weight:700;font-size:18px;line-height:26px;text-align:center;transition:transform .2s}
+#oyn-ln summary::after{content:"+";flex:0 0 26px;height:26px;border-radius:50%;background:var(--a-t);font-weight:700;font-size:18px;line-height:26px;text-align:center;transition:transform .2s}
 #oyn-ln details[open] summary::after{transform:rotate(45deg)}
 #oyn-ln details>div{padding:0 0 16px}
-#oyn-ln .foot{padding:22px 20px 28px;text-align:center;font-size:13px}
+#oyn-ln .foot{padding:18px 20px 22px;text-align:center;font-size:13px}
 @media (min-width:760px){
 #oyn-ln{font-size:17px}
 #oyn-ln h1{font-size:44px}
@@ -87,13 +97,13 @@
 #oyn-ln .top{padding-top:48px}#oyn-ln .top img{width:110px}
 #oyn-ln .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
 #oyn-ln .car{margin:28px 0 0;padding:4px 0 18px;scroll-padding:0}
-#oyn-ln .car>*{flex-basis:calc((100% - 24px)/3)}
+#oyn-ln .car>*:not(.tc){flex-basis:calc((100% - 24px)/3)}#oyn-ln .car>.tc{height:440px}#oyn-ln .tc img{max-height:440px}
 }
 @media (prefers-reduced-motion:reduce){#oyn-ln *{transition:none!important;scroll-behavior:auto!important}}
 
 #oyn-ln .col{max-width:520px;margin:0 auto;padding:0 16px}
-#oyn-ln .head{padding:40px 0 0;text-align:center}
-#oyn-ln .av{width:120px;height:120px;border-radius:50%;margin:0 auto;border:4px solid var(--lv);object-fit:cover}
+#oyn-ln .head{padding:20px 0 0;text-align:center}
+#oyn-ln .av{width:100px;height:100px;border-radius:50%;margin:0 auto;border:4px solid var(--lv);object-fit:cover}
 #oyn-ln h1{font-size:24px;line-height:1.2;margin:18px 0 10px;color:var(--tx)}
 #oyn-ln h1 em{color:var(--pk-d);text-decoration-color:var(--lv)}
 #oyn-ln .head p{font-size:15.5px}
@@ -101,7 +111,9 @@
 /* asesoría y club: crema oscuro, el color va en el título y el sello, no en el fondo */
 #oyn-ln .pc{border-radius:22px;padding:22px 20px 22px;background:var(--bg2);position:relative}
 #oyn-ln .pc h2{font-size:21px;line-height:1.22;margin-bottom:10px}
-#oyn-ln .ase h2{color:var(--ol-d)}#oyn-ln .clb h2{color:var(--pk-d)}
+#oyn-ln .ase h2{color:var(--ol-d)}#oyn-ln .clb h2{color:var(--pk-d)}#oyn-ln .ase h2::after{background:var(--ol)}#oyn-ln .clb h2::after{background:var(--pk)}#oyn-ln .pc h2::after{width:36px;margin-top:10px}
+#oyn-ln .feed{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:16px 0 0;border-radius:14px;overflow:hidden}#oyn-ln .feed img{width:100%;aspect-ratio:1;object-fit:cover}
+#oyn-ln .head h1::after{margin-left:auto;margin-right:auto}#oyn-ln .yt h2::after{background:var(--lv)}#oyn-ln .mail h2::after{background:var(--go)}
 #oyn-ln .pc .tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;padding:4px 10px;border-radius:99px;margin-bottom:10px}
 #oyn-ln .pc p{font-size:15px}
 #oyn-ln .pc .cta{margin-top:18px}
@@ -109,14 +121,20 @@
 #oyn-ln .pc .more summary{font-size:14.5px}
 #oyn-ln .from{display:inline-block;font-weight:700;background:var(--wh);border-radius:99px;padding:5px 12px;margin-top:12px!important;font-size:14.5px}
 /* daniela: una sola tarjeta centrada */
-#oyn-ln .me{padding:34px 4px 6px;text-align:center}
-#oyn-ln .me h2{font-size:21px;line-height:1.25;margin-bottom:8px;color:var(--tx)}#oyn-ln .me h2 em{color:var(--pk-d)}
+#oyn-ln .me{margin-top:18px;background:var(--wh);border-radius:22px;padding:22px 20px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 26px rgba(58,46,40,.08)}
+#oyn-ln .mehead{display:grid;grid-template-columns:128px 1fr;gap:16px;align-items:center;margin-bottom:12px}
+#oyn-ln .mehead .mpol{width:128px;transform:rotate(-3deg);filter:drop-shadow(0 6px 10px rgba(58,46,40,.18))}
+#oyn-ln .mehead h2{margin-bottom:8px}#oyn-ln .mehead h2::after{margin-top:10px;width:36px;background:var(--pk)}
+#oyn-ln .me h2{font-size:21px;line-height:1.2;margin-bottom:8px;color:var(--pk-d)}#oyn-ln .me h2 em{color:var(--tc-d)}
 #oyn-ln .me p{font-size:15px}
-#oyn-ln .pills{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 4px}
+#oyn-ln .pills{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 10px}
 #oyn-ln .pills li{background:var(--lv-mk);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:700;line-height:1.3}
 /* youtube: menos protagonismo */
-#oyn-ln .yt{margin-top:26px;background:var(--lv-t);border-radius:22px;padding:22px 20px;text-align:center}
-#oyn-ln .yt h2{font-size:19px;line-height:1.25;margin-bottom:8px;color:var(--tx)}
+#oyn-ln .yt{margin-top:18px;background:var(--lv-t);border-radius:22px;padding:22px 20px}
+#oyn-ln .vid{position:relative;display:block;margin-top:16px;border-radius:16px;overflow:hidden;box-shadow:0 8px 22px rgba(58,46,40,.14)}#oyn-ln .vid img{width:100%;aspect-ratio:16/9;object-fit:cover}
+#oyn-ln .play{position:absolute;left:50%;top:50%;width:64px;height:46px;margin:-23px 0 0 -32px;border-radius:14px;background:var(--tc);box-shadow:0 6px 16px rgba(58,46,40,.25)}#oyn-ln .play::after{content:"";position:absolute;left:26px;top:13px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--tx)}
+#oyn-ln .vid:hover .play{background:var(--tc-h)}
+#oyn-ln .yt h2{font-size:19px;line-height:1.25;margin-bottom:8px;color:var(--pk-d)}
 #oyn-ln .yt p{font-size:15px}
 #oyn-ln .yt .cta{margin-top:16px}
 /* filas: misma pieza para TikTok, Amazon e Instagram */
@@ -126,15 +144,15 @@
 #oyn-ln .row .arr{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--lv-mk);display:flex;align-items:center;justify-content:center;font-size:18px}
 #oyn-ln .row:hover{transform:translateY(-1px)}
 /* email */
-#oyn-ln .mail{margin-top:30px;text-align:center}
-#oyn-ln .mail h2{font-size:19px;line-height:1.25;margin-bottom:8px;color:var(--tx)}
+#oyn-ln .mail{margin-top:30px}
+#oyn-ln .mail h2{font-size:19px;line-height:1.25;margin-bottom:8px;color:var(--ol-d)}
 #oyn-ln .mail p{font-size:15px}
 #oyn-ln .mail form{position:relative;display:grid;gap:10px;margin-top:14px}
 #oyn-ln .mail input[type=email]{width:100%;min-height:52px;border-radius:14px;border:1.5px solid var(--line);padding:10px 16px;font-family:inherit;font-size:16px;background:var(--wh);color:var(--tx)}
 #oyn-ln .mail .cta{margin-top:4px}
 #oyn-ln .mail .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 #oyn-ln .msg{margin-top:12px;font-weight:700}
-#oyn-ln .bye{margin:30px 0 0;padding-bottom:28px;text-align:center;font-style:italic;font-weight:700;font-size:16px;line-height:1.45}
+#oyn-ln .bye{margin:30px 0 0;padding-bottom:28px;font-style:italic;font-weight:700;font-size:16px;line-height:1.45}
 #oyn-ln .foot{padding:0 0 28px;text-align:center;font-size:13px}
 @media (prefers-reduced-motion:reduce){#oyn-ln *{transition:none!important}}
 </style>
@@ -142,6 +160,7 @@
 <img class="av" src="/img/ln-avatar.webp" width="360" height="360" fetchpriority=high decoding="async" alt="Daniela abrazando a su perrito Charlie">
 <h1>Holaaa!! Soy <em>Dani</em> de @orejasynarices 🙋🏽‍♀️🐶🌻</h1>
 <p>Soy asesora nutricional canina certificada y te ayudo a mejorar la alimentación y el bienestar de tu perrunito de una forma natural, consciente y adaptada a tu realidad.</p>
+<div class="feed"><img class="" src="/img/as-h-charlie.webp" width="720" height="720" loading=lazy decoding="async" alt="Charlie mirando su plato de comida natural"><img class="" src="/img/as-h-poodle.webp" width="400" height="400" loading=lazy decoding="async" alt="Perrito café esperando su comida casera"><img class="" src="/img/as-h-brandy.webp" width="440" height="429" loading=lazy decoding="async" alt="Perrita negra comiendo con apetito su comida casera"></div>
 <p class="ask">¿Cómo puedo ayudarte? 👇🏽</p>
 </div></header>
 <main class="col">
@@ -160,8 +179,9 @@
 <a class="cta" href="/club/"><span>CONOCE EL CLUB 🐶❤️</span></a>
 </section>
 <section class="me">
-<h2>🙋🏽‍♀️🐶 Hola, soy <em>Daniela</em></h2>
-<p>Soy mamá perruna de Charlie y asesora nutricional canina certificada.</p>
+<div class="mehead"><img class="mpol" src="/img/ln-pol.webp" width="520" height="619" loading=lazy decoding="async" alt="Polaroid de Daniela con Charlie en el pasto">
+<div><h2>🙋🏽‍♀️🐶 Hola, soy <em>Daniela</em></h2>
+<p>Soy mamá perruna de Charlie y asesora nutricional canina certificada.</p></div></div>
 <ul class="pills"><li>Certified Professional Canine Nutritionist · FRI</li><li>Certified Pet Nutrition Coach · NAVC</li></ul>
 <p>Desde hace más de 5 años acompaño a familias que quieren alimentar y cuidar mejor a sus perrunitos.</p>
 <p><b>Más de 300 familias ya han pasado por mis asesorías nutricionales.</b></p>
@@ -169,6 +189,7 @@
 <section class="yt">
 <h2>🎥 ¿Quieres seguir aprendiendo gratis?</h2>
 <p>En mi canal de YouTube encontrarás videos sobre alimentación natural, bienestar y cuidado consciente para tu perrunito.</p>
+<a class="vid" href="https://www.youtube.com/watch?v=oGO9bE3-ins" target="_blank" rel="noopener" aria-label="Ver en YouTube: Omega 3 para perros, para qué sirve y cómo elegirlo"><img class="" src="/img/ln-yt.webp" width="720" height="405" loading=lazy decoding="async" alt="Video de Daniela: Omega 3 para perros, para qué sirve y cómo elegirlo"><span class="play" aria-hidden="true"></span></a>
 <a class="cta alt" href="https://www.youtube.com/@OrejasyNarices" target="_blank" rel="noopener"><span>VER MI CANAL DE YOUTUBE</span></a>
 </section>
 <ul class="rows"><li><a class="row" href="https://www.tiktok.com/@orejasynarices" target="_blank" rel="noopener"><span class="nm"><span>🐶 TikTok</span><span class="rl">VER MI TIKTOK</span></span><span class="arr" aria-hidden="true">→</span></a></li><li><a class="row" href="https://www.amazon.com/-/es/shop/orejasynarices" target="_blank" rel="noopener"><span class="nm"><span>🛒 Mis favoritos de Amazon</span><span class="rl">VER MIS FAVORITOS</span></span><span class="arr" aria-hidden="true">→</span></a></li><li><a class="row" href="https://www.instagram.com/orejasynarices" target="_blank" rel="noopener"><span class="nm"><span>❤️ Instagram</span></span><span class="arr" aria-hidden="true">→</span></a></li></ul>
