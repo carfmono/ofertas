@@ -144,6 +144,14 @@ html{scroll-padding-top:16px}
 #oyn-cl .pull{border-left:4px solid var(--a);padding:2px 0 2px 16px;margin-top:22px}
 #oyn-cl .pull p:first-child{font-size:18px;line-height:1.3;font-weight:700;font-style:italic}
 #oyn-cl .two.cc{align-items:center}
+#oyn-cl .hent{max-width:560px;margin:22px auto 6px}#oyn-cl .hent img{width:100%;height:auto;filter:drop-shadow(0 10px 16px rgba(58,46,40,.18))}
+#oyn-cl .hp{max-width:150px!important}
+#oyn-cl .msgs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;background:var(--lv-t);border-radius:24px;padding:22px 18px 26px;margin:20px -4px 0}
+#oyn-cl .msgs::-webkit-scrollbar{display:none}
+#oyn-cl .msg{flex:0 0 230px;scroll-snap-align:center;background:var(--wh);border-radius:16px;padding:7px;box-shadow:0 6px 16px rgba(58,46,40,.12);transform:rotate(-1.5deg);align-self:flex-start}
+#oyn-cl .msg:nth-child(2){transform:rotate(1.5deg);margin-top:16px;background:var(--pk-t)}#oyn-cl .msg:nth-child(3){background:var(--go-t)}
+#oyn-cl .msg img{width:100%;height:auto;border-radius:11px}
+@media (min-width:760px){#oyn-cl .msgs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;overflow:visible;padding:28px 24px}#oyn-cl .msg{flex:none}#oyn-cl .hp{max-width:180px!important}}
 #oyn-cl .ccard{max-width:230px;margin:14px auto 0;background:var(--wh);box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 28px rgba(58,46,40,.08);border-radius:16px;padding:8px}
 #oyn-cl .ccard img{border-radius:10px}
 #oyn-cl .route{list-style:none;padding:0;margin:14px 0 0;counter-reset:r}
@@ -249,6 +257,7 @@ html{scroll-padding-top:16px}
 <h1>Aprende a alimentar a tu perrunito de forma <em>natural</em>, completa y equilibrada <span style="white-space:nowrap">🐶🥕🥩</span></h1>
 <p class="lead">Aprende paso a paso cómo mejorar su alimentación con dieta cocida, cruda o mixta, adaptándola a tu rutina, presupuesto y realidad.</p>
 </div>
+<div class="hent"><img src="/img/cl-entrada.webp" width="1100" height="552" fetchpriority="high" decoding="async" alt="Tres fotos tipo polaroid de perritos mirando su plato de comida natural casera"></div>
 <div class="hx">
 <p class="it">No necesitas saber de nutrición ni estar alimentando natural desde antes.</p>
 <p>Dentro del CLUB encontrarás las clases, herramientas y mi acompañamiento para saber por dónde empezar y seguir aprendiendo con más seguridad.</p>
@@ -310,8 +319,12 @@ html{scroll-padding-top:16px}
 <p class="hl">Así tienes un punto de partida claro.</p>
 <p>Después puedes seguir explorando las demás clases según tus intereses y lo que tenga más sentido para ti.</p>
 <p>Y si aparecen dudas mientras aprendes, no tienes que resolverlas sola.</p>
-<div class="two cc"><p>Dentro de la comunidad privada puedes compartir conmigo preguntas sobre las clases y sobre cómo llevar a la práctica lo que estás aprendiendo.</p>
-<div class="ccard"><img src="/img/cl-comunidad.webp" width="560" height="544" loading="lazy" decoding="async" alt="Publicación de una mamá perruna en la comunidad del CLUB contando que su perrito está más feliz con la dieta cocida"></div></div>
+<p>Dentro de la comunidad privada puedes compartir conmigo preguntas sobre las clases y sobre cómo llevar a la práctica lo que estás aprendiendo.</p>
+<div class="msgs" aria-label="Mensajes de mamás perrunas en la comunidad del CLUB">
+<figure class="msg"><img src="/img/cl-comunidad.webp" width="560" height="544" loading="lazy" decoding="async" alt="Mensaje en la comunidad: una mamá perruna cuenta que su perrito está más feliz y con más ánimo con la dieta cocida"></figure>
+<figure class="msg"><img src="/img/t-brochetas.webp" width="680" height="1059" loading="lazy" decoding="async" alt="Mensaje en la comunidad: brochetas y panqués del recetario de snacks para el cumpleaños de Benito"></figure>
+<figure class="msg"><img src="/img/t-mila.webp" width="680" height="1108" loading="lazy" decoding="async" alt="Mensaje en la comunidad: viandas y snacks preparados para Mila mientras su familia viaja"></figure>
+</div>
 <p style="margin-top:18px"><b>Yo misma acompaño y respondo las dudas del CLUB de lunes a viernes.</b></p>
 <ol class="route" aria-label="Tu recorrido en el CLUB"><li>Me cuentas sobre tu perrunito</li><li>Recibes mi recomendación</li><li>Empiezas por lo más importante</li><li>Aprendes y aplicas</li><li>Puedes compartir tus dudas</li><li>Sigues avanzando a tu ritmo</li></ol>
 <p class="small">El CLUB es un espacio educativo y de acompañamiento. No incluye formulación individualizada de dietas ni sustituye una asesoría nutricional personalizada cuando el caso la necesita.</p>
