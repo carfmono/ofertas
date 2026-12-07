@@ -15,131 +15,156 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 </head><body style="margin:0;background:#fff">
 <div id="oyn-ln">
-<style>
-#oyn-ln{
---bg:#FAF1E8;--bg2:#F5E5D4;--tx:#3A2E28;--line:#E3CDB8;
---tc:#E87D41;--tc-h:#EE9460;--tc-ink:#9B3F0B;
---ol:#AAA155;--ol-t:#ECE3CE;--ol-t2:#E6DEC2;--ol-ink:#655F2F;--ol-deep:#46411E;
---go:#E1A24B;--go-t:#F6E3CC;--go-ink:#885610;
---pk:#CE8EBF;--pk-t:#F4E1E6;--pk-t2:#EDD3DD;--pk-ink:#973B81;--pk-deep:#672558;
---lv:#B4B9D9;--lv-t:#EEEFF7;--lv-t2:#E2E5F3;--lv-ink:#424C8C;--lv-deep:#363E73;
---serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Noto Serif",serif;
---sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-/* TEMA /links: marco LAVANDA + caminos con el color de su landing (oliva = asesoría, rosa = club) */
---a:var(--lv);--a-t:var(--lv-t);--a-t2:var(--lv-t2);--a-ink:var(--lv-ink);
---r:24px;--sh:0 10px 28px rgba(58,46,40,.10);
-font-family:var(--sans);color:var(--tx);background:var(--bg);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%;overflow-x:clip}
+<style>@font-face{font-family:"OyN Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/img/oyn-sans-regular.woff2) format("woff2")}@font-face{font-family:"OyN Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/img/oyn-sans-bold.woff2) format("woff2")}@font-face{font-family:"OyN Sans";font-style:italic;font-weight:400;font-display:swap;src:url(/img/oyn-sans-italic.woff2) format("woff2")}@font-face{font-family:"OyN Sans";font-style:italic;font-weight:700;font-display:swap;src:url(/img/oyn-sans-bolditalic.woff2) format("woff2")}
+#oyn-ln{--bg:#FAF1E8;--bg2:#F5E5D4;--tx:#3A2E28;--tx2:#5E4D44;--wh:#FFFFFF;--line:#E7D3C0;--tc:#E87D41;--tc-h:#EE9460;--ol:#AAA155;--go:#E1A24B;--pk:#CE8EBF;--lv:#B4B9D9;--ol-t:#E8DFC8;--ol-mk:#CEC597;--go-t:#F4E0C5;--go-mk:#ECC692;--pk-t:#F0DBDF;--pk-mk:#E2BBD1;--lv-t:#EEF0F7;--lv-mk:#D6D8EA;--tc-t:#F6D7C3;--tc-mk:#F0B18C;--a:var(--lv);--a-t:var(--lv-t);--a-mk:var(--lv-mk);--b:var(--pk);--b-t:var(--pk-t);--b-mk:var(--pk-mk);font-family:"Helvetica Neue","OyN Sans",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.5;color:var(--tx);background:var(--bg);-webkit-text-size-adjust:100%;overflow-x:clip;text-align:left}
 #oyn-ln *,#oyn-ln *::before,#oyn-ln *::after{box-sizing:border-box}
 #oyn-ln img{max-width:100%;height:auto;display:block}
-#oyn-ln h1,#oyn-ln h2,#oyn-ln p,#oyn-ln ul,#oyn-ln figure{margin:0}
-#oyn-ln p+p{margin-top:10px}
+#oyn-ln h1,#oyn-ln h2,#oyn-ln h3,#oyn-ln p,#oyn-ln ul,#oyn-ln ol,#oyn-ln figure,#oyn-ln blockquote{margin:0;padding:0}
+#oyn-ln ul,#oyn-ln ol{list-style:none}
 #oyn-ln p{text-wrap:pretty}
-#oyn-ln .col{max-width:540px;margin:0 auto;padding:0 18px}
-#oyn-ln h1,#oyn-ln h2{font-family:var(--serif);font-weight:700;letter-spacing:-.2px;text-wrap:balance;line-height:1.18}
-/* cabecera */
-#oyn-ln .head{background:var(--a-t);border-radius:0 0 44px 44px;padding:16px 0 26px;text-align:center}
-#oyn-ln .logo{width:48px;margin:0 auto 10px}
-#oyn-ln .av{width:112px;height:112px;border-radius:50%;margin:0 auto 14px;border:5px solid #fff;box-shadow:0 0 0 3px var(--a),var(--sh);object-fit:cover}
-#oyn-ln h1{font-size:25px;margin-bottom:10px}
-#oyn-ln h1 em{font-style:italic;color:var(--a-ink);font-weight:600}
-#oyn-ln .head p{font-size:16.5px}
-#oyn-ln .ask{font-family:var(--serif);font-style:italic;font-weight:700;font-size:21px;color:var(--a-ink);margin-top:14px!important}
-/* P1: los dos caminos */
-#oyn-ln .paths{display:grid;gap:18px;margin-top:-6px;position:relative}
-#oyn-ln .path{border-radius:var(--r);padding:24px 20px 22px;box-shadow:var(--sh)}
-#oyn-ln .path .tag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:1.6px;text-transform:uppercase;border-radius:999px;padding:5px 12px;margin-bottom:12px}
-#oyn-ln .path h2{font-size:25px;margin-bottom:12px}
-#oyn-ln .path p{font-size:16px}
-#oyn-ln .ase{background:var(--ol-deep);color:var(--bg)}
-#oyn-ln .ase .tag{background:var(--go);color:var(--tx)}
-#oyn-ln .ase h2{color:var(--bg)}
-#oyn-ln .clb{background:var(--pk-t);border:2px solid var(--pk)}
-#oyn-ln .clb .tag{background:var(--pk);color:var(--tx)}
-#oyn-ln .clb h2{color:var(--pk-ink)}
-#oyn-ln .clb .from{font-weight:800;color:var(--pk-ink)}
-#oyn-ln .cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;margin-top:20px;padding:14px 20px;border-radius:999px;
-background:var(--tc);color:var(--tx)!important;font-weight:800;font-size:16.5px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;text-decoration:none!important;
-text-align:center;text-wrap:balance;box-shadow:0 8px 20px rgba(232,125,65,.32);transition:background-color .15s,transform .15s}
-#oyn-ln .cta:hover{background:var(--tc-h);transform:translateY(-1px)}
-#oyn-ln a:focus-visible,#oyn-ln button:focus-visible,#oyn-ln input:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
-#oyn-ln .ase a:focus-visible{outline-color:var(--bg)}
-/* sobre mí */
-#oyn-ln .me{display:grid;grid-template-columns:118px 1fr;gap:16px;align-items:start;margin-top:44px}
-#oyn-ln .pol{width:118px;transform:rotate(-4deg);filter:drop-shadow(0 8px 14px rgba(58,46,40,.2))}
-#oyn-ln .me h2{font-size:21px;margin-bottom:8px}
-#oyn-ln .me p{font-size:15.5px}
-#oyn-ln .cred{list-style:none;padding:0;margin:10px 0;display:grid;gap:4px;font-size:14px;font-weight:700;color:var(--ol-ink)}
-/* P2: YouTube */
-#oyn-ln .yt{margin-top:40px;background:var(--a-t);border-radius:var(--r);padding:22px 20px}
-#oyn-ln .yt h2{font-size:21px;margin-bottom:8px;color:var(--a-ink)}
-#oyn-ln .yt p{font-size:15.5px}
-#oyn-ln .btn2{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:16px;border-radius:999px;border:2px solid var(--a-ink);
-color:var(--a-ink)!important;font-weight:800;font-size:15.5px;letter-spacing:.3px;text-decoration:none!important;text-align:center;padding:10px 16px;background:#fff}
-#oyn-ln .btn2:hover{background:var(--a-t2)}
-/* P3: otros links */
-#oyn-ln .more{list-style:none;padding:0;margin-top:28px;display:grid;gap:10px}
-#oyn-ln .more a{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:10px 18px;border-radius:16px;background:#fff;
-border:1px solid var(--line);color:var(--tx)!important;text-decoration:none!important;font-size:15.5px;font-weight:600}
-#oyn-ln .more a b{font-size:13px;font-weight:800;letter-spacing:.6px;color:var(--a-ink);white-space:nowrap}
-#oyn-ln .more a:hover{border-color:var(--a)}
-#oyn-ln .more .ig{background:transparent;border-style:dashed}
-/* P4: email */
-#oyn-ln .mail{margin-top:40px;border-top:1px solid var(--line);padding-top:28px;text-align:center}
-#oyn-ln .mail h2{font-size:21px;margin-bottom:8px}
+#oyn-ln p+p{margin-top:10px}
+#oyn-ln b,#oyn-ln strong{font-weight:700}
+#oyn-ln .w{max-width:1040px;margin:0 auto;padding:0 20px}
+#oyn-ln .n{max-width:680px;margin-left:auto;margin-right:auto}
+#oyn-ln .c{text-align:center}
+#oyn-ln .nw{white-space:nowrap}
+#oyn-ln .s{padding:44px 0;position:relative}
+#oyn-ln .bg{background:var(--bg)}#oyn-ln .bg2{background:var(--bg2)}#oyn-ln .ta{background:var(--a-t)}#oyn-ln .tb{background:var(--b-t)}
+#oyn-ln .sa{background:var(--a)}#oyn-ln .sb{background:var(--b)}
+#oyn-ln .wv::before{content:"";position:absolute;left:0;right:0;top:-13px;height:14px;background:inherit;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") left top/120px 14px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") left top/120px 14px repeat-x;pointer-events:none}
+#oyn-ln h1{font-size:29px;line-height:1.14;font-weight:700;letter-spacing:-.4px;text-wrap:balance}
+#oyn-ln h2{font-size:23px;line-height:1.2;font-weight:700;letter-spacing:-.2px;margin-bottom:14px;text-wrap:balance}
+#oyn-ln h3{font-size:17px;line-height:1.3;font-weight:700}
+#oyn-ln h1 em,#oyn-ln h2 em,#oyn-ln .mk{font-style:italic;background:linear-gradient(transparent 60%,var(--a-mk) 60%,var(--a-mk) 94%,transparent 94%);padding:0 .06em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#oyn-ln .sa h2 em,#oyn-ln .sa .mk{background:linear-gradient(transparent 60%,var(--wh) 60%,var(--wh) 94%,transparent 94%)}
+#oyn-ln .lead{font-size:17px;line-height:1.45;margin-top:12px}
+#oyn-ln .it{font-style:italic;font-weight:700}
+#oyn-ln .small{font-size:14px;line-height:1.45}
+#oyn-ln .fine{font-size:13.5px;line-height:1.4;margin-top:10px;text-align:center}
+#oyn-ln .top{padding:40px 20px 0;text-align:center}
+#oyn-ln .top img{width:92px;margin:0 auto}
+#oyn-ln .cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:400px;min-height:54px;margin:22px auto 0;padding:13px 18px;background:var(--tc);color:var(--tx)!important;border:1.5px solid var(--tx);border-radius:12px;box-shadow:0 4px 0 var(--tx);font-weight:700;font-size:15.5px;line-height:1.25;letter-spacing:.3px;text-transform:uppercase;text-align:center;text-decoration:none!important;text-wrap:balance;transition:transform .12s,box-shadow .12s,background-color .12s;cursor:pointer;font-family:inherit}
+#oyn-ln .cta:hover{background:var(--tc-h);transform:translateY(2px);box-shadow:0 2px 0 var(--tx)}
+#oyn-ln .cta:active{transform:translateY(4px);box-shadow:0 0 0 var(--tx)}
+#oyn-ln .cta.alt{background:var(--wh)}#oyn-ln .cta.alt:hover{background:var(--bg)}
+#oyn-ln a:focus-visible,#oyn-ln summary:focus-visible,#oyn-ln button:focus-visible,#oyn-ln input:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
+#oyn-ln .chk li{position:relative;padding-left:32px}
+#oyn-ln .chk li+li{margin-top:9px}
+#oyn-ln .chk li::before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--a);color:var(--tx);font-size:13px;font-weight:700;line-height:22px;text-align:center}
+#oyn-ln .card{background:var(--wh);border:1.5px solid var(--line);border-radius:16px;padding:20px}
+#oyn-ln .ph{border-radius:16px;overflow:hidden}
+#oyn-ln .pol{background:#fff;padding:9px 9px 30px;box-shadow:0 10px 24px rgba(58,46,40,.16);transform:rotate(-2deg);max-width:290px;margin:0 auto}
+#oyn-ln .pull{border-left:4px solid var(--a);padding:2px 0 2px 16px;margin-top:22px}
+#oyn-ln .pull p:first-child{font-size:20px;line-height:1.3;font-weight:700;font-style:italic}
+#oyn-ln .car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 20px 18px;margin:22px -20px 0;scroll-padding:0 20px;scrollbar-width:none}
+#oyn-ln .car::-webkit-scrollbar{display:none}
+#oyn-ln .car>*{flex:0 0 78%;max-width:320px;scroll-snap-align:start}
+#oyn-ln .tc{background:var(--wh);border:1.5px solid var(--tx);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+#oyn-ln .tc .tq{padding:16px 16px 12px;font-weight:700;font-style:italic;font-size:16px;line-height:1.35}
+#oyn-ln .tc img{margin-top:auto;border-top:1.5px solid var(--line);background:var(--bg);max-height:470px;object-fit:cover;object-position:top}
+#oyn-ln .dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
+#oyn-ln .dots button{width:9px;height:9px;border-radius:50%;border:1.5px solid var(--tx);background:transparent;padding:0;cursor:pointer}
+#oyn-ln .dots button[aria-current=true]{background:var(--tx)}
+#oyn-ln details{border-bottom:1.5px solid var(--line)}
+#oyn-ln details:first-of-type{border-top:1.5px solid var(--line)}
+#oyn-ln summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:14px;align-items:center;padding:15px 0;font-weight:700;line-height:1.35}
+#oyn-ln summary::-webkit-details-marker{display:none}
+#oyn-ln summary::after{content:"+";flex:0 0 26px;height:26px;border-radius:50%;background:var(--a);font-weight:700;font-size:18px;line-height:26px;text-align:center;transition:transform .2s}
+#oyn-ln details[open] summary::after{transform:rotate(45deg)}
+#oyn-ln details>div{padding:0 0 16px}
+#oyn-ln .foot{padding:22px 20px 28px;text-align:center;font-size:13px}
+@media (min-width:760px){
+#oyn-ln{font-size:17px}
+#oyn-ln h1{font-size:44px}
+#oyn-ln h2{font-size:32px;margin-bottom:18px}
+#oyn-ln .s{padding:72px 0}
+#oyn-ln .top{padding-top:48px}#oyn-ln .top img{width:110px}
+#oyn-ln .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+#oyn-ln .car{margin:28px 0 0;padding:4px 0 18px;scroll-padding:0}
+#oyn-ln .car>*{flex-basis:calc((100% - 24px)/3)}
+}
+@media (prefers-reduced-motion:reduce){#oyn-ln *{transition:none!important;scroll-behavior:auto!important}}
+
+#oyn-ln .col{max-width:520px;margin:0 auto;padding:0 16px}
+#oyn-ln .head{padding:40px 0 0;text-align:center}
+#oyn-ln .av{width:120px;height:120px;border-radius:50%;margin:0 auto;border:4px solid var(--lv);object-fit:cover}
+#oyn-ln h1{font-size:23px;line-height:1.2;margin:18px 0 10px}
+#oyn-ln .head p{font-size:15.5px}
+#oyn-ln .ask{font-weight:700;margin-top:14px!important}
+/* asesoría y club: los dos bloques más fuertes, sólidos */
+#oyn-ln .pc{border-radius:20px;padding:22px 20px 24px;color:var(--tx)}
+#oyn-ln .pc h2{font-size:20px;line-height:1.25;margin-bottom:10px}
+#oyn-ln .pc p{font-size:15px}
+#oyn-ln .pc .cta{margin-top:18px}
+#oyn-ln .ase{background:var(--ol);margin-top:26px}
+#oyn-ln .clb{background:var(--pk);margin-top:18px}
+#oyn-ln .from{font-weight:700}
+/* daniela: una sola tarjeta centrada */
+#oyn-ln .me{background:var(--wh);border:1.5px solid var(--line);border-radius:20px;padding:22px 20px;text-align:center;margin-top:22px}
+#oyn-ln .me h2{font-size:20px;line-height:1.25;margin-bottom:10px}
+#oyn-ln .me p{font-size:15px}
+#oyn-ln .pills{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 4px}
+#oyn-ln .pills li{background:var(--lv-t);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:700;line-height:1.3}
+/* youtube: menos protagonismo */
+#oyn-ln .yt{margin-top:22px;background:var(--lv-t);border-radius:20px;padding:22px 20px;text-align:center}
+#oyn-ln .yt h2{font-size:19px;line-height:1.25;margin-bottom:8px}
+#oyn-ln .yt p{font-size:15px}
+#oyn-ln .yt .cta{margin-top:16px}
+/* filas: misma pieza para TikTok, Amazon e Instagram */
+#oyn-ln .rows{list-style:none;display:grid;gap:12px;margin-top:22px}
+#oyn-ln .row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:12px 16px;background:var(--wh);color:var(--tx)!important;border:1.5px solid var(--tx);border-radius:12px;box-shadow:0 3px 0 var(--tx);font-weight:700;font-size:15.5px;line-height:1.25;text-decoration:none!important;transition:transform .12s,box-shadow .12s}
+#oyn-ln .row .rl{font-size:13px;letter-spacing:.4px;text-transform:uppercase;white-space:nowrap}
+#oyn-ln .row .rl.arr{font-size:20px;line-height:1}
+#oyn-ln .row:hover{transform:translateY(2px);box-shadow:0 1px 0 var(--tx)}
+#oyn-ln .row:active{transform:translateY(3px);box-shadow:0 0 0 var(--tx)}
+/* email */
+#oyn-ln .mail{margin-top:30px;text-align:center}
+#oyn-ln .mail h2{font-size:19px;line-height:1.25;margin-bottom:8px}
 #oyn-ln .mail p{font-size:15px}
-#oyn-ln .mail form{display:grid;gap:10px;margin-top:16px}
-#oyn-ln .mail input{min-height:52px;border-radius:999px;border:2px solid var(--a);padding:10px 20px;font:inherit;background:#fff;color:var(--tx)}
-#oyn-ln .mail button{min-height:52px;border-radius:999px;border:0;background:var(--a-ink);color:#fff;font:inherit;font-weight:800;letter-spacing:.4px;cursor:pointer}
+#oyn-ln .mail form{position:relative;display:grid;gap:10px;margin-top:14px}
+#oyn-ln .mail input[type=email]{width:100%;min-height:52px;border-radius:12px;border:1.5px solid var(--tx);padding:10px 16px;font-family:inherit;font-size:16px;background:var(--wh);color:var(--tx)}
+#oyn-ln .mail .cta{margin-top:4px}
 #oyn-ln .mail .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-#oyn-ln .msg{margin-top:12px;font-weight:800;color:var(--ol-ink)}#oyn-ln .msg.err{color:var(--tc-ink)}
-#oyn-ln .bye{margin:40px 0 0;padding:0 0 36px;text-align:center;font-family:var(--serif);font-style:italic;font-weight:600;font-size:18px;line-height:1.45;color:var(--a-ink)}
-#oyn-ln .foot{text-align:center;font-size:13px;padding:0 0 24px}
+#oyn-ln .msg{margin-top:12px;font-weight:700}
+#oyn-ln .bye{margin:30px 0 0;padding-bottom:28px;text-align:center;font-style:italic;font-weight:700;font-size:16px;line-height:1.45}
+#oyn-ln .foot{padding:0 0 28px;text-align:center;font-size:13px}
 @media (prefers-reduced-motion:reduce){#oyn-ln *{transition:none!important}}
-@media (min-width:760px){#oyn-ln .head{padding:34px 0 40px}#oyn-ln h1{font-size:32px}#oyn-ln .av{width:150px;height:150px}#oyn-ln .paths{margin-top:-12px}}
 </style>
 <header class="head"><div class="col">
-<img class="logo" src="/img/as-logo.webp" width="360" height="358" decoding="async" alt="Orejas y Narices: bienestar canino integral">
 <img class="av" src="/img/ln-avatar.webp" width="360" height="360" fetchpriority=high decoding="async" alt="Daniela abrazando a su perrito Charlie">
 <h1>Holaaa!! Soy <em>Dani</em> de @orejasynarices 🙋🏽‍♀️🐶🌻</h1>
 <p>Soy asesora nutricional canina certificada y te ayudo a mejorar la alimentación y el bienestar de tu perrunito de una forma natural, consciente y adaptada a tu realidad.</p>
 <p class="ask">¿Cómo puedo ayudarte? 👇🏽</p>
 </div></header>
 <main class="col">
-<div class="paths">
-<section class="path ase">
-<span class="tag">Servicio 1:1</span>
+<section class="pc ase">
 <h2>🍲🐶 Asesoría nutricional personalizada</h2>
 <p>Si quieres una alimentación formulada especialmente para tu perrunito y un acompañamiento mucho más cercano durante el proceso, esta asesoría es para ti.</p>
 <p>Trabajamos 1:1 para crear una dieta cocida, cruda o mixta, adaptada a sus necesidades y también a tu realidad.</p>
 <p>Incluye mi acompañamiento durante 2 meses para resolver dudas, revisar cómo va respondiendo y hacer los ajustes que necesitemos.</p>
-<a class="cta" href="/asesoria/">CONOCE LA ASESORÍA PERSONALIZADA</a>
+<a class="cta" href="/asesoria/"><span>CONOCE LA ASESORÍA PERSONALIZADA</span></a>
 </section>
-<section class="path clb">
-<span class="tag">Membresía</span>
+<section class="pc clb">
 <h2>🥕📚 Aprende conmigo dentro del CLUB</h2>
 <p>Si quieres aprender a alimentar a tu perrunito de forma natural, completa y equilibrada y seguir aprendiendo sobre su bienestar, puedes hacerlo a tu ritmo dentro del CLUB.</p>
 <p>Tendrás acceso a mis clases, una ruta para saber por dónde empezar, comunidad y mi acompañamiento mientras aprendes.</p>
 <p class="from">Desde $19 USD al mes.</p>
-<a class="cta" href="/club/">CONOCE EL CLUB 🐶❤️</a>
+<a class="cta" href="/club/"><span>CONOCE EL CLUB 🐶❤️</span></a>
 </section>
-</div>
 <section class="me">
-<img class="pol" src="/img/ln-polaroid.webp" width="400" height="357" loading=lazy decoding="async" alt="Daniela con Charlie y un plato de comida natural">
-<div>
-<h2>🙋🏽‍♀️🐶 Hola, soy Daniela</h2>
+<h2>🙋🏽‍♀️🐶 Hola, soy <em>Daniela</em></h2>
 <p>Soy mamá perruna de Charlie y asesora nutricional canina certificada.</p>
-<ul class="cred"><li>Certified Professional Canine Nutritionist · FRI</li><li>Certified Pet Nutrition Coach · NAVC</li></ul>
+<ul class="pills"><li>Certified Professional Canine Nutritionist · FRI</li><li>Certified Pet Nutrition Coach · NAVC</li></ul>
 <p>Desde hace más de 5 años acompaño a familias que quieren alimentar y cuidar mejor a sus perrunitos.</p>
 <p><b>Más de 300 familias ya han pasado por mis asesorías nutricionales.</b></p>
-</div>
 </section>
 <section class="yt">
 <h2>🎥 ¿Quieres seguir aprendiendo gratis?</h2>
 <p>En mi canal de YouTube encontrarás videos sobre alimentación natural, bienestar y cuidado consciente para tu perrunito.</p>
-<a class="btn2" href="https://www.youtube.com/@OrejasyNarices" target="_blank" rel="noopener">VER MI CANAL DE YOUTUBE</a>
+<a class="cta alt" href="https://www.youtube.com/@OrejasyNarices" target="_blank" rel="noopener"><span>VER MI CANAL DE YOUTUBE</span></a>
 </section>
-<ul class="more"><li><a href="https://www.tiktok.com/@orejasynarices" target="_blank" rel="noopener"><span>🐶 TikTok</span><b>VER MI TIKTOK</b></a></li><li><a href="https://www.amazon.com/-/es/shop/orejasynarices" target="_blank" rel="noopener"><span>🛒 Mis favoritos de Amazon</span><b>VER MIS FAVORITOS</b></a></li><li><a class="ig" href="https://www.instagram.com/orejasynarices" target="_blank" rel="noopener"><span>❤️ Instagram</span></a></li></ul>
-<section class="mail" id="suscripcion"><h2>¿Quieres que sigamos en contacto? 💌🐶</h2><p>Déjame tu email y te enviaré contenidos, novedades y recursos para seguir aprendiendo sobre alimentación y bienestar canino.</p><form action="https://www.fergussononline.org/orejasynarices/api/suscribir" method="post"><label for="ln-mail" style="position:absolute;left:-9999px">Tu email</label><input id="ln-mail" type="email" name="email" autocomplete="email" placeholder="tu@email.com" required><input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true"><button type="submit">QUIERO RECIBIRLOS</button></form><p class="msg" data-ok hidden>¡Gracias por unirte! 💌</p><p class="msg err" data-err hidden>No pudimos registrar tu email. Revísalo e inténtalo de nuevo.</p></section>
+<ul class="rows"><li><a class="row" href="https://www.tiktok.com/@orejasynarices" target="_blank" rel="noopener"><span>🐶 TikTok</span><span class="rl">VER MI TIKTOK</span></a></li><li><a class="row" href="https://www.amazon.com/-/es/shop/orejasynarices" target="_blank" rel="noopener"><span>🛒 Mis favoritos de Amazon</span><span class="rl">VER MIS FAVORITOS</span></a></li><li><a class="row" href="https://www.instagram.com/orejasynarices" target="_blank" rel="noopener"><span>❤️ Instagram</span><span class="rl arr" aria-hidden="true">→</span></a></li></ul>
+<section class="mail" id="suscripcion"><h2>¿Quieres que sigamos en contacto? 💌🐶</h2><p>Déjame tu email y te enviaré contenidos, novedades y recursos para seguir aprendiendo sobre alimentación y bienestar canino.</p><form action="https://www.fergussononline.org/orejasynarices/api/suscribir" method="post"><label for="ln-mail" style="position:absolute;left:-9999px">Tu email</label><input id="ln-mail" type="email" name="email" autocomplete="email" placeholder="tu@email.com" required><input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true"><button class="cta" type="submit"><span>QUIERO RECIBIRLOS</span></button></form><p class="msg" data-ok hidden>¡Gracias por unirte! 💌</p><p class="msg" data-err hidden>No pudimos registrar tu email. Revísalo e inténtalo de nuevo.</p></section>
 <p class="bye">Gracias por estar aquí y por querer aprender cada día un poquito más para darle a tu perrunito la mejor vida posible 🐶❤️</p>
 </main>
 <footer class="foot"><p>© 2026 Orejas y Narices</p></footer>
