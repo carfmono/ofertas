@@ -30,6 +30,8 @@
 #oyn-as .nw{white-space:nowrap}
 #oyn-as .s{padding:52px 0;position:relative}
 #oyn-as .bg{background:var(--bg)}#oyn-as .bg2{background:var(--bg2)}#oyn-as .ta{background:var(--a-t)}#oyn-as .tb{background:var(--b-t)}
+/* sobre fondos teñidos la palabra destacada va en café con subrayado de color: el color profundo ahí baja de 4.5:1 */
+#oyn-as .ta :is(h1,h2) em,#oyn-as .tb :is(h1,h2) em,#oyn-as .bg2 :is(h1,h2) em,#oyn-as .ta .mk,#oyn-as .tb .mk,#oyn-as .bg2 .mk{color:var(--tx);text-decoration:underline;text-decoration-color:var(--e-d);text-decoration-thickness:.1em;text-underline-offset:.16em;text-decoration-skip-ink:none}
 #oyn-as .sa{background:var(--a)}#oyn-as .sb{background:var(--b)}
 #oyn-as .wv::before{content:"";position:absolute;left:0;right:0;top:-13px;height:14px;background:inherit;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") left top/120px 14px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") left top/120px 14px repeat-x;pointer-events:none}
 #oyn-as h1{font-size:27px;line-height:1.15;font-weight:700;letter-spacing:-.4px;text-wrap:balance;color:var(--a-d)}
@@ -61,12 +63,11 @@
 #oyn-as .pol{background:#fff;padding:9px 9px 30px;box-shadow:0 10px 24px rgba(58,46,40,.16);transform:rotate(-2deg);max-width:290px;margin:0 auto}
 #oyn-as .pull{border-left:4px solid var(--a);padding:2px 0 2px 16px;margin-top:24px}
 #oyn-as .pull p:first-child{font-size:20px;line-height:1.3;font-weight:700;font-style:italic}
-#oyn-as .car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 20px 18px;margin:22px -20px 0;scroll-padding:0 20px;scrollbar-width:none}
+#oyn-as .car{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 20px 18px;margin:22px -20px 0;scroll-padding:0 20px;scrollbar-width:none}
 #oyn-as .car::-webkit-scrollbar{display:none}
 #oyn-as .car>*{flex:0 0 78%;max-width:320px;scroll-snap-align:start}
 #oyn-as .tc{background:var(--wh);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(58,46,40,.06),0 8px 22px rgba(58,46,40,.09)}
-#oyn-as .tc .tq{padding:16px 16px 12px;font-weight:700;font-style:italic;font-size:16px;line-height:1.35}
-#oyn-as .tc img{width:100%;height:auto;max-height:460px;object-fit:cover;object-position:top;background:var(--wh)}
+#oyn-as .tc img{display:block;width:100%;height:auto}
 #oyn-as .dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
 #oyn-as .dots button{width:9px;height:9px;border-radius:50%;border:0;background:var(--line);padding:0;cursor:pointer}
 #oyn-as .dots button[aria-current=true]{background:var(--tc);width:22px;border-radius:9px}
@@ -105,8 +106,6 @@
 #oyn-as .chk.big li{font-size:16px}
 #oyn-as .note{margin-top:22px;padding:16px 18px;background:var(--wh);border-radius:16px;border-left:5px solid var(--ol)}
 #oyn-as .note p:first-child{font-weight:700}
-#oyn-as .knowimg{max-width:420px;margin:24px auto 0;border-radius:16px;overflow:hidden}
-#oyn-as .knowimg{max-width:340px}
 #oyn-as .nums{counter-reset:n;display:grid;gap:20px;background:var(--wh);border-radius:20px;padding:24px 20px}
 #oyn-as .nums li{counter-increment:n;position:relative;padding:2px 0 0 46px}
 #oyn-as .nums li::before{content:counter(n);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--ol);font-weight:700;line-height:32px;text-align:center}
@@ -163,7 +162,6 @@
 #oyn-as .hero{padding:28px 0 64px}
 #oyn-as .hw{grid-template-columns:1.05fr 1fr;grid-template-areas:"t i" "o i" "x i";column-gap:52px;align-items:start}
 #oyn-as .ht{grid-area:t}#oyn-as .offer{grid-area:o;max-width:460px}#oyn-as .himg{grid-area:i;align-self:center}#oyn-as .hx{grid-area:x;max-width:460px}
-#oyn-as .knowimg{margin:0 auto}
 #oyn-as .nums{grid-template-columns:1fr 1fr}
 #oyn-as .bio .pol{margin:0 auto}
 #oyn-as .warm{padding:32px 36px}
@@ -209,7 +207,6 @@
 <blockquote class="pull"><p>No quiero entregarte un PDF y dejarte sola.</p>
 <p>Quiero que entiendas el plan, sepas cómo aplicarlo y tengas acompañamiento mientras tú y tu perrunito se adaptan.</p></blockquote>
 </div>
-<div class="knowimg"><img src="/img/as-plan.webp" width="548" height="580" loading="lazy" decoding="async" alt="Plan nutricional real de una perrita en tablet, junto a la guía de preparación"></div>
 </div></div></section>
 
 <section class="s ta wv"><div class="w">
@@ -228,7 +225,7 @@
 </div></section>
 
 <section class="s bg bio wv"><div class="w"><div class="two">
-<div><div class="pol"><img src="/img/aa68e4f9d428.webp" srcset="/img/aa68e4f9d428.webp 400w, /img/e79921493d02.webp 800w" sizes="(min-width:760px) 300px, 260px" width="400" height="480" loading="lazy" decoding="async" alt="Daniela, asesora nutricional canina, abrazando a su perrito Charlie en casa"></div></div>
+<div><div class="pol"><img src="/img/as-bio.webp" width="532" height="639" loading="lazy" decoding="async" alt="Daniela, asesora nutricional canina, abrazando a su perrito Charlie en casa"></div></div>
 <div>
 <h2>Hola!! Soy <em>Daniela</em> <span class="nw">🙋🏽‍♀️🐶🌻</span></h2>
 <p class="lead">Soy mamá perruna de Charlie y creadora de Orejas y Narices.</p>

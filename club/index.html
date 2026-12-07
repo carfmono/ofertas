@@ -30,6 +30,8 @@
 #oyn-cl .nw{white-space:nowrap}
 #oyn-cl .s{padding:52px 0;position:relative}
 #oyn-cl .bg{background:var(--bg)}#oyn-cl .bg2{background:var(--bg2)}#oyn-cl .ta{background:var(--a-t)}#oyn-cl .tb{background:var(--b-t)}
+/* sobre fondos teñidos la palabra destacada va en café con subrayado de color: el color profundo ahí baja de 4.5:1 */
+#oyn-cl .ta :is(h1,h2) em,#oyn-cl .tb :is(h1,h2) em,#oyn-cl .bg2 :is(h1,h2) em,#oyn-cl .ta .mk,#oyn-cl .tb .mk,#oyn-cl .bg2 .mk{color:var(--tx);text-decoration:underline;text-decoration-color:var(--e-d);text-decoration-thickness:.1em;text-underline-offset:.16em;text-decoration-skip-ink:none}
 #oyn-cl .sa{background:var(--a)}#oyn-cl .sb{background:var(--b)}
 #oyn-cl .wv::before{content:"";position:absolute;left:0;right:0;top:-13px;height:14px;background:inherit;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") left top/120px 14px repeat-x;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") left top/120px 14px repeat-x;pointer-events:none}
 #oyn-cl h1{font-size:27px;line-height:1.15;font-weight:700;letter-spacing:-.4px;text-wrap:balance;color:var(--a-d)}
@@ -61,12 +63,11 @@
 #oyn-cl .pol{background:#fff;padding:9px 9px 30px;box-shadow:0 10px 24px rgba(58,46,40,.16);transform:rotate(-2deg);max-width:290px;margin:0 auto}
 #oyn-cl .pull{border-left:4px solid var(--a);padding:2px 0 2px 16px;margin-top:24px}
 #oyn-cl .pull p:first-child{font-size:20px;line-height:1.3;font-weight:700;font-style:italic}
-#oyn-cl .car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 20px 18px;margin:22px -20px 0;scroll-padding:0 20px;scrollbar-width:none}
+#oyn-cl .car{display:flex;align-items:flex-start;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:4px 20px 18px;margin:22px -20px 0;scroll-padding:0 20px;scrollbar-width:none}
 #oyn-cl .car::-webkit-scrollbar{display:none}
 #oyn-cl .car>*{flex:0 0 78%;max-width:320px;scroll-snap-align:start}
 #oyn-cl .tc{background:var(--wh);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(58,46,40,.06),0 8px 22px rgba(58,46,40,.09)}
-#oyn-cl .tc .tq{padding:16px 16px 12px;font-weight:700;font-style:italic;font-size:16px;line-height:1.35}
-#oyn-cl .tc img{width:100%;height:auto;max-height:460px;object-fit:cover;object-position:top;background:var(--wh)}
+#oyn-cl .tc img{display:block;width:100%;height:auto}
 #oyn-cl .dots{display:flex;justify-content:center;gap:8px;margin-top:4px}
 #oyn-cl .dots button{width:9px;height:9px;border-radius:50%;border:0;background:var(--line);padding:0;cursor:pointer}
 #oyn-cl .dots button[aria-current=true]{background:var(--tc);width:22px;border-radius:9px}
@@ -118,7 +119,7 @@ html{scroll-padding-top:16px}
 #oyn-cl .ways{background:var(--wh);border-radius:18px;padding:2px 18px;margin:14px 0 18px;box-shadow:0 1px 2px rgba(58,46,40,.06),0 10px 28px rgba(58,46,40,.08)}
 #oyn-cl .ways details:first-of-type{border-top:0}#oyn-cl .ways details:last-of-type{border-bottom:0}
 #oyn-cl .way p{font-size:15px;color:var(--tx2)}
-#oyn-cl .kimg{max-width:280px;margin:20px auto 0;border-radius:16px;overflow:hidden}
+#oyn-cl .kimg{max-width:210px;margin:20px auto 0;border-radius:16px;overflow:hidden}
 #oyn-cl .kimg img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 #oyn-cl .pull{border-left:4px solid var(--a);padding:2px 0 2px 16px;margin-top:22px}
 #oyn-cl .pull p:first-child{font-size:18px;line-height:1.3;font-weight:700;font-style:italic}
@@ -129,9 +130,7 @@ html{scroll-padding-top:16px}
 #oyn-cl .route li{counter-increment:r;position:relative;background:var(--wh);border:1.5px solid var(--line);border-radius:14px;padding:6px 14px 6px 60px;font-weight:700;min-height:42px;display:flex;align-items:center}
 #oyn-cl .route li::before{content:counter(r);position:absolute;left:12px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:var(--go);color:var(--tx);font-weight:700;font-size:16px;line-height:34px;text-align:center}
 #oyn-cl .small{font-size:14px;line-height:1.45;margin-top:18px}
-#oyn-cl .car>.tc{flex-basis:66%;max-width:290px;justify-content:center;padding:10px 0}
-#oyn-cl .tc img:first-child{border-top:0}
-#oyn-cl .tc img{width:100%;max-height:360px;object-fit:cover;object-position:top}
+#oyn-cl .car>.tc{flex-basis:66%;max-width:290px}
 #oyn-cl .close{margin-top:18px}
 #oyn-cl .close p:first-child{font-weight:700}
 #oyn-cl .routes{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0 0}
@@ -284,7 +283,7 @@ html{scroll-padding-top:16px}
 <h2>Esto es lo que dicen otras mamás <em>perrunas</em> 🐶❤️</h2>
 <p>Una de mis partes favoritas es ver cómo poquito a poquito empiezan a entender mejor la alimentación de sus perrunitos, se sienten más seguras y comienzan a llevar lo aprendido a su vida diaria.</p>
 </div>
-<div class="car" aria-label="Testimonios"><figure class="tc"><img src="/img/t-encantada.webp" width="680" height="410" loading="lazy" decoding="async" alt="Mensaje de una mamá perruna: está encantada con toda la info del club, le ha servido mucho y ha aprendido bastante"></figure><figure class="tc"><img src="/img/cl-t1.webp" width="600" height="717" loading="lazy" decoding="async" alt="Mensajes de una mamá perruna: antes su perrita rechazaba la comida y ahora come con muchas ganas"></figure><figure class="tc"><img src="/img/cl-t2.webp" width="600" height="1407" loading="lazy" decoding="async" alt="Foto de Sherlock y Enola con el mensaje de su familia: están muy bien con su dieta y agradecen la guía de Daniela"></figure><figure class="tc"><img src="/img/cl-t3.webp" width="600" height="1469" loading="lazy" decoding="async" alt="Foto de May, una Jack Russell, con el mensaje de Marta: le encanta comer desde que cocinan en casa"></figure><figure class="tc"><img src="/img/cl-benito.webp" width="620" height="798" loading="lazy" decoding="async" alt="Benito, un perrito blanco, mirando un plato de comida natural casera"></figure></div><div class="dots" aria-hidden="true"></div>
+<div class="car" aria-label="Testimonios"><figure class="tc"><img src="/img/cl-t3.webp" width="600" height="1469" loading="lazy" decoding="async" alt="Foto de May, una Jack Russell, con el mensaje de Marta: le encanta comer desde que cocinan en casa"></figure><figure class="tc"><img src="/img/cl-t2.webp" width="600" height="1407" loading="lazy" decoding="async" alt="Foto de Sherlock y Enola con el mensaje de su familia: están muy bien con su dieta y agradecen la guía de Daniela"></figure><figure class="tc"><img src="/img/cl-t1.webp" width="600" height="717" loading="lazy" decoding="async" alt="Mensajes de una mamá perruna: antes su perrita rechazaba la comida y ahora come con muchas ganas"></figure><figure class="tc"><img src="/img/t-encantada.webp" width="680" height="410" loading="lazy" decoding="async" alt="Mensaje de una mamá perruna: está encantada con toda la info del club, le ha servido mucho y ha aprendido bastante"></figure><figure class="tc"><img src="/img/cl-benito.webp" width="620" height="798" loading="lazy" decoding="async" alt="Benito, un perrito blanco, mirando un plato de comida natural casera"></figure></div><div class="dots" aria-hidden="true"></div>
 <div class="n close"><p>No se trata solamente de ver clases.</p>
 <p>Se trata de aprender, entender, aplicar, resolver dudas y sentirte acompañada durante el proceso.</p></div>
 <a class="cta" href="#planes"><span>QUIERO HACER PARTE DEL CLUB</span></a>
