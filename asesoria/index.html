@@ -44,8 +44,8 @@
 #oyn-as .eb{display:block;font-size:12px;line-height:1.3;letter-spacing:2.2px;text-transform:uppercase;font-weight:700;color:var(--a-d);margin-bottom:10px}
 #oyn-as .lead{font-size:17.5px;line-height:1.45;margin-top:14px}
 #oyn-as .soft{color:var(--tx2);font-size:15px;line-height:1.5}
-#oyn-as .more{margin-top:12px}#oyn-as .more>summary{display:inline-flex;gap:6px;padding:7px 16px;font-size:14.5px;font-weight:700;border:1.5px solid var(--a);border-radius:999px;background:var(--wh)}
-#oyn-as .more>summary::after{content:"↓";width:auto;height:auto;background:none;font-size:15px;line-height:inherit}#oyn-as .more[open]>summary{display:none}#oyn-as .more>div{padding:0}#oyn-as details.more,#oyn-as details.more:first-of-type{border:0}
+#oyn-as .more{margin-top:12px}#oyn-as .more>summary{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:6px 0;font-size:15px;font-weight:700;color:var(--tc-d);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;cursor:pointer}#oyn-as .more>summary:hover{color:var(--tx)}#oyn-as .more>summary::after{content:none}
+#oyn-as .more>summary::after{content:none;width:auto;height:auto;background:none;font-size:15px;line-height:inherit}#oyn-as .more[open]>summary{display:none}#oyn-as .more>div{padding:0}#oyn-as details.more,#oyn-as details.more:first-of-type{border:0}
 /* listas numeradas: círculos sólidos que alternan terracota, oliva y dorado, con línea fina entre ítems (presentación) */
 #oyn-as .steps{counter-reset:st;margin:18px 0}#oyn-as .steps li{counter-increment:st;position:relative;padding:12px 0 12px 46px;border-top:1px solid var(--line)}#oyn-as .steps li:last-child{border-bottom:1px solid var(--line)}
 #oyn-as .steps li::before,#oyn-as .nums li::before{content:counter(st);position:absolute;left:0;top:11px;width:32px;height:32px;border-radius:50%;background:var(--b);font-weight:700;font-size:15px;line-height:32px;text-align:center;color:var(--tx)}
@@ -95,6 +95,7 @@
 #oyn-as .eb::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--a-t);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 30' preserveAspectRatio='none'%3E%3Cpath d='M4 8c40-5 120-6 192-2l-2 9 3 9c-64 4-130 4-193 1l2-9z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 30' preserveAspectRatio='none'%3E%3Cpath d='M4 8c40-5 120-6 192-2l-2 9 3 9c-64 4-130 4-193 1l2-9z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 #oyn-as .s::before{content:"";position:absolute;left:0;right:0;top:-13px;height:14px;background:inherit;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 #oyn-as .s.final::before{background:var(--bg)}
+#oyn-as h3{text-wrap:balance}#oyn-as p,#oyn-as li{text-wrap:pretty}
 #oyn-as .n>h2,#oyn-as .n>.eb{text-align:center}#oyn-as .n>.eb{display:table;margin:0 auto 12px}
 #oyn-as .s{padding:56px 0}#oyn-as h2{font-size:28px;margin-bottom:18px}
 #oyn-as .cta{max-width:420px;margin-left:auto;margin-right:auto}
@@ -169,7 +170,7 @@
 @media (min-width:760px){
 #oyn-as .hero h1{font-size:46px}
 #oyn-as .icards{grid-template-columns:1fr 1fr}
-#oyn-as .t3 .car{justify-content:center}#oyn-as .t3 .car>.tc,#oyn-as .t3 .tc img{max-width:300px}
+#oyn-as .t3 .car{justify-content:safe center}#oyn-as .t3 .car>.tc,#oyn-as .t3 .tc img{max-width:300px}
 #oyn-as .bio{grid-template-columns:300px 1fr;gap:48px;max-width:900px;margin:0 auto}#oyn-as .bio .pp{max-width:270px}
 #oyn-as .bar{display:none}
 }
@@ -177,7 +178,7 @@
 </style>
 <section class="hero"><div class="w n">
 <div class="top"><img src="/img/as-logo.webp" width="360" height="358" decoding="async" alt="Orejas y Narices: bienestar canino integral"></div>
-<h1>Asesoría nutricional <em>personalizada</em> 🐶🥕🥩</h1>
+<h1>Asesoría nutricional <span class="nw"><em>personalizada</em> 🐶🥕🥩</span></h1>
 <p class="lead">Te ayudo a crear una alimentación natural, completa y equilibrada para tu perrunito, adaptada a sus necesidades y también a tu realidad.</p>
 <figure class="hpol"><img src="/img/puedes-empezar.webp" width="900" height="451" fetchpriority="high" decoding="async" alt="Daniela abrazando a Charlie, entre fotos de porciones de comida casera cocida y cruda que prepara"></figure>
 <div class="dif">
@@ -192,7 +193,7 @@
 
 <section class="s bg"><div class="w n">
 <span class="eb">¿Esta asesoría puede ser para ti?</span>
-<h2>Puede ayudarte <em>si…</em> 🌿</h2>
+<h2>Puede ayudarte <span class="nw"><em>si…</em> 🌿</span></h2>
 <div class="feed"><img src="/img/as-h-charlie.webp" width="720" height="720" loading="lazy" decoding="async" alt="Charlie mirando su plato de comida natural"><img src="/img/as-h-poodle.webp" width="400" height="400" loading="lazy" decoding="async" alt="Perrito café esperando su comida casera"><img src="/img/as-h-brandy.webp" width="440" height="429" loading="lazy" decoding="async" alt="Perrita negra comiendo con apetito su comida casera"></div>
 <div class="box"><ul class="ok"><li>Quieres empezar a preparar comida casera y no sabes cómo hacerlo de forma completa y equilibrada.</li><li>Ya le das comida casera y quieres asegurarte de que cubra sus necesidades nutricionales.</li><li>Tu perrunito come poco, es selectivo o quieres mejorar su relación con la comida.</li><li>Quieres complementar sus croquetas con alimentos frescos de una forma organizada.</li><li>Tienes muchas dudas y quieres dejar de depender de información contradictoria de internet.</li><li>Buscas una alimentación que se adapte a sus necesidades, pero también a tu rutina y presupuesto.</li></ul></div>
 <div class="note"><b>No importa si estás empezando desde cero o si ya llevas tiempo alimentándolo de forma natural.</b>
@@ -201,7 +202,7 @@
 
 <section class="s bg2"><div class="w n">
 <span class="eb">¿Qué incluye tu asesoría?</span>
-<h2>Todo lo que necesitas para llevar el plan <em>a la práctica</em> 🥕📋</h2>
+<h2>Todo lo que necesitas para llevar el plan <em>a la <span class="nw">práctica</em> 🥕📋</span></h2>
 <figure class="mats"><img src="/img/as-materiales.webp" width="1040" height="585" loading="lazy" decoding="async" alt="Materiales reales de la asesoría: plan nutricional, guía de ingredientes, guía de transición y guía de preparación"></figure>
 <div class="icards"><div class="icard"><span class="em" aria-hidden="true">🐶</span>
 <h3>Consulta virtual 1:1 de una hora</h3><p>Nos vemos por Google Meet para conocer a fondo a tu perrunito, revisar su caso y resolver tus dudas.</p></div><div class="icard"><span class="em" aria-hidden="true">🥣</span>
@@ -213,14 +214,14 @@
 </div></section>
 
 <section class="s lvt t3"><div class="w">
-<div class="n"><h2>Más de 300 familias <em>acompañadas</em> 🐶❤️</h2></div>
+<div class="n"><h2>Más de 300 familias <span class="nw"><em>acompañadas</em> 🐶❤️</span></h2></div>
 <div class="car" aria-label="Testimonios"><figure class="tc"><img src="/img/t-as-roma.webp" width="680" height="1036" loading="lazy" decoding="async" alt="Mensaje por WhatsApp: Roma está súper bien, ya alcanzó su peso y está hermosa y feliz, con foto de Roma en el pasto con su pelota"></figure><figure class="tc"><img src="/img/2e494b75f22d.webp" width="340" height="860" loading="lazy" decoding="async" alt="Mensaje de una familia agradeciendo la claridad, la organización y la calidez del acompañamiento, con foto de su perrita comiendo"></figure><figure class="tc"><img src="/img/t-as-teo.webp" width="531" height="1280" loading="lazy" decoding="async" alt="Mensaje de la familia de Teo: se ha ido recuperando muy bien, ya no tiene anemia, la función hepática está bien y bajó 3 kilos"></figure><figure class="tc"><img src="/img/6a8ede0f9d75.webp" width="340" height="574" loading="lazy" decoding="async" alt="Mensaje por WhatsApp con foto de un perro negro comiendo: está comiendo con mucho apetito"></figure><figure class="tc"><img src="/img/t-as-poodles.webp" width="680" height="1092" loading="lazy" decoding="async" alt="Mensaje por WhatsApp agradeciendo a Daniela y a Charlie, con foto de dos perritos blancos junto a unos globos"></figure><figure class="tc"><img src="/img/4b7765a00cb0.webp" width="340" height="675" loading="lazy" decoding="async" alt="Mensaje por WhatsApp con foto de Brandy disfrutando una oreja de cerdo: les está yendo súper bien con su alimentación"></figure></div><div class="dots" aria-hidden="true"></div>
 </div></section>
 
 <section class="s bg"><div class="w bio">
 <figure class="pp"><img src="/img/ln-pol.webp" width="520" height="619" loading="lazy" decoding="async" alt="Polaroid de Daniela con su perrito Charlie en el parque"></figure>
 <div>
-<h2>Hola!! Soy <em>Daniela</em> 🙋🏽‍♀️🐶🌻</h2>
+<h2>Hola!! Soy <span class="nw"><em>Daniela</em> 🙋🏽‍♀️🐶🌻</span></h2>
 <p class="who">Soy mamá perruna de Charlie y asesora nutricional canina certificada.</p>
 <div class="creds"><p>Certified Professional Canine Nutritionist (CPCN) — FRI, San Diego</p><p>Certified Pet Nutrition Coach — NAVC, Orlando</p></div>
 <p>Desde hace más de 5 años acompaño a familias que quieren alimentar y cuidar mejor a sus perrunitos desde un enfoque natural y consciente.</p>
@@ -249,7 +250,7 @@
 
 <section class="s bg"><div class="w n">
 <span class="eb">Antes de reservar</span>
-<h2>Una última cosa <em>importante</em> 🌿</h2>
+<h2>Una última cosa <span class="nw"><em>importante</em> 🌿</span></h2>
 <div class="warm">
 <p>Para formular su alimentación necesito conocer bien su estado de salud.</p>
 <p>Si tu perrunito tiene alguna condición médica, toma medicamentos o necesita una alimentación especial, cuéntamelo cuando me escribas.</p>
@@ -260,7 +261,7 @@
 
 <section class="s final" id="oyn-as-final"><div class="w n">
 <div class="ing" aria-hidden="true"></div>
-<h2>Alimentarlo mejor no tiene que sentirse <em>complicado</em> 🐶❤️</h2>
+<h2>Alimentarlo mejor no tiene que sentirse <span class="nw"><em>complicado</em> 🐶❤️</span></h2>
 <p>Podemos construir juntas una alimentación pensada para tu perrunito, pero que también sea posible para ti.</p>
 <p>Una alimentación que entiendas, que puedas mantener y en la que no tengas que resolver todas tus dudas sola.</p>
 <p><b>Si sientes que esto es lo que estás buscando, escríbeme y cuéntame un poquito sobre tu perrunito.</b></p>

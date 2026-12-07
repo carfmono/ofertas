@@ -44,8 +44,8 @@
 #oyn-cl .eb{display:block;font-size:12px;line-height:1.3;letter-spacing:2.2px;text-transform:uppercase;font-weight:700;color:var(--a-d);margin-bottom:10px}
 #oyn-cl .lead{font-size:17.5px;line-height:1.45;margin-top:14px}
 #oyn-cl .soft{color:var(--tx2);font-size:15px;line-height:1.5}
-#oyn-cl .more{margin-top:12px}#oyn-cl .more>summary{display:inline-flex;gap:6px;padding:7px 16px;font-size:14.5px;font-weight:700;border:1.5px solid var(--a);border-radius:999px;background:var(--wh)}
-#oyn-cl .more>summary::after{content:"↓";width:auto;height:auto;background:none;font-size:15px;line-height:inherit}#oyn-cl .more[open]>summary{display:none}#oyn-cl .more>div{padding:0}#oyn-cl details.more,#oyn-cl details.more:first-of-type{border:0}
+#oyn-cl .more{margin-top:12px}#oyn-cl .more>summary{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;padding:6px 0;font-size:15px;font-weight:700;color:var(--tc-d);text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:5px;cursor:pointer}#oyn-cl .more>summary:hover{color:var(--tx)}#oyn-cl .more>summary::after{content:none}
+#oyn-cl .more>summary::after{content:none;width:auto;height:auto;background:none;font-size:15px;line-height:inherit}#oyn-cl .more[open]>summary{display:none}#oyn-cl .more>div{padding:0}#oyn-cl details.more,#oyn-cl details.more:first-of-type{border:0}
 /* listas numeradas: círculos sólidos que alternan terracota, oliva y dorado, con línea fina entre ítems (presentación) */
 #oyn-cl .steps{counter-reset:st;margin:18px 0}#oyn-cl .steps li{counter-increment:st;position:relative;padding:12px 0 12px 46px;border-top:1px solid var(--line)}#oyn-cl .steps li:last-child{border-bottom:1px solid var(--line)}
 #oyn-cl .steps li::before,#oyn-cl .nums li::before{content:counter(st);position:absolute;left:0;top:11px;width:32px;height:32px;border-radius:50%;background:var(--b);font-weight:700;font-size:15px;line-height:32px;text-align:center;color:var(--tx)}
@@ -95,6 +95,7 @@
 #oyn-cl .eb::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--a-t);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 30' preserveAspectRatio='none'%3E%3Cpath d='M4 8c40-5 120-6 192-2l-2 9 3 9c-64 4-130 4-193 1l2-9z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 30' preserveAspectRatio='none'%3E%3Cpath d='M4 8c40-5 120-6 192-2l-2 9 3 9c-64 4-130 4-193 1l2-9z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 #oyn-cl .s::before{content:"";position:absolute;left:0;right:0;top:-13px;height:14px;background:inherit;pointer-events:none;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14' preserveAspectRatio='none'%3E%3Cpath d='M0 9C20 2 40 2 60 7s40 7 60 2v5H0z'/%3E%3C/svg%3E") 0 0/100% 100% no-repeat}
 #oyn-cl .s.final::before{background:var(--bg)}
+#oyn-cl h3{text-wrap:balance}#oyn-cl p,#oyn-cl li{text-wrap:pretty}
 #oyn-cl .n>h2,#oyn-cl .n>.eb{text-align:center}#oyn-cl .n>.eb{display:table;margin:0 auto 12px}
 #oyn-cl .s{padding:56px 0}#oyn-cl h2{font-size:28px;margin-bottom:18px}
 #oyn-cl .cta{max-width:420px;margin-left:auto;margin-right:auto}
@@ -138,6 +139,7 @@ html{scroll-padding-top:16px}
 #oyn-cl .ways{margin:14px 0 18px}
 #oyn-cl .way p{font-size:15px;color:var(--tx2)}
 #oyn-cl .kimg{max-width:210px;margin:20px auto 0;border-radius:16px;overflow:hidden}
+#oyn-cl .prep{display:flex;justify-content:center;margin:26px 0 8px}#oyn-cl .prep figure{width:48%;max-width:260px;background:var(--wh);padding:8px 8px 28px;border-radius:4px;box-shadow:0 10px 20px rgba(58,46,40,.16);transform:rotate(-3deg)}#oyn-cl .prep figure+figure{transform:rotate(3deg);margin:18px 0 0 -3%}#oyn-cl .prep img{width:100%;height:auto}
 #oyn-cl .kimg img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 #oyn-cl .pull{border-left:4px solid var(--a);padding:2px 0 2px 16px;margin-top:22px}
 #oyn-cl .pull p:first-child{font-size:18px;line-height:1.3;font-weight:700;font-style:italic}
@@ -162,7 +164,7 @@ html{scroll-padding-top:16px}
 #oyn-cl .covers img{width:100%;aspect-ratio:16/9;border-radius:12px;object-fit:cover;height:auto}
 #oyn-cl .covers p{font-size:14px;font-weight:700;line-height:1.3;margin-top:5px}
 #oyn-cl p.more{font-weight:700;margin-top:18px}
-#oyn-cl .bimg{max-width:170px;margin:0 auto}#oyn-cl .bimg img{transform:rotate(-3deg);filter:drop-shadow(0 6px 10px rgba(58,46,40,.18))}
+#oyn-cl .bimg{max-width:230px;margin:0 auto}#oyn-cl .bimg img{transform:rotate(-3deg);filter:drop-shadow(0 6px 10px rgba(58,46,40,.18))}
 #oyn-cl .bimg img{width:100%;height:auto}
 #oyn-cl .cred{list-style:none;display:grid;gap:8px;margin:16px 0;border-left:4px solid var(--lv);padding:2px 0 2px 16px}
 #oyn-cl .cred li{font-size:14.5px;line-height:1.35;font-weight:700}
@@ -209,7 +211,7 @@ html{scroll-padding-top:16px}
 #oyn-cl .ways{max-width:680px}
 #oyn-cl .routes{grid-template-columns:repeat(4,1fr)}
 #oyn-cl .covers{grid-template-columns:repeat(3,1fr);gap:22px 18px}
-#oyn-cl .bimg{margin:0}
+#oyn-cl .bimg{margin:0 auto;max-width:300px}
 #oyn-cl .pg{grid-template-columns:1fr 1fr;max-width:820px;margin-left:auto;margin-right:auto;align-items:start}
 #oyn-cl .gar{max-width:820px;margin-left:auto;margin-right:auto}
 
@@ -237,7 +239,7 @@ html{scroll-padding-top:16px}
 #oyn-cl .plan::before{display:none}#oyn-cl .plan{border-top:3px solid var(--lv)}
 #oyn-cl .plan.best{border:2px solid var(--go);margin-top:18px}
 #oyn-cl .final{padding-bottom:48px}#oyn-cl .final .tri{display:inline-block;text-align:left}#oyn-cl .final p{max-width:540px;margin-left:auto;margin-right:auto}
-#oyn-cl .fcard{max-width:460px;margin-left:auto;margin-right:auto}
+#oyn-cl .fcard{max-width:460px;margin-left:auto;margin-right:auto}#oyn-cl .fcard .cta{margin-top:0}#oyn-cl .cl-h{text-align:center;text-wrap:balance}
 @media (min-width:760px){#oyn-cl .hero h1{font-size:44px}#oyn-cl .hw{display:block}#oyn-cl .hx{max-width:520px}#oyn-cl .himg{max-width:640px}}
 
 @media (max-width:380px){#oyn-cl .big{font-size:19px}#oyn-cl .bub{font-size:17px}}
@@ -272,7 +274,7 @@ html{scroll-padding-top:16px}
 
 <section class="s bg"><div class="w">
 <div class="n">
-<h2>Un lugar para aprender, ponerlo en práctica y sentirte <em>acompañada</em> 🐶🌿</h2>
+<h2>Un lugar para aprender, ponerlo en práctica y sentirte <span class="nw"><em>acompañada</em> 🐶🌿</span></h2>
 <p>El CLUB es una membresía para mamás perrunas donde te enseño cómo alimentar a tu perrunito de forma natural, completa y equilibrada y, al mismo tiempo, seguir aprendiendo sobre su bienestar integral.</p>
 <p><b>No es simplemente un curso que compras y tienes que hacer sola.</b></p>
 <p>Tienes acceso a todas las clases y contenidos del CLUB, recibes una ruta para saber qué te recomiendo aprender primero y haces parte de una comunidad privada donde puedes compartir conmigo las dudas que aparecen mientras avanzas.</p>
@@ -287,14 +289,14 @@ html{scroll-padding-top:16px}
 </div></section>
 
 <section class="s bg2"><div class="w"><div class="n">
-<h2>Aprende a darle una alimentación que entiendas y puedas adaptar a tu <em>realidad</em> 🥣</h2>
+<h2>Aprende a darle una alimentación que entiendas y puedas adaptar a tu <span class="nw"><em>realidad</em> 🥣</span></h2>
 <p>Uno de los pilares principales del CLUB es la nutrición natural.</p>
 <p>Quiero ayudarte a entender lo que estás haciendo para que no tengas que depender solamente de recetas sueltas.</p>
 <p style="margin-top:14px"><b>Dentro puedes aprender sobre:</b></p>
 <div class="ways"><details class="way"><summary>🥕 Alimentación cocida</summary><div><p>Las bases para organizar una alimentación casera cocida para perros sanos: ingredientes, proporciones, complementos, suplementos, preparación, transición y organización.</p></div></details><details class="way"><summary>🥩 Alimentación cruda</summary><div><p>Los principios de la alimentación cruda y lo que necesitas tener en cuenta si esta es la forma de alimentación que quieres ofrecer.</p></div></details><details class="way"><summary>🥣 Alimentación mixta</summary><div><p>Cómo integrar diferentes formas de alimentación (por ejemplo, croquetas + dieta cocida) de forma segura, si es lo que mejor funciona para tu estilo de vida.</p></div></details></div>
 <p>También encontrarás contenidos sobre inapetencia, perros selectivos, snacks saludables, suplementos, organización y otros temas relacionados con nutrición.</p>
 </div>
-<div class="n"><div class="kimg"><img src="/img/cl-comida.webp" width="420" height="558" loading="lazy" decoding="async" alt="Recipientes con porciones de comida casera cocida para perros, organizadas para varios días"></div>
+<div class="n"><div class="prep"><figure><img src="/img/as-prep1.webp" width="640" height="640" loading="lazy" decoding="async" alt="Daniela pesando en la báscula una porción de carne y zanahoria y midiendo un suplemento"></figure><figure><img src="/img/as-prep2.webp" width="640" height="640" loading="lazy" decoding="async" alt="Plato de comida casera recién servido con carne, zanahoria y suplementos"></figure></div>
 <blockquote class="pull"><p>No quiero que simplemente sigas recetas.</p>
 <p>Quiero que entiendas las bases para que puedas tomar decisiones con más seguridad y adaptar lo que aprendes a tu perrunito, tu rutina y tu presupuesto.</p></blockquote>
 </div>
@@ -302,7 +304,7 @@ html{scroll-padding-top:16px}
 </div></section>
 
 <section class="s bg"><div class="w"><div class="n">
-<h2>No vas a entrar a la plataforma pensando: “¿y ahora qué <em>veo</em>?” 😅</h2>
+<h2>No vas a entrar a la plataforma pensando: “¿y ahora qué <span class="nw"><em>veo</em>?” 😅</span></h2>
 <p>Al entrar completas un formulario sencillo donde me cuentas un poco sobre tu perrunito, cómo lo alimentas actualmente y qué te gustaría aprender.</p>
 <p>Con esa información te indico qué contenidos te recomiendo ver primero y por dónde puedes comenzar.</p>
 <p class="hl">Así tienes un punto de partida claro.</p>
@@ -317,7 +319,7 @@ html{scroll-padding-top:16px}
 
 <section class="s got"><div class="w">
 <div class="n">
-<h2>Esto es lo que dicen otras mamás <em>perrunas</em> 🐶❤️</h2>
+<h2>Esto es lo que dicen otras mamás <span class="nw"><em>perrunas</em> 🐶❤️</span></h2>
 <p>Una de mis partes favoritas es ver cómo poquito a poquito empiezan a entender mejor la alimentación de sus perrunitos, se sienten más seguras y comienzan a llevar lo aprendido a su vida diaria.</p>
 </div>
 <div class="car" aria-label="Testimonios"><figure class="tc"><img src="/img/cl-t3.webp" width="600" height="1469" loading="lazy" decoding="async" alt="Foto de May, una Jack Russell, con el mensaje de Marta: le encanta comer desde que cocinan en casa"></figure><figure class="tc"><img src="/img/cl-t2.webp" width="600" height="1407" loading="lazy" decoding="async" alt="Foto de Sherlock y Enola con el mensaje de su familia: están muy bien con su dieta y agradecen la guía de Daniela"></figure><figure class="tc"><img src="/img/cl-t1.webp" width="600" height="717" loading="lazy" decoding="async" alt="Mensajes de una mamá perruna: antes su perrita rechazaba la comida y ahora come con muchas ganas"></figure><figure class="tc"><img src="/img/t-encantada.webp" width="680" height="410" loading="lazy" decoding="async" alt="Mensaje de una mamá perruna: está encantada con toda la info del club, le ha servido mucho y ha aprendido bastante"></figure><figure class="tc"><img src="/img/cl-benito.webp" width="620" height="798" loading="lazy" decoding="async" alt="Benito, un perrito blanco, mirando un plato de comida natural casera"></figure></div><div class="dots" aria-hidden="true"></div>
@@ -327,13 +329,13 @@ html{scroll-padding-top:16px}
 </div></section>
 
 <section class="s bg"><div class="w n">
-<h2>Porque su bienestar va mucho más allá de la <em>comida</em> 🌿</h2>
+<h2>Porque su bienestar va mucho más allá de la <span class="nw"><em>comida</em> 🌿</span></h2>
 <p>La nutrición natural es uno de los pilares principales del CLUB, pero no es lo único.</p>
 <p>El contenido está organizado en cuatro grandes rutas:</p>
 <ul class="routes"><li><span aria-hidden="true">🥣</span> Nutrición natural y consciente</li><li><span aria-hidden="true">❤️</span> Bienestar emocional</li><li><span aria-hidden="true">🐾</span> Enriquecimiento ambiental</li><li><span aria-hidden="true">🌿</span> Cuidado integral</li></ul>
 <div class="note"><p>No tienes que recorrerlas todas al mismo tiempo.</p>
 <p>Puedes empezar por lo que necesitas hoy y descubrir las demás poquito a poquito.</p></div>
-<h3 class="cl-h">Algunas de las clases que encontrarás dentro del CLUB 👀</h3>
+<h3 class="cl-h">Algunas de las clases que encontrarás dentro del <span class="nw">CLUB 👀</span></h3>
 <ul class="covers"><li><img src="/img/cl-cv-cocida.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Dieta cocida para perros sanos"><p>🥕 Alimentación casera cocida</p></li><li><img src="/img/cl-cv-cruda.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Dieta cruda para perros sanos"><p>🥩 Alimentación cruda</p></li><li><img src="/img/cl-cv-inapetencia.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Inapetentes y selectivos"><p>🐶 Inapetencia y perros selectivos</p></li><li><img src="/img/cl-cv-plantas.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Plantas medicinales"><p>🌿 Plantas medicinales</p></li><li><img src="/img/cl-cv-paseo.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase El paseo ideal"><p>🐾 El paseo ideal</p></li><li><img src="/img/cl-cv-dental.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Cuidado dental"><p>🦷 Cuidado dental</p></li></ul>
 <p class="more">Además, cada mes se suma una nueva clase.</p>
 </div></section>
@@ -354,7 +356,7 @@ html{scroll-padding-top:16px}
 
 <section class="s lvt" id="planes"><div class="w">
 <div class="n">
-<h2>Elige cómo quieres <em>entrar</em> 🐶🌿</h2>
+<h2>Elige cómo quieres <span class="nw"><em>entrar</em> 🐶🌿</span></h2>
 <p>Los dos planes te dan acceso al mismo CLUB: todas las clases y contenidos, tu ruta de aprendizaje, la comunidad, mi acompañamiento y las nuevas clases que se vayan incorporando.</p>
 <p>Solo cambia la forma de pago.</p>
 </div>
@@ -380,7 +382,7 @@ html{scroll-padding-top:16px}
 <div class="gar">
 <div class="seal" aria-hidden="true">7</div>
 <div class="gt">
-<h2>Tienes 7 días para conocer el CLUB con <em>tranquilidad</em> 🌿</h2>
+<h2>Tienes 7 días para conocer el CLUB con <span class="nw"><em>tranquilidad</em> 🌿</span></h2>
 <p>Quiero que puedas entrar sintiéndote tranquila con tu decisión.</p><p>Por eso tienes una garantía de 7 días desde el momento de tu compra.</p><p>Puedes conocer la plataforma y revisar el contenido.</p><p>Si durante esos primeros 7 días sientes que el CLUB no es para ti, puedes solicitar tu reembolso según las condiciones de la garantía.</p>
 </div>
 </div>
@@ -400,7 +402,7 @@ html{scroll-padding-top:16px}
 </div></section>
 
 <section class="s final"><div class="w n">
-<h2>No tienes que aprenderlo todo ni hacerlo <em>sola</em> 🐶❤️</h2>
+<h2>No tienes que aprenderlo todo ni hacerlo <span class="nw"><em>sola</em> 🐶❤️</span></h2>
 <p>Puedes empezar desde donde estás.</p>
 <ul class="tri"><li>Aprender a alimentar mejor a tu perrunito.</li><li>Entender lo que haces.</li><li>Hacer cambios poquito a poquito.</li></ul>
 <p>Y seguir aprendiendo sobre todas esas pequeñas cosas que podemos hacer para darles la mejor vida posible.</p>
