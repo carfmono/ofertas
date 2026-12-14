@@ -112,24 +112,31 @@
 @media (prefers-reduced-motion:reduce){#oyn-rt *{transition:none!important;scroll-behavior:auto!important}}
 
 #oyn-rt{--rj:#E05437;--a-d:var(--rj);--e-d:var(--rj)}
-#oyn-rt .strip{background:var(--rj);color:var(--wh);text-align:center;font-size:14.5px;line-height:1.35;font-weight:700;padding:11px 16px}
-#oyn-rt .cta{background:var(--rj);color:var(--wh)!important;border:0;box-shadow:0 5px 0 var(--tc-d);font-size:19px;min-height:62px}
-#oyn-rt .cta:hover{background:var(--rj);box-shadow:0 3px 0 var(--tc-d)}
+#oyn-rt .strip{background:var(--bg2);color:var(--tx);text-align:center;font-size:14.5px;line-height:1.35;font-weight:700;padding:11px 16px}
+/* Dani, 14-dic: rojizo + borde oscuro = SOLO botones; nada más en la página puede parecer uno */
+#oyn-rt .cta{background:var(--rj);color:var(--wh)!important;border:2px solid var(--tx);box-shadow:0 5px 0 var(--tx);font-size:19px;min-height:62px}
+#oyn-rt .cta:hover{background:var(--rj);box-shadow:0 3px 0 var(--tx)}
+/* botón fijo abajo durante toda la página (Dani, 14-dic) */
+#oyn-rt .bar{position:fixed;left:0;right:0;bottom:0;z-index:99999;background:var(--wh);border-top:2px solid var(--tx);padding:9px 14px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -6px 18px rgba(58,46,40,.14);text-align:center}
+#oyn-rt .bar .cta{margin:0 auto;min-height:48px;padding:10px;font-size:16px;box-shadow:0 3px 0 var(--tx)}
+#oyn-rt .bar .cta:active{box-shadow:none}
+#oyn-rt .bar p{font-size:12.5px;line-height:1.3;font-weight:700;margin-top:7px;text-wrap:balance}
+#oyn-rt .foot{padding-bottom:calc(130px + env(safe-area-inset-bottom))}
 /* primera sección (pedido de Dani, 14-dic): cálida y dinámica; logo del Club, línea de emojis, polaroids y el regalo como protagonista */
 #oyn-rt .hero{padding:0 0 46px;text-align:center;background:linear-gradient(180deg,var(--pk-t) 0,var(--bg) 62%,var(--bg) 100%)}
 #oyn-rt .top{padding:20px 0 0}#oyn-rt .top img{width:200px;height:auto;margin:0 auto}
-#oyn-rt .solo{display:inline-block;background:var(--wh);border-radius:30px;padding:8px 16px;margin-top:16px;font-weight:700;font-size:14.5px;box-shadow:0 4px 14px rgba(58,46,40,.1)}
+#oyn-rt .solo{margin-top:14px;font-style:italic;font-weight:700;font-size:15px;color:var(--pk-d)}
 #oyn-rt .hero h1{font-size:clamp(25px,8.2vw,33px);margin-top:18px;letter-spacing:-.6px}#oyn-rt .hero h1::after{display:none}
 #oyn-rt .hero .lead{font-size:18px;margin:10px auto 0;max-width:340px;text-wrap:balance}
 #oyn-rt .hent{position:relative;max-width:540px;margin:22px auto 0;padding:14px 0 18px}
 #oyn-rt .hent img{width:calc(100% + 16px);max-width:none;height:auto;margin:0 -8px;filter:drop-shadow(0 12px 18px rgba(58,46,40,.2))}
 #oyn-rt .st{position:absolute;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--wh);font-size:25px;line-height:1;box-shadow:0 6px 16px rgba(58,46,40,.18)}
 #oyn-rt .emo{font-size:26px;line-height:1.2;letter-spacing:6px;margin-top:12px}
-#oyn-rt .offer{position:relative;background:var(--wh);border-radius:26px;margin:40px auto 0;max-width:520px;text-align:center;box-shadow:0 18px 44px rgba(58,46,40,.18);border:3px solid var(--rj)}
-#oyn-rt .bow{position:absolute;left:calc(50% - 31px);top:-32px;width:62px;height:62px;border-radius:50%;background:var(--wh);border:3px solid var(--rj);display:flex;align-items:center;justify-content:center;font-size:31px;line-height:1}
-#oyn-rt .gift{background:var(--rj);color:var(--wh);border-radius:21px 21px 0 0;padding:40px 14px 22px}
+#oyn-rt .offer{position:relative;background:var(--wh);border-radius:26px;margin:40px auto 0;max-width:520px;text-align:center;box-shadow:0 18px 44px rgba(58,46,40,.18);border:2px solid var(--pk-mk)}
+#oyn-rt .bow{position:absolute;left:calc(50% - 31px);top:-32px;width:62px;height:62px;border-radius:50%;background:var(--wh);border:2px solid var(--pk-mk);display:flex;align-items:center;justify-content:center;font-size:31px;line-height:1}
+#oyn-rt .gift{background:var(--pk-t);color:var(--tx);border-radius:24px 24px 0 0;padding:40px 14px 22px}
 #oyn-rt .offer .k{font-weight:700;font-size:19px;line-height:1.3;text-wrap:balance}
-#oyn-rt .offer .big{font-size:clamp(30px,9.5vw,40px);line-height:1.1;font-weight:700;letter-spacing:-.5px;margin-top:6px}
+#oyn-rt .offer .big{font-size:clamp(30px,9.5vw,40px);line-height:1.1;font-weight:700;letter-spacing:-.5px;margin-top:6px;color:var(--pk-d)}
 #oyn-rt .offer .body{padding:18px 18px 18px}
 #oyn-rt .offer .sub{font-size:16px;text-wrap:balance}
 #oyn-rt .offer .cta{margin-top:18px}
@@ -262,6 +269,7 @@ for(var j=0;j<d.children.length;j++)d.children[j].setAttribute('aria-current',j=
 c.addEventListener('scroll',function(){clearTimeout(c._t);c._t=setTimeout(u,60)},{passive:true});u()})})();
 </script>
 <footer class="foot"><p>© Orejas y Narices · Esta oferta es exclusiva para participantes del Reto de 3 días.</p></footer>
+<div class="bar"><a class="cta" href="#falta-link-prueba-hotmart" rel="noopener"><span>Activar mis 15 días gratis</span></a><p>Solo son 50 cupos disponibles. Cuando se llenen, se cierra la oferta.</p></div>
 </div>
 
 </body></html>
