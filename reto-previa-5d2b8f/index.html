@@ -113,32 +113,43 @@
 
 #oyn-rt{--rj:#E05437;--a-d:var(--rj);--e-d:var(--rj)}
 #oyn-rt .strip{background:var(--rj);color:var(--wh);text-align:center;font-size:14.5px;line-height:1.35;font-weight:700;padding:11px 16px}
-#oyn-rt .top{padding-top:18px}#oyn-rt .top img{width:84px}
-/* pedido de Dani (13-dic): botones en el rojizo de su página con letra blanca (19px bold = texto grande para contraste) */
 #oyn-rt .cta{background:var(--rj);color:var(--wh)!important;border:0;box-shadow:0 5px 0 var(--tc-d);font-size:19px;min-height:62px}
 #oyn-rt .cta:hover{background:var(--rj);box-shadow:0 3px 0 var(--tc-d)}
-#oyn-rt .hero{padding:18px 0 46px;text-align:center}
-#oyn-rt .solo{display:inline-block;background:var(--pk-t);border-radius:30px;padding:7px 16px;font-weight:700;font-size:14.5px}
-#oyn-rt .paw{font-size:34px;line-height:1;margin-top:14px}
-#oyn-rt .hero h1{font-size:30px;margin-top:8px}
-#oyn-rt .hero .lead{font-size:18px;margin-top:12px}
-#oyn-rt .offer{position:relative;background:var(--wh);border-radius:22px;padding:18px 18px 16px;margin:22px auto 0;max-width:560px;text-align:center;border:2.5px solid var(--rj);box-shadow:0 14px 34px rgba(58,46,40,.12)}
-#oyn-rt .offer .k{font-weight:700;font-size:18px}
-#oyn-rt .offer .big{font-size:48px;line-height:1.02;font-weight:700;letter-spacing:-1.5px;color:var(--rj);margin:6px 0 8px}
-#oyn-rt .offer .sub{font-size:15px}
-#oyn-rt .offer .cta{margin-top:16px}
-#oyn-rt .offer .fine{margin-top:12px}#oyn-rt .offer .precio{margin-top:18px;font-size:15px}
-#oyn-rt .hent{max-width:520px;margin:30px auto 0}#oyn-rt .hent img{width:100%;height:auto;filter:drop-shadow(0 10px 16px rgba(58,46,40,.18))}
+/* primera sección (pedido de Dani, 14-dic): cálida y dinámica; logo del Club, fotos con stickers y el regalo como protagonista */
+#oyn-rt .hero{padding:0 0 46px;text-align:center;background:linear-gradient(180deg,var(--pk-t) 0,var(--bg) 62%,var(--bg) 100%)}
+#oyn-rt .top{padding:20px 0 0}#oyn-rt .top img{width:200px;height:auto;margin:0 auto}
+#oyn-rt .solo{display:inline-block;background:var(--wh);border-radius:30px;padding:8px 16px;margin-top:16px;font-weight:700;font-size:14.5px;box-shadow:0 4px 14px rgba(58,46,40,.1)}
+#oyn-rt .hero h1{font-size:clamp(25px,8.2vw,33px);margin-top:18px;letter-spacing:-.6px}#oyn-rt .hero h1::after{display:none}
+#oyn-rt .hero .lead{font-size:18px;margin:10px auto 0;max-width:340px;text-wrap:balance}
+#oyn-rt .hent{position:relative;max-width:540px;margin:22px auto 0;padding:14px 0 18px}
+#oyn-rt .hent img{width:calc(100% + 16px);max-width:none;height:auto;margin:0 -8px;filter:drop-shadow(0 12px 18px rgba(58,46,40,.2))}
+#oyn-rt .st{position:absolute;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:var(--wh);font-size:25px;line-height:1;box-shadow:0 6px 16px rgba(58,46,40,.18)}
+#oyn-rt .st1{left:-6px;top:-4px;transform:rotate(-12deg)}#oyn-rt .st2{right:-4px;top:0;transform:rotate(10deg)}#oyn-rt .st3{right:22%;bottom:-2px;transform:rotate(8deg)}
+#oyn-rt .offer{position:relative;background:var(--wh);border-radius:26px;margin:40px auto 0;max-width:520px;text-align:center;box-shadow:0 18px 44px rgba(58,46,40,.18);border:3px solid var(--rj)}
+#oyn-rt .bow{position:absolute;left:calc(50% - 31px);top:-32px;width:62px;height:62px;border-radius:50%;background:var(--wh);border:3px solid var(--rj);display:flex;align-items:center;justify-content:center;font-size:31px;line-height:1}
+#oyn-rt .gift{background:var(--rj);color:var(--wh);border-radius:21px 21px 0 0;padding:40px 14px 22px}
+#oyn-rt .offer .k{font-weight:700;font-size:19px;line-height:1.3;text-wrap:balance}
+#oyn-rt .offer .big{font-size:clamp(46px,15vw,66px);line-height:1;font-weight:700;letter-spacing:-2px;margin-top:10px;text-shadow:0 3px 0 var(--tc-d)}
+#oyn-rt .offer .body{padding:18px 18px 18px}
+#oyn-rt .offer .sub{font-size:16px;text-wrap:balance}
+#oyn-rt .offer .cta{margin-top:18px}
+#oyn-rt .offer .fine{margin-top:12px}#oyn-rt .offer .precio{margin-top:20px;padding-top:14px;border-top:1.5px dashed var(--line);font-size:15px;text-wrap:balance}
+#oyn-rt .strip{text-wrap:balance}
+#oyn-rt .mock{margin:4px 0 18px;border-radius:18px;overflow:hidden;box-shadow:0 10px 26px rgba(58,46,40,.16)}#oyn-rt .mock img{width:100%;height:auto}
+#oyn-rt .round{width:180px;height:180px;margin:0 auto 22px;position:relative}
+#oyn-rt .round img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--wh);box-shadow:0 10px 24px rgba(58,46,40,.18)}
+#oyn-rt .round .st{right:-4px;bottom:4px}
 #oyn-rt .pull{margin-top:18px}
 #oyn-rt .inside{display:grid;gap:12px;margin-top:6px}
 #oyn-rt .inside li{background:var(--wh);border-radius:16px;padding:14px 16px 14px 56px;position:relative;box-shadow:0 1px 2px rgba(58,46,40,.06),0 6px 18px rgba(58,46,40,.06)}
 #oyn-rt .inside li span{position:absolute;left:14px;top:13px;font-size:26px;line-height:1}
 #oyn-rt .inside h3{font-size:16.5px}#oyn-rt .inside p{font-size:15px;margin-top:3px}
-#oyn-rt .cl-h{font-size:18px;line-height:1.3;margin:30px 0 8px;color:var(--a-d)}
+#oyn-rt .cl-h{font-size:18px;font-weight:700;line-height:1.3;margin:30px 0 8px;color:var(--a-d)}
 #oyn-rt .covers{display:grid;grid-template-columns:1fr 1fr;gap:14px 12px}
 #oyn-rt .covers img{width:100%;aspect-ratio:16/9;border-radius:12px;object-fit:cover;height:auto}
 #oyn-rt .covers p{font-size:14px;font-weight:700;line-height:1.3;margin-top:5px}
-#oyn-rt .vis li{background:var(--wh);border-radius:12px;padding:12px 14px;margin-top:8px}
+#oyn-rt .vis li{background:var(--wh);border-radius:14px;padding:13px 14px 13px 62px;margin-top:8px;position:relative;min-height:58px;display:flex;align-items:center;box-shadow:0 4px 14px rgba(58,46,40,.06)}
+#oyn-rt .vis li span{position:absolute;left:12px;top:calc(50% - 19px);width:38px;height:38px;border-radius:50%;background:var(--pk-t);font-size:20px;line-height:38px;text-align:center}
 #oyn-rt .tl{margin-top:8px;counter-reset:p}#oyn-rt .tl li{counter-increment:p}
 #oyn-rt .tl li{position:relative;padding:0 0 22px 36px;border-left:3px solid var(--line);margin-left:14px}
 #oyn-rt .tl li:last-child{border-left-color:transparent;padding-bottom:0}
@@ -154,32 +165,37 @@
 #oyn-rt .closed{background:var(--go-t);border-radius:22px;padding:22px 18px;margin-top:20px;text-align:center}
 #oyn-rt .closed p:first-child{font-weight:700;font-size:18px}
 @media (min-width:760px){
-#oyn-rt .hero h1{font-size:46px}#oyn-rt .top img{width:96px}#oyn-rt .offer .big{font-size:64px}#oyn-rt .offer{padding:28px 32px 24px}
+#oyn-rt .hero h1{font-size:48px}#oyn-rt .top img{width:240px}#oyn-rt .hero .lead{max-width:none;font-size:20px}#oyn-rt .offer .body{padding:22px 34px 24px}#oyn-rt .st{width:60px;height:60px;font-size:32px}
 #oyn-rt .inside{grid-template-columns:1fr 1fr;gap:16px}
 #oyn-rt .covers{grid-template-columns:repeat(3,1fr);gap:18px}
 #oyn-rt .bio{grid-template-columns:260px 1fr;gap:40px}
 }
 </style>
 <p class="strip">🔐 Solo 50 cupos disponibles · Oferta exclusiva para participantes del reto · Cuando se llenen, se cierra</p>
-<div class="top"><img src="/img/as-logo.webp" width="360" height="358" decoding="async" alt="Orejas y Narices: bienestar canino integral"></div>
 <section class="hero"><div class="w n">
+<div class="top"><img src="/img/club-logo.webp" width="600" height="406" fetchpriority="high" decoding="async" alt="Club Orejas y Narices: bienestar canino integral"></div>
 <p class="solo">🎁 Solo para las que llegaron hasta aquí</p>
-<p class="paw">🐾</p>
-<h1>Completaste el Reto de <em>3 días</em>.</h1>
-<p class="lead">Eso ya dice muchísimo de ti como <b>mamá perruna</b>.</p>
+<h1>Completaste el Reto<br>de <em>3 días</em>.</h1>
+<p class="lead">Eso ya dice muchísimo de ti como <b class="nw">mamá perruna</b>.</p>
+<div class="hent"><img src="/img/cl-entrada.webp" width="1100" height="552" fetchpriority="high" decoding="async" alt="Tres fotos tipo polaroid de perritos mirando su plato de comida natural casera"><span class="st st1" aria-hidden="true">🍲</span><span class="st st2" aria-hidden="true">🐶</span><span class="st st3" aria-hidden="true">❤️</span></div>
 <div class="offer">
+<span class="bow" aria-hidden="true">🎁</span>
+<div class="gift">
 <p class="k">Hoy quiero regalarte tus primeros</p>
 <p class="big">15 días GRATIS</p>
+</div>
+<div class="body">
 <p class="sub">dentro del Club Orejas y Narices, para que todo lo que aprendiste esta semana tenga un camino real donde seguir creciendo.</p>
 <a class="cta" href="#falta-link-prueba-hotmart" rel="noopener"><span>Activar mis 15 días gratis</span></a>
 <p class="precio"><b>Al finalizar tu prueba gratuita, si deseas quedarte, podrás permanecer en el CLUB por sólo $19 al mes</b></p>
 <p class="fine">✓ 15 días gratis · ✓ Requiere medio de pago para comenzar la prueba · ✓ Cancela cuando quieras</p>
 </div>
-<div class="hent"><img src="/img/cl-entrada.webp" width="1100" height="552" fetchpriority="high" decoding="async" alt="Tres fotos tipo polaroid de perritos mirando su plato de comida natural casera"></div>
+</div>
 </div></section>
 
 <section class="s bg2"><div class="w n">
 <h2>¿Qué encuentras <em>adentro</em> del club?</h2>
+<div class="mock"><img src="/img/cl-plataforma.webp" width="960" height="540" loading="lazy" decoding="async" alt="La plataforma del Club Orejas y Narices en computador, tablet y celular"></div>
 <ul class="inside"><li><span aria-hidden="true">📚</span><h3>Biblioteca completa desde el día 1</h3><p>Dieta Cocida, Dieta Cruda, Desparasitación Natural, Cuidado Dental, Plantas Medicinales, Recetario con más de 50 snacks saludables, y mucho más. Todo disponible en el momento en que entres.</p></li><li><span aria-hidden="true">🗺️</span><h3>Ruta de bienvenida personalizada para ti</h3><p>Llenarás un formulario breve sobre tu perrunito y te diré exactamente por dónde empezar a aprender. No entrarás a la biblioteca perdida.</p></li><li><span aria-hidden="true">🎓</span><h3>Una clase nueva cada mes</h3><p>Siempre un tema nuevo, útil y aplicable para mejorar el bienestar de nuestros perrunitos. El aprendizaje no se detiene.</p></li><li><span aria-hidden="true">🌻</span><h3>Comunidad y acompañamiento directo conmigo</h3><p>Acceso exclusivo al grupo de WhatsApp del Club donde respondo dudas y nos apoyamos entre todas. No estarás sola en este camino.</p></li></ul>
 <p class="cl-h">Algunas de las clases que te esperan</p>
 <ul class="covers"><li><img src="/img/cl-cv-cocida.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Dieta cocida para perros sanos"><p>🥕 Alimentación casera cocida</p></li><li><img src="/img/cl-cv-cruda.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Dieta cruda para perros sanos"><p>🥩 Alimentación cruda</p></li><li><img src="/img/cl-cv-inapetencia.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Inapetentes y selectivos"><p>🐶 Inapetencia y perros selectivos</p></li><li><img src="/img/cl-cv-plantas.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Plantas medicinales"><p>🌿 Plantas medicinales</p></li><li><img src="/img/cl-cv-paseo.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase El paseo ideal"><p>🐾 El paseo ideal</p></li><li><img src="/img/cl-cv-dental.webp" width="640" height="360" loading="lazy" decoding="async" alt="Portada de la clase Cuidado dental"><p>🦷 Cuidado dental</p></li></ul>
@@ -211,15 +227,16 @@
 </div></section>
 
 <section class="s bg2 final"><div class="w n">
+<div class="round"><img src="/img/as-h-charlie.webp" width="720" height="720" loading="lazy" decoding="async" alt="Charlie mirando su plato de comida natural"><span class="st" aria-hidden="true">❤️</span></div>
 <h2>¿Lista para seguir construyendo el bienestar de tu <em>perrunito</em>?</h2>
 <p>Esta invitación es solo para ti, que llegaste hasta el final del reto a consciencia.</p>
 <a class="cta" href="#falta-link-prueba-hotmart" rel="noopener"><span>Activar mis 15 días gratis</span></a>
-<p class="fine">✓ 15 días gratis · ✓ Solo 50 cupos · ✓ Cancela cuando quieras · ✓ Si decides quedarte el valor será de solo $19/mes</p>
+<p class="fine">✓ 15 días gratis · ✓ Solo 50 cupos · ✓ Cancela cuando quieras · ✓ Si decides quedarte el valor será de solo <span class="nw">$19/mes</span></p>
 </div></section>
 
 <section class="s"><div class="w n">
 <h2>Únete y empieza a aprender desde <em>hoy</em> sobre:</h2>
-<ul class="vis"><li>✅ Bases del bienestar canino: conoce y entiende a tu perrunito desde su especie</li><li>✅ Dieta natural casera: cocida, cruda y mixta (para perros sanos)</li><li>✅ Desparasitación natural</li><li>✅ Perros inapetentes y selectivos</li><li>✅ Plantas medicinales</li><li>✅ Manejo natural de diarreas + recetario de remedios naturales</li><li>✅ Recetario: 50+ snacks saludables</li><li>✅ Guías descargables en PDF y mucho más</li><li>✅ Además, se suma una clase nueva cada mes</li></ul>
+<ul class="vis"><li><span aria-hidden="true">🐶</span> Bases del bienestar canino: conoce y entiende a tu perrunito desde su especie</li><li><span aria-hidden="true">🍲</span> Dieta natural casera: cocida, cruda y mixta (para perros sanos)</li><li><span aria-hidden="true">🛡️</span> Desparasitación natural</li><li><span aria-hidden="true">🍽️</span> Perros inapetentes y selectivos</li><li><span aria-hidden="true">🌿</span> Plantas medicinales</li><li><span aria-hidden="true">🩺</span> Manejo natural de diarreas + recetario de remedios naturales</li><li><span aria-hidden="true">🦴</span> Recetario: 50+ snacks saludables</li><li><span aria-hidden="true">📄</span> Guías descargables en PDF y mucho más</li><li><span aria-hidden="true">🎓</span> Además, se suma una clase nueva cada mes</li></ul>
 <a class="cta" href="#falta-link-prueba-hotmart" rel="noopener"><span>Quiero acceder al contenido</span></a>
 </div></section>
 
